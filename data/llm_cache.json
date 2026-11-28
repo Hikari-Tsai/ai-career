@@ -3984,6 +3984,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"63bd26430893edaf": {
+"relevance": 58,
+"category": "llm_genai",
+"seniority": "junior",
+"skills": [
+"Python",
+"TypeScript/JavaScript",
+"MCP",
+"LLM APIs",
+"RAG",
+"REST APIs"
+],
+"summary_zh": "以AI程式代理開發伺服器測試與實驗室自動化工具，並建置代理工作流程與MCP整合",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "63d79ad674f1c67a": {
 "relevance": 85,
 "category": "ml",
