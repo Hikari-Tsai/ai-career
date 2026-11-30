@@ -628,6 +628,20 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0f291fd5aab4c7b7": {
+"relevance": 2,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"職業安全衛生業務主管證照",
+"安全巡檢",
+"PPE管理",
+"協議組織會議"
+],
+"summary_zh": "於客戶廠區執行每日安全巡檢、缺失追蹤、安全宣導及PPE與無塵衣管理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "0f48b751b0b70de6": {
 "relevance": 32,
 "category": "ai_adjacent",
@@ -4453,6 +4467,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"6d5d93293ff7484f": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "junior",
+"skills": [
+"IIoT",
+"SPC",
+"APC/Run-to-Run",
+"FDC",
+"Generative AI",
+"data analysis"
+],
+"summary_zh": "美光台中廠自動化工程師，負責IIoT、SPC/APC/FDC系統並導入AI改善製造效率",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "6dc07a7fbc14e302": {
 "relevance": 12,
 "category": "not_ai",
@@ -5174,6 +5204,38 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"7f9d0f9d7f0a4957": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Machine Learning applications",
+"IIoT",
+"Generative AI",
+"data analytics",
+"MES/SPC/FDC/APC",
+"user stories"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"7fb1ef7055287953": {
+"relevance": 55,
+"category": "data_sci",
+"seniority": "senior",
+"skills": [
+"Python",
+"SQL",
+"SPC",
+"DOE",
+"anomaly detection",
+"GenAI/LLM tools"
+],
+"summary_zh": "建立封裝良率資料追溯管線與健康指標監控，並發展異常偵測ML模型與知識庫",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "80a76f147a1b78b1": {
 "relevance": 5,
 "category": "not_ai",
@@ -5648,6 +5710,22 @@
 "seniority": "unknown",
 "skills": [],
 "summary_zh": "於AIFT的Vulcan團隊擔任機器學習工程師，開發與部署機器學習模型（職缺未提供詳細描述）",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"882233cd3521cb68": {
+"relevance": 10,
+"category": "not_ai",
+"seniority": "intern",
+"skills": [
+"Mixed-Signal/Analog circuit design",
+"High-speed SerDes",
+"CMOS FinFET",
+"Cadence",
+"Hspice",
+"Verilog-A"
+],
+"summary_zh": "研發替代役實習，設計高速記憶體I/O SerDes混合訊號類比電路",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -6283,6 +6361,22 @@
 "ERP"
 ],
 "summary_zh": "負責AI伺服器生產排程、訂單交付追蹤與物料庫存管理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"97fe033b1927eb29": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"TCB/DB process",
+"semiconductor equipment engineering",
+"FDC/RMS/APC/SPC",
+"Microsoft Copilot",
+"data analytics",
+"predictive maintenance"
+],
+"summary_zh": "負責美光台中廠封裝設備維護、故障排除與良率提升，輔以AI工具分析",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
