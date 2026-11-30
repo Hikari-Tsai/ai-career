@@ -92,9 +92,9 @@
 },
 {
 "date": "2026-11-30",
-"taiwan_jobs": 6583,
+"taiwan_jobs": 6562,
 "ai_jobs": 343,
-"new_ai_jobs": 0,
+"new_ai_jobs": 4,
 "llm": {
 "calls": 0,
 "classified": 0,
