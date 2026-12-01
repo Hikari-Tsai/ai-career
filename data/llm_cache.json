@@ -8482,6 +8482,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"d1ab92c25d21dab1": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"signal processing",
+"image processing",
+"MATLAB",
+"Python",
+"optical metrology",
+"computational imaging"
+],
+"summary_zh": "為半導體光學量測設備研發訊號與影像處理演算法，並支援客戶端部署與除錯。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "d29a6bfae9cc805b": {
 "relevance": 85,
 "category": "llm_genai",
