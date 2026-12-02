@@ -1759,6 +1759,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"29eeb232a23bf7c8": {
+"relevance": 42,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"Generative AI",
+"AI Agent",
+"Low-code",
+"RPA",
+"Python",
+"REST API"
+],
+"summary_zh": "為企業內部建置數位解決方案，導入生成式AI與流程自動化提升效率",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "2a14f61dbb9f12a7": {
 "relevance": 42,
 "category": "ai_adjacent",
@@ -3938,19 +3954,19 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
-"5c72c101630a6651": {
-"relevance": 3,
-"category": "not_ai",
+"5c2a78743416a8af": {
+"relevance": 75,
+"category": "llm_genai",
 "seniority": "junior",
 "skills": [
-"electrochemistry systems",
-"8D",
-"FMEA",
-"root cause analysis",
-"CIP",
-"semiconductor process equipment"
+"AI Agent",
+"LLM",
+"Python",
+"JavaScript",
+"TypeScript",
+"API 整合"
 ],
-"summary_zh": "為KLA電化學半導體設備提供進階技術支援、故障排除與根因分析",
+"summary_zh": "",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -4046,6 +4062,22 @@
 "workflow analysis"
 ],
 "summary_zh": "為供應鏈採購與生產規劃團隊開發客製化AI工具，如報價分析與交期預測",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"5f24e29f25a3d4f3": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"產品管理",
+"系統分析與設計",
+"專案管理",
+"CRM",
+"Agile/Scrum",
+"Jira/Confluence"
+],
+"summary_zh": "負責華邦內部CRM與品管系統的產品規劃、需求分析及專案導入",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5975,6 +6007,38 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"8788267c4f350bdc": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"troubleshooting",
+"Python",
+"Shell",
+"Go",
+"Kubernetes",
+"system design"
+],
+"summary_zh": "排除Google資料中心供應鏈軟體問題並開發內部自動化工具",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"87f46a81f977bb89": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"電子電路線路圖",
+"示波器",
+"電表",
+"焊接",
+"Linux",
+"測試流程規劃"
+],
+"summary_zh": "AI伺服器產線產品工程師，負責生產問題分析、測試規劃與良率改善",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "880afb08427c520e": {
 "relevance": 85,
 "category": "ml",
@@ -6648,6 +6712,22 @@
 "ERP"
 ],
 "summary_zh": "負責AI伺服器生產排程、訂單交付追蹤與物料庫存管理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"96c5a3c473736e45": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"C++",
+"Go",
+"Python",
+"test automation",
+"release infrastructure",
+"Gemini"
+],
+"summary_zh": "帶領團隊負責Google資料中心平台系統軟體的測試驗證與發佈流程，並導入AI工具提升效率",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7908,6 +7988,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"ba581c82ad0f3499": {
+"relevance": 30,
+"category": "ai_adjacent",
+"seniority": "manager",
+"skills": [
+"hardware diagnostics",
+"GPU/TPU accelerators",
+"data center automation",
+"HPC manufacturing",
+"Linux",
+"software development"
+],
+"summary_zh": "帶領台灣團隊開發GPU/TPU伺服器硬體診斷軟體並優化維修測試流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "bbcc3de8f0694bf9": {
 "relevance": 68,
 "category": "mlops_infra",
@@ -8030,19 +8126,19 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
-"be23cff2139d864c": {
+"bed552ebfac6e90a": {
 "relevance": 12,
 "category": "not_ai",
-"seniority": "intern",
+"seniority": "unknown",
 "skills": [
-"ANSYS HFSS",
-"Synopsys HSPICE",
-"Cadence PowerSI",
-"Keysight ADS",
-"Signal/Power Integrity",
-"Python"
+"電子電路線路圖",
+"示波器",
+"電表",
+"焊接",
+"Linux",
+"測試流程規劃"
 ],
-"summary_zh": "研發替代役實習，負責晶片封裝與PCB的高速訊號及電源完整性模擬分析",
+"summary_zh": "AI伺服器產線產品工程師，負責生產問題分析、測試規劃與良率改善",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8509,6 +8605,22 @@
 "Python"
 ],
 "summary_zh": "x",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"ca86f6f5062640be": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Golang",
+"PostgreSQL",
+"Redis",
+"Kubernetes",
+"gRPC",
+"Claude Code"
+],
+"summary_zh": "負責Dcard社群與廣告高流量後端服務開發，並善用AI coding工具提升效率",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
