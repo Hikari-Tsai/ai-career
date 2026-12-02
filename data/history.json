@@ -131,8 +131,8 @@
 },
 {
 "date": "2026-12-03",
-"taiwan_jobs": 7656,
-"ai_jobs": 342,
+"taiwan_jobs": 6403,
+"ai_jobs": 340,
 "new_ai_jobs": 0,
 "llm": {
 "calls": 25,
