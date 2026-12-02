@@ -183,6 +183,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"053941885e59ad60": {
+"relevance": 45,
+"category": "cv_nlp",
+"seniority": "mid",
+"skills": [
+"image processing",
+"classical computer vision",
+"OpenCV",
+"C/C++",
+"Linux",
+"gdb"
+],
+"summary_zh": "為電子束檢測設備開發傳統影像處理與電腦視覺演算法，並長期駐客戶端支援",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "05588ca3f5d961d6": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -1606,6 +1622,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"2487dd5b4c2ee932": {
+"relevance": 8,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"ATE HW",
+"wafer sort",
+"final test",
+"socket design",
+"change kit",
+"CP/FT/CPO"
+],
+"summary_zh": "負責GPU晶片測試產線ATE硬體設計、良率改善與OSAT協調",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "24a8894735a50a6b": {
 "relevance": 75,
 "category": "llm_genai",
@@ -1676,6 +1708,22 @@
 "Git"
 ],
 "summary_zh": "針對AI伺服器設計與生產測試數據，開發機器學習模型並進行分析洞察。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"27cbb065139261b0": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"system-level troubleshooting",
+"optical systems",
+"electromechanical systems",
+"semiconductor capital equipment",
+"log file analysis",
+"technical reporting"
+],
+"summary_zh": "負責KLA半導體檢測設備的進階技術支援與故障排除，協調現場與研發團隊解決機台問題",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -1976,6 +2024,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"3062740afbd6e3b0": {
+"relevance": 2,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"Taiwan customs regulations",
+"Import/export operations",
+"FTZ management",
+"Harmonized tariff classification",
+"SAP ERP / SAP GTS",
+"Customs broker management"
+],
+"summary_zh": "負責KLA台灣進出口通關、自由貿易港區營運、報關行管理與關稅優化。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "3073790b71eae03d": {
 "relevance": 62,
 "category": "data_sci",
@@ -2018,6 +2082,22 @@
 "Python"
 ],
 "summary_zh": "美光晶圓廠CMP製程工程師，優化製程良率並輔以數據分析與機器學習",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"313e38b2d4bdea26": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"defect detection",
+"yield management",
+"image processing",
+"data analysis",
+"Linux",
+"OPC/EDA"
+],
+"summary_zh": "x",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -2447,6 +2527,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"3cbd6d99edd8ed9d": {
+"relevance": 97,
+"category": "cv_nlp",
+"seniority": "junior",
+"skills": [
+"computer vision",
+"deep learning",
+"PyTorch",
+"Python",
+"C++",
+"CUDA"
+],
+"summary_zh": "NVIDIA研究團隊新鮮人博士，研究3D視覺、生成式與多模態AI並發表論文、轉移技術至產品",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "3cc7017478cddf84": {
 "relevance": 8,
 "category": "not_ai",
@@ -2535,6 +2631,22 @@
 "Robot Manipulation"
 ],
 "summary_zh": "開發機器人操控相關的機器學習模型與演算法",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"3de5ddd02c5414fc": {
+"relevance": 32,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"Mixed-Signal/Analog circuit design",
+"LPDDR/DDR/GDDR/HBM",
+"SerDes",
+"FinFET",
+"Hspice/Spectre",
+"Cadence"
+],
+"summary_zh": "",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3181,6 +3293,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"4d406cd0335f5cc1": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"MATLAB",
+"Python",
+"signal processing",
+"electron optics",
+"vacuum systems",
+"root cause analysis"
+],
+"summary_zh": "於客戶端進行電子束檢測系統的除錯、實驗設計與效能優化",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "4d7181436305eb1b": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -3598,6 +3726,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"572b793ee94c6a23": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"wafer inspection",
+"recipe setup",
+"acceptance test",
+"customer training",
+"semiconductor process",
+"optics"
+],
+"summary_zh": "x",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "57a477186d91cad6": {
 "relevance": 25,
 "category": "not_ai",
@@ -3791,6 +3935,22 @@
 "CI/CD"
 ],
 "summary_zh": "帶領工程團隊為OEM/ODM客戶預載與啟用Ubuntu系統的軟體工程主管",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"5c72c101630a6651": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"electrochemistry systems",
+"8D",
+"FMEA",
+"root cause analysis",
+"CIP",
+"semiconductor process equipment"
+],
+"summary_zh": "為KLA電化學半導體設備提供進階技術支援、故障排除與根因分析",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -4142,6 +4302,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"65103e26ffd80ec1": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"signal processing",
+"image processing",
+"MATLAB",
+"Python",
+"optical metrology",
+"computational imaging"
+],
+"summary_zh": "為半導體光學疊對量測設備研發訊號與影像處理演算法並支援客戶端部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "6570dc8b437b5e61": {
 "relevance": 93,
 "category": "llm_genai",
@@ -4164,6 +4340,21 @@
 "seniority": "unknown",
 "skills": [],
 "summary_zh": "鴻海AI伺服器相關職缺線上測驗用途，職務內容未詳述",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"65f8b5fc81caa2b5": {
+"relevance": 2,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"職業安全衛生業務主管證照",
+"乙級職業安全衛生管理員",
+"安全巡檢",
+"PPE管理",
+"無塵衣管理"
+],
+"summary_zh": "負責客戶廠區每日安全巡檢、缺失追蹤、協議組織會議及PPE管理之環安衛約聘職",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -4324,6 +4515,22 @@
 "流程優化"
 ],
 "summary_zh": "優化供應鏈流程，建置Power BI儀表板與RPA自動化，並推動GenAI應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"696a68005996c599": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"Overlay metrology",
+"Optics",
+"Recipe development",
+"Design of experiments",
+"Matlab",
+"Python"
+],
+"summary_zh": "負責半導體光學疊對量測設備的客戶應用支援、展示與產品特性驗證",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5178,6 +5385,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"7e53b5022b2f7e96": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "intern",
+"skills": [
+"SystemVerilog",
+"UVM",
+"Functional Coverage",
+"Assertion-based Verification",
+"PCI Express",
+"Python"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "7ea2581de8c46d1b": {
 "relevance": 15,
 "category": "not_ai",
@@ -5980,6 +6203,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"8c85f241f0a13abe": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"equipment installation",
+"calibration",
+"troubleshooting",
+"electro-optical systems",
+"Windows/Unix",
+"networking"
+],
+"summary_zh": "於客戶端進行半導體設備搬遷安裝、校正與故障排除，需高度出差。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "8ce914b8a4228433": {
 "relevance": 35,
 "category": "ai_hw",
@@ -6746,6 +6985,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a07cb330b3f189be": {
+"relevance": 30,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Python",
+"C++",
+"EDA tooling",
+"VLSI package design",
+"LLMs for code generation",
+"signal integrity"
+],
+"summary_zh": "為NVIDIA多晶片封裝開發EDA自動化流程與工具，並導入AI輔助設計分析",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a0925d1092b332d5": {
 "relevance": 88,
 "category": "ml",
@@ -6811,6 +7066,22 @@
 "technology partnerships"
 ],
 "summary_zh": "負責Google亞太AI基礎設施與TPU供應鏈策略，對接晶圓廠與供應商高層",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a2f6c10ef3498e14": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"troubleshooting",
+"semiconductor",
+"PCB",
+"AOI",
+"networking",
+"system integration"
+],
+"summary_zh": "為KLA半導體檢測設備客戶提供技術支援、故障排除與問題升級處理",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -6888,6 +7159,22 @@
 "RAG"
 ],
 "summary_zh": "負責智慧製造AI應用開發，模型部署監控及MLOps/DataOps流程建置，並參與生成式AI與RAG應用。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a6a8641346f70276": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"precision motion systems",
+"control systems",
+"signal processing",
+"hardware-in-the-loop testing",
+"Python",
+"MATLAB"
+],
+"summary_zh": "擔任半導體量測設備機電系統工程師，負責系統整合測試、客戶問題排除與精密運動控制設計",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -6997,6 +7284,21 @@
 "Instinct GPU"
 ],
 "summary_zh": "管理AMD位於德美的HPC/AI叢集，確保運作並協助客戶優化EPYC與Instinct系統配置",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"ab2f8746f2622e79": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"PVD/CVD/Etch",
+"semiconductor equipment troubleshooting",
+"tool installation",
+"CIP implementation",
+"technical training"
+],
+"summary_zh": "支援現場服務團隊進行半導體PVD/CVD/Etch設備故障排除與技術培訓",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7483,6 +7785,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"b64b64e277f434a7": {
+"relevance": 30,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Yield3",
+"JMP",
+"Python",
+"statistical analysis",
+"Model-Based Problem Solving",
+"ML/AI"
+],
+"summary_zh": "主導DRAM/NAND/HBM良率提升策略與跨廠分析，並推動良率工作流程AI數位轉型",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "b675fdb0d2431631": {
 "relevance": 80,
 "category": "cv_nlp",
@@ -7709,6 +8027,22 @@
 "機械/電氣背景"
 ],
 "summary_zh": "AI伺服器產線設備維護調試與包裝標籤、包材驗證及客戶稽核",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"be23cff2139d864c": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "intern",
+"skills": [
+"ANSYS HFSS",
+"Synopsys HSPICE",
+"Cadence PowerSI",
+"Keysight ADS",
+"Signal/Power Integrity",
+"Python"
+],
+"summary_zh": "研發替代役實習，負責晶片封裝與PCB的高速訊號及電源完整性模擬分析",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8302,6 +8636,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"cdf1b8beda61b18c": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"Mechanical Engineering",
+"Physics",
+"Optoelectronics",
+"Material Science",
+"Chemical Engineering",
+"Electrical Engineering"
+],
+"summary_zh": "KLA半導體檢測設備客服、裝機及應用工程師大量招募，歡迎新鮮人",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "cdf9200508322737": {
 "relevance": 15,
 "category": "not_ai",
@@ -8744,6 +9094,22 @@
 "CI/CD"
 ],
 "summary_zh": "負責自主移動機器人韌體設定、感測器融合與運動控制調校及系統除錯",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"d9fc9a1254906a96": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"mixed-signal circuit design",
+"PLL",
+"high-speed serial links",
+"ADC",
+"Cadence Virtuoso",
+"HSpice"
+],
+"summary_zh": "為GPU與Tegra SoC設計高速介面與類比混合訊號電路，涵蓋設計至量產除錯",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -10101,6 +10467,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"fdaa9d91cd6665fd": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"wafer metrology",
+"wafer inspection",
+"recipe setup",
+"acceptance test",
+"semiconductor process",
+"project management"
+],
+"summary_zh": "於客戶晶圓廠提供KLA量測與檢測設備的應用技術支援、驗收與教育訓練",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "fdc18ab7c3bf4081": {
 "relevance": 18,
 "category": "not_ai",
@@ -10192,6 +10574,21 @@
 "MCP"
 ],
 "summary_zh": "為企業客戶設計並原型開發Google Cloud生成式AI與代理整合方案的技術顧問",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"ff3c0d06b5bf3929": {
+"relevance": 2,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"mechanical assembly",
+"cable routing",
+"cleanroom",
+"EHS",
+"basic troubleshooting"
+],
+"summary_zh": "協助安裝工程師於客戶端進行半導體設備機構組裝與物料管理",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },

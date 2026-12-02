@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:19:05+00:00",
+ "generated_at": "2026-12-02T17:06:31+00:00",
  "llm_enabled": true,
  "llm_model": "claude-opus-5-5",
  "groups": {
@@ -59,7 +59,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 143,
+   "taiwan_jobs": 148,
    "error": null,
    "ai_jobs": 9
   },
@@ -451,7 +451,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 48,
+   "taiwan_jobs": 49,
    "error": null,
    "ai_jobs": 2
   },
@@ -698,9 +698,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 61,
+   "taiwan_jobs": 60,
    "error": null,
-   "ai_jobs": 2
+   "ai_jobs": 1
   },
   {
    "id": "twm",
@@ -752,7 +752,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 15,
+   "taiwan_jobs": 14,
    "error": null,
    "ai_jobs": 3
   },
@@ -791,7 +791,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 574,
+   "taiwan_jobs": 569,
    "error": null,
    "ai_jobs": 22
   },
@@ -817,7 +817,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 30,
+   "taiwan_jobs": 29,
    "error": null,
    "ai_jobs": 0
   },
@@ -869,7 +869,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 159,
+   "taiwan_jobs": 161,
    "error": null,
    "ai_jobs": 0
   },
@@ -908,9 +908,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 105,
+   "taiwan_jobs": 102,
    "error": null,
-   "ai_jobs": 0
+   "ai_jobs": 1
   },
   {
    "id": "ibm",
@@ -999,7 +999,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 44,
+   "taiwan_jobs": 45,
    "error": null,
    "ai_jobs": 3
   },
@@ -1417,21 +1417,60 @@
   }
  ],
  "stats": {
-  "taiwan_jobs_scanned": 7658,
+  "taiwan_jobs_scanned": 7656,
   "ai_jobs": 342
  },
  "llm_usage": {
   "model": "claude-opus-5-5",
-  "calls": 1,
-  "classified": 1,
-  "input_tokens": 2582,
-  "output_tokens": 110,
+  "calls": 25,
+  "classified": 25,
+  "input_tokens": 61111,
+  "output_tokens": 4720,
   "cache_read_input_tokens": 0,
   "cache_creation_input_tokens": 0,
-  "cost_usd": 0.0125,
+  "cost_usd": 0.3388,
   "pending": 0
  },
  "jobs": [
+  {
+   "uid": "nvidia:JR2018685",
+   "company_id": "nvidia",
+   "company": "NVIDIA",
+   "company_zh": "輝達",
+   "group": "global_tech",
+   "via": "",
+   "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Research-Scientist--Deep-Learning-and-Computer-Vision---New-College-Graduate_JR2018685",
+   "location": "Taiwan, Taipei",
+   "city": "台北",
+   "department": "",
+   "posted_at": "2026-06-12",
+   "first_seen": "2000-01-01",
+   "score": 97.8,
+   "rule_score": 100.0,
+   "category": "cv_nlp",
+   "matched": [
+    "AI",
+    "Computer Vision",
+    "CUDA",
+    "Deep Learning",
+    "multimodal",
+    "PyTorch",
+    "Research Scientist"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "computer vision",
+    "deep learning",
+    "PyTorch",
+    "Python",
+    "C++",
+    "CUDA"
+   ],
+   "summary": "NVIDIA研究團隊新鮮人博士，研究3D視覺、生成式與多模態AI並發表論文、轉移技術至產品",
+   "snippet": "NVIDIA is searching for several outstanding computer vision and deep learning researchers to join our research team. We are passionate about research that pushes boundaries but also has an impact in the real world. Specific areas we are excited by include but",
+   "llm": true
+  },
   {
    "uid": "nvidia:JR2022327",
    "company_id": "nvidia",
@@ -1470,37 +1509,6 @@
    ],
    "summary": "開發與優化TensorRT-LLM推論軟體，實作kernel與執行期功能以支援新LLM模型",
    "snippet": "…lopment Engineer for LLM inference! NVIDIA is hiring software engineers for its TensorRT-LLM team. Academic and commercial groups around the world are using GPUs to power a revolution in deep learning-powered AI, enabling breakthroughs in areas like LLM, Gener",
-   "llm": true
-  },
-  {
-   "uid": "nvidia:JR2018685",
-   "company_id": "nvidia",
-   "company": "NVIDIA",
-   "company_zh": "輝達",
-   "group": "global_tech",
-   "via": "",
-   "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Research-Scientist--Deep-Learning-and-Computer-Vision---New-College-Graduate_JR2018685",
-   "location": "Taiwan, Taipei",
-   "city": "台北",
-   "department": "",
-   "posted_at": "",
-   "first_seen": "2000-01-01",
-   "score": 94.0,
-   "rule_score": 100.0,
-   "category": "cv_nlp",
-   "matched": [
-    "Computer Vision",
-    "Deep Learning",
-    "Research Scientist"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "Deep Learning",
-    "Computer Vision"
-   ],
-   "summary": "NVIDIA台北深度學習與電腦視覺研究科學家，應屆畢業生職缺",
-   "snippet": "",
    "llm": true
   },
   {
@@ -1815,45 +1823,6 @@
    ],
    "summary": "為企業場景開發機器學習模型與LLM/RAG方案，並透過API整合至內部系統",
    "snippet": "Job Description 1.開發應用於企業場景的 AI / 機器學習模型 2.探索並實作生成式 AI、大型語言模型(LLM)與 RAG 解決方案 3.進行數據分析、資料前處理與特徵工程 4.開發以 Python 與 SQL 為基礎的資料處理管線 5.透過 API 將 AI 能力整合至企業應用系統 6.建立原型,並將成功的概念驗證 (PoC) 轉化為實際可用的業務解決方案 7.與業務團隊合作,發掘 AI 與數據科學的應用機會 8.評估新興 AI 技術,並將適用的方案引進組織 Qualification 1.",
-   "llm": true
-  },
-  {
-   "uid": "fet:2487404",
-   "company_id": "fet",
-   "company": "Far EasTone",
-   "company_zh": "遠傳電信",
-   "group": "tw_electronics",
-   "via": "",
-   "title": "AI工程師",
-   "url": "https://erecruit.fareastone.com.tw/zh_TW/web/guest/home?p_p_id=FETRECopportunity_WAR_FETRECopportunityportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_FETRECopportunity_WAR_FETRECopportunityportlet_jobId=2487404&_FETRECopportunity_WAR_FETRECopportunityportlet_mvcPath=%2Fhtml%2Fjob%2Ffront%2FjobDetailForInternet.jsp",
-   "location": "台灣 台北",
-   "city": "台北",
-   "department": "I3911",
-   "posted_at": "",
-   "first_seen": "2026-11-26",
-   "score": 81.0,
-   "rule_score": 69.0,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI 應用",
-    "AI工程師",
-    "RAG",
-    "大語言模型",
-    "機器學習",
-    "生成式 AI"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "RAG",
-    "Prompt／Context Engineering",
-    "Agent Workflow",
-    "機器學習",
-    "模型評估",
-    "雲端 AI 服務"
-   ],
-   "summary": "為政府及企業客戶設計開發生成式AI與RAG、Agent等LLM應用並整合系統",
-   "snippet": "1.負責生成式 AI、機器學習及資料分析應用之設計、開發、測試與導入，將業務需求轉化為可落地的 AI 解決方案。 2.開發大語言模型相關應用，包含 RAG 知識檢索、Prompt／Context Engineering、Agent Workflow、模型評估及回應品質優化。 3.串接企業內部資料、資料庫及外部 API，並配合既有系統進行後端服務、工具呼叫與 AI 應用整合。 4.參與政府及企業客戶 AI 專案之需求分析、技術規劃、PoC、系統建置、測試驗證及技術文件撰寫。 5.持續研究生成式 AI、AI Agent",
    "llm": true
   },
   {
@@ -3482,6 +3451,41 @@
    ],
    "summary": "負責AI威脅分析平台後端架構與維運，含SLO監控、CI/CD及AI推論成本優化",
    "snippet": "…able backend systems that orchestrate multi-stage analysis workloads, including AI-driven components, and process results at scale Build and maintain CI/CD pipelines and Infrastructure as Code to enable safe, repeatable releases and rollbacks Monitor and optim",
+   "llm": true
+  },
+  {
+   "uid": "kla:2637274",
+   "company_id": "kla",
+   "company": "KLA",
+   "company_zh": "科磊",
+   "group": "global_tech",
+   "via": "",
+   "title": "Algorithm Engineer (Ebeam)",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Hsinchu-Taiwan/Algorithm-Engineer--Ebeam-_2637274",
+   "location": "Hsinchu, Taiwan",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2026-06-08",
+   "first_seen": "2000-01-01",
+   "score": 40.5,
+   "rule_score": 27.0,
+   "category": "cv_nlp",
+   "matched": [
+    "computer vision",
+    "data scien",
+    "Object detection"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "image processing",
+    "classical computer vision",
+    "OpenCV",
+    "C/C++",
+    "Linux",
+    "gdb"
+   ],
+   "summary": "為電子束檢測設備開發傳統影像處理與電腦視覺演算法，並長期駐客戶端支援",
+   "snippet": "…perations, and histogram analysis Fourier Transforms Familiarity with classical computer vision methods , such as: Feature extraction (SIFT, SURF, ORB) Object detection using Haar cascades or contour analysis Image registration, geometric transformations, and",
    "llm": true
   },
   {
