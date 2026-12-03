@@ -944,6 +944,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"175e104946a32f3f": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "staff_plus",
+"skills": [
+"C/C++",
+"openBMC",
+"Linux driver development",
+"Redfish/PLDM/MCTP",
+"I2C/PCIe",
+"robot framework"
+],
+"summary_zh": "負責Google資料中心伺服器BMC韌體開發、驅動驗證與製造測試策略",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "1773a97c36b4385b": {
 "relevance": 92,
 "category": "llm_genai",
@@ -1977,6 +1993,22 @@
 "GenAI"
 ],
 "summary_zh": "美光晶圓廠中央團隊工程師，推動TPM、設備保養標準化與製程最佳實務對齊",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"2ee37e2ba25aa487": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"CI/CD",
+"Kubernetes",
+"Go",
+"Terraform",
+"GitHub Actions",
+"Coding Agent / LLM"
+],
+"summary_zh": "開發內部CI/CD平台與開發者工具，並維護支援程式碼審查等用途的Coding Agent平台",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3260,6 +3292,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"4c7a42eafe6bd1fd": {
+"relevance": 62,
+"category": "mlops_infra",
+"seniority": "mid",
+"skills": [
+"GitLab CI",
+"Argo CD",
+"AWS",
+"Azure",
+"CI/CD",
+"容器映像儲存庫"
+],
+"summary_zh": "建置維運AI平台CI/CD流程，支援LLM與ML推論服務部署及雲端治理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "4cc822410aa4a7ca": {
 "relevance": 55,
 "category": "ai_adjacent",
@@ -4123,6 +4171,22 @@
 "FA Report"
 ],
 "summary_zh": "儲備人才計畫，負責AI伺服器主機板電路維修分析與撰寫維修SOP，需海外輪調",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"61458dd07a93fc9e": {
+"relevance": 38,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"UEFI/BIOS",
+"C/C++",
+"Linux kernel",
+"ARM",
+"PCIe",
+"secure boot"
+],
+"summary_zh": "為高通雲端AI推論平台開發UEFI/BIOS韌體，負責板級開機、系統整合與除錯",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5772,6 +5836,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"85305a5e6eeb10c0": {
+"relevance": 38,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Android",
+"embedded systems",
+"HAL",
+"Python",
+"Java",
+"test automation"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "8584515e17120458": {
 "relevance": 55,
 "category": "ai_adjacent",
@@ -7305,6 +7385,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a8e883043ee8b5a6": {
+"relevance": 22,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"semiconductor supply chain management",
+"business development",
+"technical program management",
+"vendor management",
+"TPUs/GPUs",
+"data center infrastructure"
+],
+"summary_zh": "管理Google AI基礎設施在台晶圓代工、載板與封裝供應鏈夥伴關係與策略專案",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a9140b7640497242": {
 "relevance": 45,
 "category": "ai_hw",
@@ -7625,6 +7721,22 @@
 "PCB/schematic review"
 ],
 "summary_zh": "定義機器人與邊緣Physical AI平台硬體架構，整合即時控制與AI推論並協同台灣IPC夥伴",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"afa44dd2a4e5e221": {
+"relevance": 38,
+"category": "ai_hw",
+"seniority": "staff_plus",
+"skills": [
+"CoWoS-S/L",
+"advanced package layout",
+"Cadence APD+",
+"Allegro Package Designer",
+"2.5D/3D interposers",
+"Ansys HFSS"
+],
+"summary_zh": "",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
