@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:18:02+00:00",
+ "generated_at": "2026-12-04T10:54:28+00:00",
  "llm_enabled": true,
  "llm_model": "claude-opus-5-5",
  "groups": {
@@ -46,7 +46,7 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 50,
+   "taiwan_jobs": 51,
    "error": null,
    "ai_jobs": 5
   },
@@ -85,9 +85,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 29,
+   "taiwan_jobs": 27,
    "error": null,
-   "ai_jobs": 8
+   "ai_jobs": 6
   },
   {
    "id": "kkcompany",
@@ -228,7 +228,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 37,
+   "taiwan_jobs": 38,
    "error": null,
    "ai_jobs": 0
   },
@@ -293,7 +293,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 75,
+   "taiwan_jobs": 71,
    "error": null,
    "ai_jobs": 16
   },
@@ -466,7 +466,7 @@
    "ok": true,
    "taiwan_jobs": 437,
    "error": null,
-   "ai_jobs": 27
+   "ai_jobs": 26
   },
   {
    "id": "realtek",
@@ -529,7 +529,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 61,
+   "taiwan_jobs": 63,
    "error": null,
    "ai_jobs": 0
   },
@@ -542,9 +542,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 192,
+   "taiwan_jobs": 191,
    "error": null,
-   "ai_jobs": 14
+   "ai_jobs": 13
   },
   {
    "id": "guc",
@@ -581,7 +581,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 893,
+   "taiwan_jobs": 879,
    "error": null,
    "ai_jobs": 33
   },
@@ -594,7 +594,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 640,
+   "taiwan_jobs": 639,
    "error": null,
    "ai_jobs": 44
   },
@@ -620,7 +620,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 3,
+   "taiwan_jobs": 4,
    "error": null,
    "ai_jobs": 0
   },
@@ -633,7 +633,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 534,
+   "taiwan_jobs": 535,
    "error": null,
    "ai_jobs": 14
   },
@@ -646,7 +646,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 18,
+   "taiwan_jobs": 19,
    "error": null,
    "ai_jobs": 0
   },
@@ -672,7 +672,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 29,
+   "taiwan_jobs": 30,
    "error": null,
    "ai_jobs": 1
   },
@@ -778,7 +778,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 140,
+   "taiwan_jobs": 142,
    "error": null,
    "ai_jobs": 9
   },
@@ -882,7 +882,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 208,
+   "taiwan_jobs": 205,
    "error": null,
    "ai_jobs": 1
   },
@@ -895,7 +895,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 273,
+   "taiwan_jobs": 279,
    "error": null,
    "ai_jobs": 0
   },
@@ -934,7 +934,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 106,
+   "taiwan_jobs": 108,
    "error": null,
    "ai_jobs": 1
   },
@@ -986,7 +986,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 204,
+   "taiwan_jobs": 205,
    "error": null,
    "ai_jobs": 0
   },
@@ -1077,9 +1077,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 730,
+   "taiwan_jobs": 744,
    "error": null,
-   "ai_jobs": 45
+   "ai_jobs": 44
   },
   {
    "id": "yourator:flexii",
@@ -1189,7 +1189,7 @@
    "careers_url": "https://www.yourator.co/companies/cyberon",
    "via": "Yourator",
    "ok": true,
-   "ai_jobs": 2
+   "ai_jobs": 1
   },
   {
    "id": "yourator:may4s",
@@ -1547,6 +1547,16 @@
    "name_zh": "",
    "group": "tw_startup",
    "careers_url": "https://www.yourator.co/companies/ucgroup",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:loreal",
+   "name": "L'Oréal Taiwan",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/loreal",
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
@@ -1942,6 +1952,16 @@
    "ai_jobs": 0
   },
   {
+   "id": "yourator:GEEVERGREEN",
+   "name": "GEEVERGREEN",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/GEEVERGREEN",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
    "id": "yourator:apex",
    "name": "寶碩財務科技",
    "name_zh": "",
@@ -2307,18 +2327,18 @@
   }
  ],
  "stats": {
-  "taiwan_jobs_scanned": 6430,
-  "ai_jobs": 343
+  "taiwan_jobs_scanned": 6438,
+  "ai_jobs": 338
  },
  "llm_usage": {
   "model": "claude-opus-5-5",
-  "calls": 7,
-  "classified": 7,
-  "input_tokens": 15969,
-  "output_tokens": 1020,
+  "calls": 2,
+  "classified": 2,
+  "input_tokens": 5287,
+  "output_tokens": 243,
   "cache_read_input_tokens": 0,
   "cache_creation_input_tokens": 0,
-  "cost_usd": 0.0843,
+  "cost_usd": 0.026,
   "pending": 0
  },
  "jobs": [
@@ -2403,46 +2423,6 @@
    "llm": true
   },
   {
-   "uid": "qualcomm:3097327",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "company_zh": "高通",
-   "group": "global_tech",
-   "via": "",
-   "title": "Senior/Staff AI Model Optimization Architect (Hsinchu/Taipei)",
-   "url": "https://careers.qualcomm.com/careers/job/446721334587",
-   "location": "Hsinchu City, Taiwan / Taipei, Taipei City, Taiwan",
-   "city": "新竹",
-   "department": "Machine Learning Engineering",
-   "posted_at": "2026-09-30",
-   "first_seen": "2026-09-30",
-   "score": 96.2,
-   "rule_score": 100.0,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Model",
-    "foundation models",
-    "LLMs",
-    "Machine Learning",
-    "ML",
-    "multimodal",
-    "ONNX"
-   ],
-   "seniority": "staff_plus",
-   "skills": [
-    "PyTorch",
-    "torch.compile / TorchDynamo",
-    "Triton",
-    "ONNX",
-    "KVcache",
-    "distributed inference"
-   ],
-   "summary": "主導LLM/VLM/擴散模型在高通推論加速器上的模型轉換、核心融合與推論效能最佳化",
-   "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm is leveraging its strengths in compute, connectivity, and AI acceleration to play a central role in the evolution of Cloud AI",
-   "llm": true
-  },
-  {
    "uid": "qualcomm:3093854",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -2480,6 +2460,46 @@
    ],
    "summary": "研發影像與影片深度估計及密集場景理解模型，並優化部署於邊緣裝置",
    "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: We are seeking a highly motivated Senior AI Engineer to develop next-generation AI models for depth estimation and dense scene underst",
+   "llm": true
+  },
+  {
+   "uid": "qualcomm:3097327",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "company_zh": "高通",
+   "group": "global_tech",
+   "via": "",
+   "title": "Senior/Staff AI Model Optimization Architect (Hsinchu/Taipei)",
+   "url": "https://careers.qualcomm.com/careers/job/446721334587",
+   "location": "Hsinchu City, Taiwan / Taipei, Taipei City, Taiwan",
+   "city": "新竹",
+   "department": "Machine Learning Engineering",
+   "posted_at": "2026-09-30",
+   "first_seen": "2026-09-30",
+   "score": 96.2,
+   "rule_score": 100.0,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI Model",
+    "foundation models",
+    "LLMs",
+    "Machine Learning",
+    "ML",
+    "multimodal",
+    "ONNX"
+   ],
+   "seniority": "staff_plus",
+   "skills": [
+    "PyTorch",
+    "torch.compile / TorchDynamo",
+    "Triton",
+    "ONNX",
+    "KVcache",
+    "distributed inference"
+   ],
+   "summary": "主導LLM/VLM/擴散模型在高通推論加速器上的模型轉換、核心融合與推論效能最佳化",
+   "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm is leveraging its strengths in compute, connectivity, and AI acceleration to play a central role in the evolution of Cloud AI",
    "llm": true
   },
   {
@@ -2798,46 +2818,6 @@
    ],
    "summary": "開發LiteRT與QNN推論執行環境，於高通NPU上部署並優化LLM模型",
    "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: About the Team and What You Will Build Our team maintains the software that runs AI and LLM models on Qualcomm's NPU, working hand in",
-   "llm": true
-  },
-  {
-   "uid": "amd:97680",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
-   "via": "",
-   "title": "AI Software Development Engineer",
-   "url": "https://careers.amd.com/careers-home/jobs/97680",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Engineering",
-   "posted_at": "2026-11-17",
-   "first_seen": "2026-11-17",
-   "score": 91.9,
-   "rule_score": 91.5,
-   "category": "llm_genai",
-   "matched": [
-    "agentic",
-    "AI",
-    "AI Software",
-    "GPU kernel",
-    "inference optimization",
-    "large language model",
-    "machine learning",
-    "model training"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Python",
-    "vLLM",
-    "ROCm",
-    "HIP/Triton",
-    "LLM inference optimization",
-    "Kubernetes"
-   ],
-   "summary": "開發vLLM語意路由器，訓練並優化決策模型於AMD GPU上的LLM路由與推論",
-   "snippet": "…Every request needs a decision: which model should answer, at what cost, and under which safety and privacy policies. We build the layer that makes that decision. vLLM Semantic Router (vllm-sr) is that layer, built in the open as part of the vLLM ecosystem. D",
    "llm": true
   },
   {
@@ -5776,7 +5756,7 @@
    "location": "台灣 高雄",
    "city": "高雄",
    "department": "InformationEngineering",
-   "posted_at": "2026-12-03",
+   "posted_at": "2026-12-04",
    "first_seen": "2026-11-23",
    "score": 73.5,
    "rule_score": 69.0,
@@ -7065,39 +7045,6 @@
    "llm": true
   },
   {
-   "uid": "mediatek:MTK120260629001",
-   "company_id": "mediatek",
-   "company": "MediaTek",
-   "company_zh": "聯發科",
-   "group": "tw_semi",
-   "via": "",
-   "title": "AI Software Tool Engineer",
-   "url": "https://careers.mediatek.com/en/jobs/MTK120260629001",
-   "location": "HsinChu, Taiwan",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-06-28",
-   "first_seen": "2026-06-28",
-   "score": 65.6,
-   "rule_score": 58.5,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI agent",
-    "AI Software"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "AI agent harness",
-    "software engineering systems",
-    "system design",
-    "performance analysis"
-   ],
-   "summary": "開發整合AI代理框架與軟體工程系統，提升軟體開發流程效率",
-   "snippet": "1. Develop and integrate AI agent harness 2. Develop and integrate software engineering system to improve software development lifecycle 3. Collect / analyze system requirement & system design 4. Support urgent system function or performance problem #LI-AMY",
-   "llm": true
-  },
-  {
    "uid": "winbond:1363023966",
    "company_id": "winbond",
    "company": "Winbond",
@@ -8289,44 +8236,6 @@
    ],
    "summary": "晶圓廠AI/大數據實習，協助資料前處理、AI平台維運及演算法模型開發",
    "snippet": "…*每週至少實習2天，實習期需達6個月(含)以上(寒暑假可全職) 需求條件 科系1：資訊工程相關 科系2：數理統計相關 科系3：工業工程相關 其他： 1. 熟悉Python語法，具課程經驗或個人練習經驗 2. 對數位轉型/大數據分析/人工智慧技術開發具有高度熱誠 3. 良好的溝通和團隊合作。 4. 備機器學習/深度學習/生成式AI專案(題)經驗者佳。 5. 具Python, Django, BI, c#, JAVA, C++等程式開發經驗者佳。 6. 每週至少實習2天，實習期需達6個月(含)以上(寒暑假可全職) ‌",
-   "llm": true
-  },
-  {
-   "uid": "appier:1501726",
-   "company_id": "appier",
-   "company": "Appier",
-   "company_zh": "沛星互動",
-   "group": "tw_software",
-   "via": "",
-   "title": "Data Scientist, Analytics",
-   "url": "https://job-boards.greenhouse.io/appier/jobs/1501726",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Scientist",
-   "posted_at": "2026-09-21",
-   "first_seen": "2026-09-21",
-   "score": 58.5,
-   "rule_score": 69.0,
-   "category": "data_sci",
-   "matched": [
-    "Agentic",
-    "AI",
-    "Data Scien",
-    "LLMs",
-    "machine learning",
-    "ML"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "A/B testing",
-    "Python",
-    "SQL",
-    "PySpark",
-    "causal inference",
-    "machine learning"
-   ],
-   "summary": "分析廣告競價與用戶數據，透過A/B測試找出提升廣告成效的機會",
-   "snippet": "About Appier Appier is an AI-native Agentic AI as a Service (AaaS) company that uses artificial intelligence (AI) to power business decision-making. Founded in 2012 with a vision of democratizing AI, Appier’s mission is turning AI into ROI by making software i",
    "llm": true
   },
   {
@@ -9806,7 +9715,7 @@
    "location": "Hong Kong; Singapore; Taiwan",
    "city": "台灣",
    "department": "Social & Content",
-   "posted_at": "2026-12-02",
+   "posted_at": "2026-12-04",
    "first_seen": "2026-11-23",
    "score": 49.9,
    "rule_score": 19.5,
@@ -10571,80 +10480,6 @@
    "llm": true
   },
   {
-   "uid": "appier:7267131",
-   "company_id": "appier",
-   "company": "Appier",
-   "company_zh": "沛星互動",
-   "group": "tw_software",
-   "via": "",
-   "title": "Senior Software Engineer, Backend Development (Playable Ads)",
-   "url": "https://job-boards.greenhouse.io/appier/jobs/7267131",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Engineering",
-   "posted_at": "2026-09-21",
-   "first_seen": "2026-09-21",
-   "score": 44.2,
-   "rule_score": 42.0,
-   "category": "ai_adjacent",
-   "matched": [
-    "Agentic",
-    "AI",
-    "LLM",
-    "ML",
-    "MLOps"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "C#",
-    "ASP.NET Core",
-    "PostgreSQL",
-    "Kafka",
-    "Docker",
-    "MLOps"
-   ],
-   "summary": "為AI互動廣告打造可擴展後端服務，並協助ML團隊建置模型部署與MLOps流程",
-   "snippet": "About Appier Appier is an AI-native Agentic AI as a Service (AaaS) company that uses artificial intelligence (AI) to power business decision-making. Founded in 2012 with a vision of democratizing AI, Appier’s mission is turning AI into ROI by making software i",
-   "llm": true
-  },
-  {
-   "uid": "winbond:1360220866",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) Senior CAD Engineer",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-Senior-CAD-Engineer/1360220866/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-12-02",
-   "score": 44.2,
-   "rule_score": 42.0,
-   "category": "ai_adjacent",
-   "matched": [
-    "AI",
-    "AI 應用",
-    "AI/ML",
-    "LLM",
-    "Prompt Engineer"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "EDA",
-    "Tcl",
-    "Python",
-    "Perl",
-    "Cadence/Synopsys/Siemens",
-    "LLM Prompt Engineering"
-   ],
-   "summary": "維護優化DRAM EDA設計流程，並導入LLM加速腳本撰寫與錯誤日誌分析",
-   "snippet": "…CAD 工作經驗：具備 5 年以上 EDA/CAD 相關工作經驗，熟悉 Cadence/Synopsys/Siemens 工具鏈。 2. 程式開發：精通 Tcl 腳本與 Linux 環境操作。 3. AI 應用意願：具備強烈的學習意願，願意接觸並學習 LLM 提示工程 (Prompt Engineering) 或簡單的 AI 模型應用。 4. 具備豐富的專案解決經驗，能獨立處理複雜的設計環境問題，並展現對新技術（AI/ML）的高度好奇心。",
-   "llm": true
-  },
-  {
    "uid": "foxconn:08defc39efe613a7befb8586d5a87e67",
    "company_id": "foxconn",
    "company": "Hon Hai / Foxconn",
@@ -10951,6 +10786,41 @@
    "llm": true
   },
   {
+   "uid": "amd:96088",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "Lead HPC & AI Performance Engineer - Center of Excellence",
+   "url": "https://careers.amd.com/careers-home/jobs/96088",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Engineering",
+   "posted_at": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "score": 40.9,
+   "rule_score": 28.5,
+   "category": "ai_adjacent",
+   "matched": [
+    "AI",
+    "CUDA",
+    "PyTorch"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "HIP",
+    "CUDA",
+    "MPI",
+    "OpenMP",
+    "Fortran/C/C++",
+    "PyTorch"
+   ],
+   "summary": "協助客戶將科學計算HPC應用移植並最佳化至AMD GPU，兼及HPC/AI融合工作流程",
+   "snippet": "…They will apply advanced performance engineering techniques across CPU and GPU execution paths; implement MPI, HIP, CUDA, and OpenMP parallel programming models; leverage HPC profiling tools; and contribute to emerging converged HPC/AI workflows. The ideal ca",
+   "llm": true
+  },
+  {
    "uid": "binance:5002365101",
    "company_id": "binance",
    "company": "Binance",
@@ -11117,33 +10987,6 @@
    "seniority": "unknown",
    "skills": [],
    "summary": "於投資公司進行量化資料分析，支援投資研究與策略決策",
-   "snippet": "",
-   "llm": true
-  },
-  {
-   "uid": "yourator:cyberon:47742",
-   "company_id": "yourator:cyberon",
-   "company": "賽微科技 Cyberon",
-   "company_zh": "",
-   "group": "tw_startup",
-   "via": "Yourator",
-   "title": "Enterprise AI Platform Product Manager",
-   "url": "https://www.yourator.co/companies/cyberon/jobs/47742",
-   "location": "台灣 新北市",
-   "city": "新北",
-   "department": "",
-   "posted_at": "",
-   "first_seen": "2000-01-01",
-   "score": 40.5,
-   "rule_score": 27.0,
-   "category": "ai_adjacent",
-   "matched": [
-    "AI",
-    "AI Platform"
-   ],
-   "seniority": "unknown",
-   "skills": [],
-   "summary": "負責企業AI平台產品規劃與管理，協調開發與市場需求",
    "snippet": "",
    "llm": true
   },
