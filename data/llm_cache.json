@@ -2873,6 +2873,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"3f00382691e08225": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"MATLAB",
+"Python",
+"data analysis",
+"statistical analysis",
+"semiconductor manufacturing",
+"root cause analysis"
+],
+"summary_zh": "支援客戶端晶圓檢測設備應用，進行工具效能評估、數據分析與問題排除",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "3f73d45daf011ade": {
 "relevance": 40,
 "category": "ai_adjacent",
@@ -3014,6 +3030,22 @@
 "英文溝通"
 ],
 "summary_zh": "負責伺服器與AI伺服器新產品專案時程、成本與跨部門客戶協調管理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"42297a6d912a2f8a": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+".NET Core",
+"React",
+"TypeScript",
+"RESTful APIs",
+"CI/CD",
+"SQL"
+],
+"summary_zh": "開發維護內部商業智慧平台的全端網頁應用，使用.NET Core與React",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3266,6 +3298,22 @@
 "AI model APIs"
 ],
 "summary_zh": "為幣安KYC合規團隊開發內部網頁應用，整合第三方API與AI模型。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"48d58bebc794c4d2": {
+"relevance": 2,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"HS code classification",
+"ECCN",
+"SAP GTS",
+"Internal Compliance Program (ICP)",
+"customs declaration",
+"export licensing"
+],
+"summary_zh": "負責台灣進出口法規遵循、HS編碼與ECCN審查及出口許可申請",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3852,6 +3900,22 @@
 "Python"
 ],
 "summary_zh": "為高通Cloud AI加速器轉換、優化與部署LLM等模型推論效能並開發Triton核心",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"539afba6557bfcb4": {
+"relevance": 88,
+"category": "llm_genai",
+"seniority": "senior",
+"skills": [
+"Python",
+"AI agent design and multi-agent systems",
+"Context engineering",
+"Claude Code",
+"Supervised fine-tuning (SFT)",
+"Golang"
+],
+"summary_zh": "為資安產品設計並上線LLM代理、多代理系統及評估與AI基礎設施",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7413,6 +7477,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"9fde4345f8389959": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"Semiconductor process",
+"Recipe optimization",
+"Data analysis",
+"Tool installation and qualification",
+"Troubleshooting",
+"MS Office"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "9ff823a24e1f8857": {
 "relevance": 85,
 "category": "llm_genai",
@@ -9115,6 +9195,20 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"cb1ba57dde5524d5": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"semiconductor process knowledge",
+"project management",
+"presentation",
+"report writing"
+],
+"summary_zh": "駐廠支援客戶導入KLA半導體檢測量測設備，提升良率並維護客戶關係",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "cb8b8e046ca91863": {
 "relevance": 85,
 "category": "llm_genai",
@@ -9633,6 +9727,22 @@
 "ML Deployment"
 ],
 "summary_zh": "於聯發科AI團隊開發ML基礎架構與加速器，針對NPU優化並部署先進深度學習模型",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"d73c5a7d933bdec3": {
+"relevance": 88,
+"category": "ml",
+"seniority": "senior",
+"skills": [
+"deep learning",
+"machine learning",
+"MLOPS",
+"data mining",
+"Apache Spark",
+"airflow"
+],
+"summary_zh": "於AI Lab訓練大規模深度學習模型，將最新演算法應用於資安領域",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -10886,6 +10996,22 @@
 "AI 開發工具鏈"
 ],
 "summary_zh": "領導平台工程團隊，規劃AI SDLC平台與Agentic DevSecOps、雲原生SRE架構",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"f50da1bfcbe18599": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"optical metrology modeling",
+"SCD metrology",
+"thin film metrology",
+"recipe development",
+"data analysis",
+"machine learning"
+],
+"summary_zh": "管理台灣應用團隊，支援客戶光學薄膜與SCD量測配方開發及技術服務",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
