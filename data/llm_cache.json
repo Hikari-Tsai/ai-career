@@ -2889,6 +2889,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"3f93a7ffe8d5b3ed": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "staff_plus",
+"skills": [
+"openBMC",
+"Linux driver development",
+"C/C++",
+"Redfish/PLDM/MCTP",
+"I2C/PCIe",
+"robot framework"
+],
+"summary_zh": "主導Google資料中心伺服器BMC韌體開發、驗證與製造測試策略",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "3ff9efea8cc1c114": {
 "relevance": 65,
 "category": "ml",
