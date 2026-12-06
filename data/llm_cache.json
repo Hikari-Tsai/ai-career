@@ -7701,6 +7701,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a431ef6a447b3e48": {
+"relevance": 8,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"e-Beam systems",
+"electro-optical systems",
+"root cause analysis",
+"python scripting",
+"Design of Experiments",
+"system calibration"
+],
+"summary_zh": "於客戶端負責電子束檢測系統整合、校正、除錯與新功能開發",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a454cde92328c942": {
 "relevance": 55,
 "category": "data_sci",
@@ -8231,6 +8247,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"b09f99b1fa0cbde6": {
+"relevance": 72,
+"category": "cv_nlp",
+"seniority": "manager",
+"skills": [
+"C++",
+"CUDA",
+"machine learning",
+"deep learning",
+"image processing",
+"anomaly detection"
+],
+"summary_zh": "帶領光罩檢測演算法團隊，以C++/CUDA開發影像異常檢測ML與傳統演算法並支援客戶",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "b0e1875d023374c6": {
 "relevance": 40,
 "category": "ai_adjacent",
@@ -8385,6 +8417,22 @@
 "Distributed systems"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"b424e7047a486244": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"EUV tools",
+"semiconductor processing equipment",
+"reticle equipment",
+"data analysis",
+"technical training",
+"serviceability validation"
+],
+"summary_zh": "負責KLA光罩檢測設備的產品服務性優化、技術支援與訓練",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11044,6 +11092,22 @@
 "自動化測試"
 ],
 "summary_zh": "負責AI伺服器產線測試程式開發、治具導入與測試問題分析解決",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"f5ab3476c01e71cf": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"recipe setup/development",
+"spectrum collection",
+"data analysis",
+"statistical analysis",
+"Excel",
+"VBA/Macro"
+],
+"summary_zh": "支援客戶半導體量測機台評估，進行數據收集、配方設定與問題排除。",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
