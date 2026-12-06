@@ -111,6 +111,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0236c1768d74124d": {
+"relevance": 78,
+"category": "cv_nlp",
+"seniority": "senior",
+"skills": [
+"Computer Vision",
+"Deep Learning",
+"Machine Learning",
+"Python",
+"Linux",
+"Git"
+],
+"summary_zh": "於客戶晶圓廠開發與評估半導體檢測用電腦視覺及深度學習演算法，並提供技術支援",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "047cd8851d73d139": {
 "relevance": 8,
 "category": "not_ai",
