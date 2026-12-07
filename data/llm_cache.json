@@ -4914,6 +4914,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"68fea27fcb5ff783": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"RTL design",
+"Verilog/SystemVerilog",
+"synthesis",
+"CDC/lint",
+"PPA optimization",
+"Tcl/Python"
+],
+"summary_zh": "負責處理器晶片前端RTL設計、合成、時序分析與PPA最佳化",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "696a68005996c599": {
 "relevance": 5,
 "category": "not_ai",
