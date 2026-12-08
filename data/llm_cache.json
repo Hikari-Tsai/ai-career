@@ -2588,6 +2588,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"37428ef3a1e18f24": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"C++",
+"object-oriented design",
+"software architecture",
+"Linux",
+"data analysis",
+"predictive modeling"
+],
+"summary_zh": "帶領光罩檢測設備軟體團隊，負責現場支援、客戶問題升級處理與C++軟體架構",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "37795661096fd315": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -3326,6 +3342,22 @@
 "伺服器產品"
 ],
 "summary_zh": "負責AI伺服器關鍵零組件策略、供應商合作、定價與需求規劃",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"4734f362878b7709": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"C/C++",
+"Linux kernel",
+"RTOS",
+"USB UVC/UAC/HID",
+"MIPI",
+"device drivers"
+],
+"summary_zh": "負責Logitech網路攝影機嵌入式韌體設計開發與驅動整合",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7989,6 +8021,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a517a736c92310bf": {
+"relevance": 72,
+"category": "cv_nlp",
+"seniority": "senior",
+"skills": [
+"Image processing",
+"Machine learning and deep learning",
+"Computer vision",
+"C/C++",
+"Python",
+"CUDA"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a608c996bc1fd4cb": {
 "relevance": 93,
 "category": "cv_nlp",
@@ -11133,6 +11181,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"eec3cf7c1ce537bb": {
+"relevance": 8,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"electron optics",
+"system-level integration",
+"root-cause analysis",
+"semiconductor capital equipment",
+"image-processing pipelines",
+"customer escalation management"
+],
+"summary_zh": "x",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "eeca83eb34fe127a": {
 "relevance": 75,
 "category": "ai_adjacent",
@@ -11693,6 +11757,21 @@
 "PoC開發"
 ],
 "summary_zh": "領導團隊於聯發科VPU開發電腦視覺SDK，協助客戶移植視覺與神經網路演算法",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"fd3fd07e5d6397e8": {
+"relevance": 2,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"職業安全衛生業務主管證照",
+"JSA風險評估",
+"施工安全稽核",
+"PPE管理",
+"承攬商安全管理"
+],
+"summary_zh": "於客戶廠區執行安全巡檢、施工稽核與承攬商安全管理的EHS約聘工程師",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
