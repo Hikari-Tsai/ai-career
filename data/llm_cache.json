@@ -451,6 +451,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0b28451679537ceb": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"CPU/system architecture",
+"PostgreSQL",
+"Kubernetes",
+"AWS/Azure/GCP",
+"AMD uProf",
+"Kafka/Spark"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "0bac69a7f1f26080": {
 "relevance": 30,
 "category": "ai_adjacent",
@@ -1822,6 +1838,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"27aa4b30184a199a": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "staff_plus",
+"skills": [
+"BMC",
+"openBMC",
+"Linux driver development",
+"C/C++",
+"Redfish/PLDM/MCTP",
+"I2C/PCIe"
+],
+"summary_zh": "負責Google資料中心伺服器BMC韌體元件、驅動驗證與製造測試策略",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "27cbb065139261b0": {
 "relevance": 5,
 "category": "not_ai",
@@ -2465,6 +2497,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"367de23ba6946cd5": {
+"relevance": 88,
+"category": "llm_genai",
+"seniority": "mid",
+"skills": [
+"LLMs",
+"agent development",
+"SFT",
+"RL",
+"Python",
+"intrusion detection"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "36868edee6aaf148": {
 "relevance": 88,
 "category": "ml",
@@ -2537,6 +2585,18 @@
 "algorithms"
 ],
 "summary_zh": "於Cadence Conformal團隊研發邏輯等價驗證演算法，部分涉及機器學習應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"37795661096fd315": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"專案管理",
+"AI Server"
+],
+"summary_zh": "負責和碩AI伺服器研發專案的進度、資源與跨部門協調管理",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3732,6 +3792,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"504b0c090f4d11e9": {
+"relevance": 88,
+"category": "ml",
+"seniority": "mid",
+"skills": [
+"recommendation systems",
+"machine learning personalization",
+"PyTorch",
+"TensorFlow",
+"search recommendation",
+"large-scale application development"
+],
+"summary_zh": "為幣安內容生態設計並開發搜尋推薦系統與機器學習個人化模型",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "5067a7c293d5bf83": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -3965,6 +4041,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"54d9896071d5a2f4": {
+"relevance": 38,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"zero-touch provisioning",
+"IPAM",
+"BGP",
+"spine-leaf/Clos",
+"Python",
+"network automation"
+],
+"summary_zh": "負責AI加速器叢集資料中心網路拓撲設計、IP規劃與交換器自動化部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "54ef6bc4f961c437": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -4009,6 +4101,20 @@
 "GPU computing"
 ],
 "summary_zh": "協助台灣學研與政府導入NVIDIA科學AI與物理AI方案，設計並優化GPU上的AI工作流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"56cd8cfa96a81adf": {
+"relevance": 38,
+"category": "ai_hw",
+"seniority": "junior",
+"skills": [
+"Firmware",
+"BMC",
+"BIOS",
+"Linux"
+],
+"summary_zh": "研發替代役職缺，負責AI伺服器軟體與韌體開發維護",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5591,6 +5697,19 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"77451c71a325f9b6": {
+"relevance": 72,
+"category": "llm_genai",
+"seniority": "junior",
+"skills": [
+"AI Agent",
+"Full-Stack",
+"LLM"
+],
+"summary_zh": "和碩研發替代役職缺，開發AI Agent相關全端應用系統",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "775928ce8996ee5b": {
 "relevance": 95,
 "category": "llm_genai",
@@ -5604,6 +5723,22 @@
 "distributed inference"
 ],
 "summary_zh": "主導LLM/VLM/擴散模型在高通推論加速器上的模型轉換、核心融合與推論效能最佳化",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"77bb153f4a49f38e": {
+"relevance": 80,
+"category": "mlops_infra",
+"seniority": "senior",
+"skills": [
+"Machine Learning infrastructure",
+"performance profiling",
+"model deployment",
+"distributed computing",
+"GPUs",
+"TPUs"
+],
+"summary_zh": "優化Google Cloud AI基礎設施上的訓練與推論效能，並支援雲端客戶部署AI/ML工作負載",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5664,6 +5799,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"7995b42d0b9ed24e": {
+"relevance": 38,
+"category": "mlops_infra",
+"seniority": "mid",
+"skills": [
+"Kubernetes",
+"DCIM",
+"Go",
+"DNS/DHCP",
+"bare-metal provisioning",
+"Temporal"
+],
+"summary_zh": "開發資料中心上線服務與DCIM模型，支援AI加速器叢集基礎設施部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "79e32436ef8653b2": {
 "relevance": 55,
 "category": "ai_adjacent",
@@ -5677,6 +5828,22 @@
 "AI/ML model deployments"
 ],
 "summary_zh": "擔任Google Cloud前線部署工程師，設計企業AI方案架構整合並排除客戶導入問題",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"7a0a334a63ab5fca": {
+"relevance": 45,
+"category": "ai_hw",
+"seniority": "junior",
+"skills": [
+"Python",
+"Go",
+"test automation/CI",
+"BMC/BIOS firmware",
+"TPU clusters",
+"ML benchmarks (MaxText, vLLM)"
+],
+"summary_zh": "為地端TPU AI超級電腦建置韌體與軟體發佈的自動化驗證測試流程",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -6952,6 +7119,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"91d937887994a427": {
+"relevance": 66,
+"category": "mlops_infra",
+"seniority": "mid",
+"skills": [
+"distributed systems",
+"large-scale infrastructure",
+"GPU/TPU AI clusters",
+"cluster interconnects and networking",
+"hybrid/on-prem cloud",
+"training and inference workloads"
+],
+"summary_zh": "為Google Cloud混合與地端環境建置GPU/TPU大型AI叢集基礎架構，支援訓練與推論負載",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "91e873ce812e83aa": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -6965,6 +7148,31 @@
 "AI coding tools (Cursor, Copilot, Claude Code)"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"925a695afac7a1cf": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "manager",
+"skills": [
+"hardware diagnostics",
+"GPU/TPU accelerators",
+"data center automation",
+"HPC manufacturing",
+"Linux",
+"software-hardware interaction"
+],
+"summary_zh": "帶領台灣團隊開發GPU/TPU伺服器硬體診斷軟體，並與製造夥伴優化測試與維修流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"92a67d46e8057f3b": {
+"relevance": 65,
+"category": "ai_adjacent",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "和碩AI軟體應用開發職缺，負責AI相關軟體應用開發，詳細內容未提供",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7191,6 +7399,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"972e911b094af7a3": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"AWS",
+"Kubernetes (EKS)",
+"Terraform",
+"Python / Golang / Shell",
+"DDoS/WAF",
+"LLM tools usage"
+],
+"summary_zh": "負責幣安前端相關AWS雲端與K8s基礎設施維運、IaC自動化及網路安全，並運用AI工具提升維運效率",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "97fe033b1927eb29": {
 "relevance": 12,
 "category": "not_ai",
@@ -7248,6 +7472,22 @@
 "稽核追蹤"
 ],
 "summary_zh": "建置企業級AI治理與應用整合平台，整合生成式AI與Agent至既有系統並推動上線",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"99e1695ae11f203a": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "junior",
+"skills": [
+"Python",
+"C++",
+"Go",
+"Kubernetes",
+"DCIM (NetBox)",
+"networking (TCP/IP, BGP)"
+],
+"summary_zh": "為TPU資料中心建立網路fabric模型與DCIM資料，開發設備上線自動化工具",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8452,6 +8692,17 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"b505b922e2568058": {
+"relevance": 80,
+"category": "ml",
+"seniority": "junior",
+"skills": [
+"Machine Learning"
+],
+"summary_zh": "和碩研發替代役機器學習工程師，負責機器學習模型開發與應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "b5c0c63da8c76047": {
 "relevance": 12,
 "category": "not_ai",
@@ -8556,6 +8807,22 @@
 "自動化開發"
 ],
 "summary_zh": "於杰倫智能實習，協助開發 AI 應用與自動化流程工具",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"b8fbccd6f21bb1cb": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"AI 治理框架",
+"大型語言模型",
+"檢索增強生成",
+"AI Agent",
+"ISO/IEC 42001",
+"Azure OpenAI Service"
+],
+"summary_zh": "規劃企業AI治理框架、AI資產盤點與風險安全審查機制，確保AI應用合規",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9103,6 +9370,19 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"c58eaf55213b92bf": {
+"relevance": 50,
+"category": "ai_adjacent",
+"seniority": "unknown",
+"skills": [
+"LLM",
+"AI Agent",
+"產品規劃"
+],
+"summary_zh": "負責LLM與AI Agent相關產品的規劃與管理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "c5cc9c97319bfaa5": {
 "relevance": 40,
 "category": "ai_adjacent",
@@ -9176,6 +9456,22 @@
 "Matlab"
 ],
 "summary_zh": "開發相機ISP與3A、電腦視覺及機器學習演算法，並帶領研發小組",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"c93332432f74c5bb": {
+"relevance": 65,
+"category": "mlops_infra",
+"seniority": "junior",
+"skills": [
+"distributed systems",
+"large-scale infrastructure",
+"GPU/TPU",
+"AI clusters",
+"cluster interconnects and networking",
+"low level system software"
+],
+"summary_zh": "",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -10050,6 +10346,15 @@
 "DFx"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"dc8df4686a686e9d": {
+"relevance": 75,
+"category": "ml",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "和碩機器學習工程師，職缺描述未提供，推測負責機器學習模型開發與應用",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11527,6 +11832,19 @@
 "Distributed training/inference"
 ],
 "summary_zh": "開發並優化AI視覺影像演算法部署於聯發科NPU，探索生成式AI與分散式訓練",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"fe57021bad39278e": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "unknown",
+"skills": [
+"BMC",
+"韌體開發",
+"AI Server"
+],
+"summary_zh": "負責和碩AI伺服器BMC管理控制器的軟體與韌體開發",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
