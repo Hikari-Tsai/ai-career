@@ -127,6 +127,15 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"02ce442dff1395bd": {
+"relevance": 62,
+"category": "llm_genai",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "於集團資訊技術服務處開發導入AI應用，支援內部數位化需求",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "047cd8851d73d139": {
 "relevance": 8,
 "category": "not_ai",
@@ -3808,6 +3817,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"5013b7b13277ea4e": {
+"relevance": 30,
+"category": "data_sci",
+"seniority": "junior",
+"skills": [
+"SPC",
+"統計分析",
+"Python",
+"JMP",
+"Power BI",
+"Machine Learning"
+],
+"summary_zh": "負責半導體製程SPC品質監控與異常分析，運用數據分析及AI工具推動自動化",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "5020a93f91b6054e": {
 "relevance": 38,
 "category": "ai_adjacent",
@@ -6178,6 +6203,15 @@
 "vLLM"
 ],
 "summary_zh": "於離線內網部署與微調開源LLM及RAG，打造EDA維運AI代理與日誌診斷工具",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"811b3a4178898312": {
+"relevance": 65,
+"category": "data_sci",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "於集團資訊技術服務處擔任資料科學家，進行資料分析與建模（職缺描述未提供細節）",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8828,6 +8862,22 @@
 "audio codec"
 ],
 "summary_zh": "開發、維護並優化嵌入式DSP上的音訊演算法與codec",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"b6fc2af7257f38dc": {
+"relevance": 90,
+"category": "ml",
+"seniority": "intern",
+"skills": [
+"Python",
+"recommendation",
+"RAG",
+"agent",
+"chatbots",
+"feature engineering"
+],
+"summary_zh": "協助資深科學家開發用戶預測、推薦系統及LLM代理與聊天機器人等行銷ML應用",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
