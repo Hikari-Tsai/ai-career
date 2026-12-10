@@ -152,6 +152,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"049051a93fc38774": {
+"relevance": 85,
+"category": "llm_genai",
+"seniority": "mid",
+"skills": [
+"multi-agent orchestration",
+"RAG",
+"MCP (Model Context Protocol)",
+"knowledge graph",
+"TypeScript",
+"Anthropic Claude API"
+],
+"summary_zh": "打造多代理AI平台，以LLM代理、RAG與知識圖譜自動管理晶片專案風險",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "04b745b8d314797e": {
 "relevance": 62,
 "category": "ai_hw",
@@ -361,6 +377,22 @@
 "AI/ML defect detection"
 ],
 "summary_zh": "負責Intel EMIB-T先進封裝基板供應商良率提升、缺陷改善與製程管控",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"0894eac18929a874": {
+"relevance": 70,
+"category": "mlops_infra",
+"seniority": "manager",
+"skills": [
+"Large Language Models (LLMs)",
+"Machine Learning infrastructure",
+"model deployment",
+"performance optimization",
+"GPUs",
+"TPUs"
+],
+"summary_zh": "帶領工程團隊打造Google Cloud AI/ML基礎設施工具與開發者體驗",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -1441,6 +1473,21 @@
 "timing and power optimization"
 ],
 "summary_zh": "負責CPU/GPU及AI處理器晶片的RTL到GDS實體設計與簽核（約聘）",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"1e9de290443b69bb": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"Log分析",
+"8D Analysis",
+"文件管理",
+"Excel",
+"VBA"
+],
+"summary_zh": "AI伺服器產品電性異常Log分析、生產文件管理與行政支援",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7233,6 +7280,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"9290e683ba34fd86": {
+"relevance": 30,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"MS Project",
+"JIRA",
+"Excel",
+"AI agents",
+"Python",
+"MongoDB"
+],
+"summary_zh": "支援晶片專案排程、人力與財務追蹤，並協助擴充內部AI平台儀表板與代理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "92a67d46e8057f3b": {
 "relevance": 65,
 "category": "ai_adjacent",
@@ -9934,6 +9997,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"cf507047b0498edb": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Go",
+"Java",
+"React",
+"recommendation systems",
+"high-concurrency systems",
+"Cursor / Copilot / Claude Code"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "cf74f7383594c75f": {
 "relevance": 25,
 "category": "not_ai",
@@ -10759,6 +10838,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"e36d800f6475a44d": {
+"relevance": 30,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"Python",
+"Linux",
+"post-silicon validation",
+"Automated Test Equipment",
+"DFT",
+"PCIE"
+],
+"summary_zh": "為AMD資料中心GPU開發製造測試方案與自動化診斷，提升良率與品質",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "e38cd77739104138": {
 "relevance": 25,
 "category": "not_ai",
@@ -11345,6 +11440,22 @@
 "LLM APIs"
 ],
 "summary_zh": "以Python/Go開發與維運雲端後端服務及API，並運用AI工具加速開發",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"f08163d5559f2a83": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"FinFET/GAA",
+"CP/FT yield analysis",
+"WAT/SPC/DOE",
+"CoWoS/SoIC",
+"Python/SQL",
+"AI agents/LLM tools"
+],
+"summary_zh": "負責FPGA/ASIC先進製程晶片導入、良率提升與晶圓廠量產協調",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11945,6 +12056,22 @@
 "Vite"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"fdd3775937a85ddc": {
+"relevance": 50,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"C/C++",
+"CUDA",
+"Python",
+"MPI",
+"deep learning surrogate models",
+"Agentic AI"
+],
+"summary_zh": "為Calibre EDA工具開發高效能數值模擬軟體，結合GPU加速與AI代理模型",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
