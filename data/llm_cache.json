@@ -136,6 +136,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0313c8a9e5ff8c3a": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"BSP",
+"Android",
+"platform software architecture",
+"Generative AI",
+"agentic systems",
+"system optimization"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "047cd8851d73d139": {
 "relevance": 8,
 "category": "not_ai",
@@ -1646,6 +1662,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"2134d43dd98feefd": {
+"relevance": 38,
+"category": "ai_hw",
+"seniority": "manager",
+"skills": [
+"AI server hardware",
+"system hardware engineering",
+"compute",
+"storage",
+"networking",
+"product lifecycle management"
+],
+"summary_zh": "領導跨領域團隊負責AI企業伺服器系統硬體開發與全生命週期管理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "21396d43bdf28b33": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -2297,6 +2329,22 @@
 "Scala"
 ],
 "summary_zh": "於國泰金控數數發中心開發資料科學相關程式與系統",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"3093f9be01310d67": {
+"relevance": 38,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"Cadence Advanced Package Designer (APD)",
+"Mentor Expedition",
+"2.5D/3D advanced packaging",
+"package substrate design",
+"DFM",
+"design automation and scripting"
+],
+"summary_zh": "為Google TPU等ML加速器設計2.5D/3D先進封裝基板佈局與驗證",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -4192,6 +4240,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"55ee0cf2e29fac61": {
+"relevance": 62,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"system-level performance modeling",
+"AI workload analysis",
+"LLM",
+"AI accelerators",
+"memory systems",
+"interconnect topologies"
+],
+"summary_zh": "為次世代AI資料中心伺服器建立系統效能模型，分析LLM工作負載瓶頸並驅動架構決策",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "55ee8a3167fc68f6": {
 "relevance": 68,
 "category": "ai_adjacent",
@@ -5964,6 +6028,22 @@
 "Linux"
 ],
 "summary_zh": "為顯示器電子束檢測設備開發與除錯C/C++設備控制軟體",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"7a7176070127443d": {
+"relevance": 82,
+"category": "llm_genai",
+"seniority": "unknown",
+"skills": [
+"generative AI",
+"LLMs",
+"RTL design",
+"RTL optimization",
+"simulation testbench generation",
+"formal testbench generation"
+],
+"summary_zh": "應用LLM於RTL設計、優化與測試平台生成，推動數位設計自動化",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8134,6 +8214,21 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a5df507cb4167855": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "manager",
+"skills": [
+"AI server hardware",
+"system hardware engineering",
+"compute",
+"storage",
+"networking"
+],
+"summary_zh": "領導跨領域團隊負責AI企業伺服器硬體系統的全生命週期開發",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a608c996bc1fd4cb": {
 "relevance": 93,
 "category": "cv_nlp",
@@ -8320,6 +8415,22 @@
 "Instinct GPU"
 ],
 "summary_zh": "管理AMD位於德美的HPC/AI叢集，確保運作並協助客戶優化EPYC與Instinct系統配置",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"aade847567212f6f": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "staff_plus",
+"skills": [
+"system architecture definition",
+"electrical design",
+"prototyping",
+"layout debugging",
+"validation",
+"sourcing"
+],
+"summary_zh": "負責Dell AI伺服器電路硬體設計、原型開發與驗證的首席電機工程師",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8536,6 +8647,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"af1f79bd64a099e6": {
+"relevance": 40,
+"category": "ai_hw",
+"seniority": "manager",
+"skills": [
+"AI server hardware",
+"compute",
+"storage",
+"networking",
+"system engineering",
+"team leadership"
+],
+"summary_zh": "帶領跨領域團隊負責AI企業伺服器硬體平台的系統工程與產品生命週期",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "af2a0838f2e7b087": {
 "relevance": 8,
 "category": "not_ai",
@@ -8581,6 +8708,22 @@
 "PCB/schematic review"
 ],
 "summary_zh": "定義機器人與邊緣Physical AI平台硬體架構，整合即時控制與AI推論並協同台灣IPC夥伴",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"af92055b150c0ec0": {
+"relevance": 20,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"NPI",
+"DFM/DFA/DFT",
+"DFMEA/PFMEA",
+"SMT assembly",
+"JMP/Minitab/Python",
+"GPU server manufacturing"
+],
+"summary_zh": "負責AWS GPU加速伺服器的新產品導入製造、良率提升、測試策略與ODM產線除錯",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8971,6 +9114,21 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"b8c84c08e1cc98c5": {
+"relevance": 65,
+"category": "ai_adjacent",
+"seniority": "unknown",
+"skills": [
+"AI system architecture",
+"model inference",
+"application pipeline",
+"performance optimization",
+"requirements analysis"
+],
+"summary_zh": "分析AI應用系統需求與瓶頸，優化模型推論與應用流程效能",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "b8fbccd6f21bb1cb": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -9016,6 +9174,22 @@
 "DIP波峰焊"
 ],
 "summary_zh": "AI伺服器產線SMT設備與光學檢測程式維護及製程品質監控",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"b9bdf798f6961943": {
+"relevance": 62,
+"category": "mlops_infra",
+"seniority": "senior",
+"skills": [
+"Kubernetes",
+"Terraform",
+"GCP",
+"GPU infrastructure",
+"CI/CD",
+"WireGuard"
+],
+"summary_zh": "為機器人與AI團隊建置維運雲端與地端基礎設施、CI/CD及GPU訓練推論環境",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9886,6 +10060,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"cda20b308ccaa04c": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "unknown",
+"skills": [
+"Unity",
+"C#",
+"OpenXR",
+"AR Foundation",
+"SLAM",
+"電腦視覺"
+],
+"summary_zh": "以Unity開發ASUS AR眼鏡應用與空間互動功能，並探索AI創新應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "cdf1b8beda61b18c": {
 "relevance": 3,
 "category": "not_ai",
@@ -9994,6 +10184,22 @@
 "AWS/Azure/GCP"
 ],
 "summary_zh": "於資安產品中開發機器學習模型，涵蓋資料標註、特徵工程、訓練驗證與產品化",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"cf1bb87fe7010174": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Payroll",
+"Compensation & Benefits",
+"HRIS",
+"Microsoft Excel",
+"Taiwan Labor Standards Act",
+"Generative AI tools"
+],
+"summary_zh": "",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11871,6 +12077,22 @@
 "Data Governance"
 ],
 "summary_zh": "建置與維運Databricks、Azure等企業雲端資料平台與資料管線，支援BI與AI應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"fbe3acb9e67e92f3": {
+"relevance": 8,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"電子電路線路圖",
+"示波器",
+"電表",
+"焊接",
+"Linux",
+"Office"
+],
+"summary_zh": "負責AI伺服器產線生產問題分析、測試流程規劃與良率改善",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
