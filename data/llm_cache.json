@@ -1024,6 +1024,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"16798dc8c787f623": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Quality Engineering",
+"System Validation",
+"Test Automation",
+"Data Science",
+"Telemetry & Analytics",
+"Technical Program Leadership"
+],
+"summary_zh": "HP台北Agentic AI團隊技術主管，負責AI PC平台的品質驗證、測試與數據分析",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "1699e26cef3439c3": {
 "relevance": 30,
 "category": "ai_adjacent",
