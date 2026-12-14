@@ -1360,6 +1360,18 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"1c2529ef71415fcc": {
+"relevance": 72,
+"category": "mlops_infra",
+"seniority": "senior",
+"skills": [
+"ML Infrastructure",
+"ML Platform"
+],
+"summary_zh": "資深工程師，負責建置與維運趨勢科技的機器學習基礎設施與平台",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "1c58bb797e11d59e": {
 "relevance": 80,
 "category": "ml",
@@ -4395,6 +4407,22 @@
 "workflow automation"
 ],
 "summary_zh": "管理華碩全球新聞室內容與SEO，並導入AI代理自動化行銷傳播流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"59484523dd6cc73f": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"mechatronics",
+"Mechanical Engineering",
+"Electrical Engineering",
+"Systems Engineering",
+"data analysis",
+"design documentation"
+],
+"summary_zh": "參與KLA Surfscan與Wafersight新產品導入，確保設計可靠性與可維護性",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7926,6 +7954,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"9ef5e09587af53dc": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"semiconductor equipment installation",
+"calibration",
+"troubleshooting",
+"electro-optical systems",
+"schematics reading",
+"mechanical assembly"
+],
+"summary_zh": "於客戶廠區安裝、校準及維修KLA半導體檢測設備，需高比例出差",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "9f07719390e98586": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -8150,6 +8194,15 @@
 "system integration"
 ],
 "summary_zh": "為KLA半導體檢測設備客戶提供技術支援、故障排除與問題升級處理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a3348f2b1d767f42": {
+"relevance": 80,
+"category": "ml",
+"seniority": "senior",
+"skills": [],
+"summary_zh": "趨勢科技資深AI工程師，職缺描述未提供，推測負責AI模型開發與應用",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9426,6 +9479,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"c04a376c5c4f654a": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"Functional Safety",
+"HARA",
+"FMEA / FMEDA",
+"Fault Tree Analysis (FTA)",
+"IEC 61508",
+"ROS / ROS2"
+],
+"summary_zh": "為機器人與Physical AI平台制定功能安全架構，執行危害分析與安全驗證",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "c04dde18e2c564e0": {
 "relevance": 3,
 "category": "not_ai",
@@ -10368,6 +10437,15 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"d2b92b231bbabaeb": {
+"relevance": 50,
+"category": "ai_adjacent",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "負責Intel實體AI(機器人等)系統整合與驗證工作，職缺描述未提供細節",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "d2f62e1e8b4ad8c5": {
 "relevance": 30,
 "category": "ai_adjacent",
@@ -11120,6 +11198,22 @@
 "vLLM, TensorRT-LLM"
 ],
 "summary_zh": "微調開源LLM並建構可呼叫企業系統工具的AI代理，部署於研華AI平台",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"e4884b9648328cfb": {
+"relevance": 10,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"data analysis",
+"statistical analysis",
+"MATLAB",
+"Python",
+"semiconductor manufacturing",
+"root cause analysis"
+],
+"summary_zh": "支援客戶使用Surfscan晶圓檢測設備，進行效能鑑定與問題根因分析",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
