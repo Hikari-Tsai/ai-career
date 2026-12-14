@@ -1,4 +1,20 @@
 {
+"001eb601b025ce74": {
+"relevance": 78,
+"category": "llm_genai",
+"seniority": "mid",
+"skills": [
+"LangChain",
+"LlamaIndex",
+"Microsoft Copilot Studio/Foundry",
+"RAG",
+"MCP",
+"full-stack development"
+],
+"summary_zh": "在企業內部打造與部署LLM代理與對話式AI工作流程，提升各部門業務效率",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "0055598fff341524": {
 "relevance": 88,
 "category": "cv_nlp",
