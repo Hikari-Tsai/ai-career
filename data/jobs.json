@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:47:47+00:00",
+ "generated_at": "2026-12-15T15:53:12+00:00",
  "llm_enabled": true,
  "llm_model": "claude-opus-5-5",
  "groups": {
@@ -31,7 +31,7 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 55,
+   "taiwan_jobs": 57,
    "error": null,
    "ai_jobs": 9
   },
@@ -46,7 +46,7 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 47,
+   "taiwan_jobs": 48,
    "error": null,
    "ai_jobs": 5
   },
@@ -85,9 +85,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 27,
+   "taiwan_jobs": 28,
    "error": null,
-   "ai_jobs": 6
+   "ai_jobs": 7
   },
   {
    "id": "kkcompany",
@@ -163,9 +163,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 184,
+   "taiwan_jobs": 183,
    "error": null,
-   "ai_jobs": 12
+   "ai_jobs": 11
   },
   {
    "id": "netskope",
@@ -189,7 +189,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 74,
+   "taiwan_jobs": 68,
    "error": null,
    "ai_jobs": 2
   },
@@ -306,7 +306,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 74,
+   "taiwan_jobs": 65,
    "error": null,
    "ai_jobs": 0
   },
@@ -399,7 +399,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 57,
+   "taiwan_jobs": 56,
    "error": null,
    "ai_jobs": 1
   },
@@ -464,7 +464,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 445,
+   "taiwan_jobs": 447,
    "error": null,
    "ai_jobs": 26
   },
@@ -529,7 +529,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 62,
+   "taiwan_jobs": 63,
    "error": null,
    "ai_jobs": 0
   },
@@ -542,9 +542,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 188,
+   "taiwan_jobs": 189,
    "error": null,
-   "ai_jobs": 16
+   "ai_jobs": 14
   },
   {
    "id": "guc",
@@ -581,7 +581,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 885,
+   "taiwan_jobs": 882,
    "error": null,
    "ai_jobs": 33
   },
@@ -594,9 +594,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 631,
+   "taiwan_jobs": 630,
    "error": null,
-   "ai_jobs": 42
+   "ai_jobs": 43
   },
   {
    "id": "asus-araic",
@@ -620,7 +620,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 5,
+   "taiwan_jobs": 9,
    "error": null,
    "ai_jobs": 0
   },
@@ -633,9 +633,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 515,
+   "taiwan_jobs": 517,
    "error": null,
-   "ai_jobs": 12
+   "ai_jobs": 13
   },
   {
    "id": "acer",
@@ -724,7 +724,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 22,
+   "taiwan_jobs": 23,
    "error": null,
    "ai_jobs": 0
   },
@@ -765,7 +765,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 59,
+   "taiwan_jobs": 58,
    "error": null,
    "ai_jobs": 6
   },
@@ -778,9 +778,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 143,
+   "taiwan_jobs": 141,
    "error": null,
-   "ai_jobs": 12
+   "ai_jobs": 10
   },
   {
    "id": "micron",
@@ -882,7 +882,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 206,
+   "taiwan_jobs": 210,
    "error": null,
    "ai_jobs": 1
   },
@@ -895,7 +895,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 268,
+   "taiwan_jobs": 266,
    "error": null,
    "ai_jobs": 0
   },
@@ -986,7 +986,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 202,
+   "taiwan_jobs": 205,
    "error": null,
    "ai_jobs": 0
   },
@@ -1025,7 +1025,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 28,
+   "taiwan_jobs": 23,
    "error": null,
    "ai_jobs": 0
   },
@@ -1064,7 +1064,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 46,
+   "taiwan_jobs": 45,
    "error": null,
    "ai_jobs": 1
   },
@@ -1077,9 +1077,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 837,
+   "taiwan_jobs": 836,
    "error": null,
-   "ai_jobs": 48
+   "ai_jobs": 49
   },
   {
    "id": "yourator:flexii",
@@ -1359,7 +1359,7 @@
    "careers_url": "https://www.yourator.co/companies/homeplus-net-tw",
    "via": "Yourator",
    "ok": true,
-   "ai_jobs": 1
+   "ai_jobs": 2
   },
   {
    "id": "yourator:UCCapital",
@@ -1370,16 +1370,6 @@
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 2
-  },
-  {
-   "id": "yourator:radiantmkgt",
-   "name": "旭暉信達商號",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/radiantmkgt",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
   },
   {
    "id": "yourator:pouchen",
@@ -1702,6 +1692,36 @@
    "ai_jobs": 0
   },
   {
+   "id": "yourator:INSIDERONE",
+   "name": "INSIDER ONE",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/INSIDERONE",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:auragenesis",
+   "name": "復觀創新有限公司 Aura Genesis",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/auragenesis",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:AlleyPin",
+   "name": "AlleyPin 翔評互動",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/AlleyPin",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
    "id": "yourator:7ELEVEn",
    "name": "統一超商 7-ELEVEN",
    "name_zh": "",
@@ -1780,16 +1800,6 @@
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 1
-  },
-  {
-   "id": "yourator:INSIDERONE",
-   "name": "INSIDER ONE",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/INSIDERONE",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
   },
   {
    "id": "yourator:jubohealth",
@@ -1942,11 +1952,11 @@
    "ai_jobs": 0
   },
   {
-   "id": "yourator:AlleyPin",
-   "name": "AlleyPin 翔評互動",
+   "id": "yourator:GA-XROSSING",
+   "name": "杰可榮新有限公司",
    "name_zh": "",
    "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/AlleyPin",
+   "careers_url": "https://www.yourator.co/companies/GA-XROSSING",
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
@@ -1972,31 +1982,11 @@
    "ai_jobs": 0
   },
   {
-   "id": "yourator:auragenesis",
-   "name": "復觀創新有限公司 Aura Genesis",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/auragenesis",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
    "id": "yourator:topoo",
    "name": "泰溥科技有限公司",
    "name_zh": "",
    "group": "tw_startup",
    "careers_url": "https://www.yourator.co/companies/topoo",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
-   "id": "yourator:GEEVERGREEN",
-   "name": "GEEVERGREEN",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/GEEVERGREEN",
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
@@ -2357,18 +2347,18 @@
   }
  ],
  "stats": {
-  "taiwan_jobs_scanned": 7012,
-  "ai_jobs": 358
+  "taiwan_jobs_scanned": 7001,
+  "ai_jobs": 357
  },
  "llm_usage": {
   "model": "claude-opus-5-5",
-  "calls": 1,
-  "classified": 1,
-  "input_tokens": 2561,
-  "output_tokens": 123,
+  "calls": 10,
+  "classified": 10,
+  "input_tokens": 21041,
+  "output_tokens": 1103,
   "cache_read_input_tokens": 0,
   "cache_creation_input_tokens": 0,
-  "cost_usd": 0.0127,
+  "cost_usd": 0.1062,
   "pending": 0
  },
  "jobs": [
@@ -2773,44 +2763,6 @@
    "llm": true
   },
   {
-   "uid": "qualcomm:3078912",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "company_zh": "高通",
-   "group": "global_tech",
-   "via": "",
-   "title": "Artificial Intelligence for Video Compression - Research Scientist",
-   "url": "https://careers.qualcomm.com/careers/job/446707518930",
-   "location": "San Diego, California, United States of America / Hsinchu City, Taiwan / Munich, Germany",
-   "city": "新竹",
-   "department": "Machine Learning Engineering",
-   "posted_at": "2026-10-27",
-   "first_seen": "2026-10-27",
-   "score": 92.5,
-   "rule_score": 100.0,
-   "category": "cv_nlp",
-   "matched": [
-    "AI",
-    "computer vision",
-    "generative AI",
-    "Machine Learning",
-    "PyTorch",
-    "Research Scientist"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "neural video coding",
-    "entropy modeling",
-    "rate-distortion optimization",
-    "PyTorch",
-    "Python",
-    "C/C++"
-   ],
-   "summary": "研發基於深度學習的神經影像壓縮演算法，並參與JVET/MPEG等標準制定",
-   "snippet": "…y: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm's Multimedia R&D and Standards Group is seeking a candidate for the position of Video Compression Research Engineer with a fo",
-   "llm": true
-  },
-  {
    "uid": "qualcomm:3096076",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -2848,6 +2800,44 @@
    ],
    "summary": "開發LiteRT與QNN推論執行環境，於高通NPU上部署並優化LLM模型",
    "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: About the Team and What You Will Build Our team maintains the software that runs AI and LLM models on Qualcomm's NPU, working hand in",
+   "llm": true
+  },
+  {
+   "uid": "qualcomm:3078912",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "company_zh": "高通",
+   "group": "global_tech",
+   "via": "",
+   "title": "Artificial Intelligence for Video Compression - Research Scientist",
+   "url": "https://careers.qualcomm.com/careers/job/446707518930",
+   "location": "San Diego, California, United States of America / Hsinchu City, Taiwan / Munich, Germany",
+   "city": "新竹",
+   "department": "Machine Learning Engineering",
+   "posted_at": "2026-10-27",
+   "first_seen": "2026-10-27",
+   "score": 92.5,
+   "rule_score": 100.0,
+   "category": "cv_nlp",
+   "matched": [
+    "AI",
+    "computer vision",
+    "generative AI",
+    "Machine Learning",
+    "PyTorch",
+    "Research Scientist"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "neural video coding",
+    "entropy modeling",
+    "rate-distortion optimization",
+    "PyTorch",
+    "Python",
+    "C/C++"
+   ],
+   "summary": "研發基於深度學習的神經影像壓縮演算法，並參與JVET/MPEG等標準制定",
+   "snippet": "…y: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm's Multimedia R&D and Standards Group is seeking a candidate for the position of Video Compression Research Engineer with a fo",
    "llm": true
   },
   {
@@ -4204,45 +4194,6 @@
    "llm": true
   },
   {
-   "uid": "winbond:1366341566",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) 數位設計自動化AI工程師(Infra & System AI Focus)",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-%E6%95%B8%E4%BD%8D%E8%A8%AD%E8%A8%88%E8%87%AA%E5%8B%95%E5%8C%96AI%E5%B7%A5%E7%A8%8B%E5%B8%AB%28Infra-&amp;-System-AI-Focus%29/1366341566/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-11-20",
-   "first_seen": "2026-12-13",
-   "score": 84.4,
-   "rule_score": 82.5,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI 模型",
-    "AI工程師",
-    "Fine-tun",
-    "LLM",
-    "RAG",
-    "量化"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "Python",
-    "Linux Shell Scripting",
-    "Open Source LLM 部署",
-    "RAG",
-    "SFT / LoRA",
-    "vLLM"
-   ],
-   "summary": "於離線內網部署與微調開源LLM及RAG，打造EDA維運AI代理與日誌診斷工具",
-   "snippet": "作為華邦的(竹北) 數位設計自動化AI工程師(Infra & System AI Focus) ，你將開發並建構最佳化的設計流程，提供IC設計工程師最優良的電腦模擬環境。工作內容包含： 【工作內容】 1. 實體隔離/內部網路 (Air-gapped Network) Open LLM 快速部署與啟用：因應嚴格資料安全規範，於完全切斷外部網路之地端內部網路環境中，快速建立與啟用 Open LLM 及 RAG 基礎設施 (短期核心任務) 2. 伺服器與 EDA 工具管理自動化：建立 EDA Tool 安裝/授權 (Li",
-   "llm": true
-  },
-  {
    "uid": "asus:fc744382-124b-4564-85b7-33cba175f46f",
    "company_id": "asus",
    "company": "ASUS",
@@ -5239,43 +5190,6 @@
    "llm": true
   },
   {
-   "uid": "qualcomm:3098252",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "company_zh": "高通",
-   "group": "global_tech",
-   "via": "",
-   "title": "Senior Engineer / Engineer – GenAI / AI Engineering, Networking & Linux",
-   "url": "https://careers.qualcomm.com/careers/job/446721651094",
-   "location": "Hsinchu City, Taiwan",
-   "city": "新竹",
-   "department": "Software Engineering",
-   "posted_at": "2026-10-21",
-   "first_seen": "2026-10-21",
-   "score": 77.5,
-   "rule_score": 100.0,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Engineer",
-    "AI/ML",
-    "GenAI",
-    "LLM"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "GenAI/LLMs",
-    "Python",
-    "Linux/OpenWrt",
-    "C/C++",
-    "Ethernet/TCP/UDP",
-    "test automation"
-   ],
-   "summary": "運用LLM打造網通與Linux產品的智慧除錯、日誌分析及自動化工程工具",
-   "snippet": "…ring Group > Software Engineering General Summary: Senior Engineer / Engineer – GenAI / AI Engineering, Networking & Linux We are seeking a hands-on engineer to drive the application of GenAI/LLM and AI technologies to networking and Linux-based product develo",
-   "llm": true
-  },
-  {
    "uid": "yourator:intelli-go:47688",
    "company_id": "yourator:intelli-go",
    "company": "意騰科技 intelliGo",
@@ -5816,46 +5730,6 @@
    ],
    "summary": "領導團隊於聯發科VPU開發電腦視覺SDK，協助客戶移植視覺與神經網路演算法",
    "snippet": "…領導團隊，在MediaTek VPU上開發電腦視覺SDK與參考設計。 2. 蒐集客戶需求，並與客戶協商專案範圍與時程。 3. 開發PoC示範，協助客戶將視覺與神經網路演算法移植至VPU。 4. 協調硬體、編譯器、韌體與軟體團隊，確保各團隊開發計劃一致。 5. 撰寫技術文件。 6. 建立AI agent系統，加速SDK開發、演算法導入與測試。",
-   "llm": true
-  },
-  {
-   "uid": "qualcomm:3099203",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "company_zh": "高通",
-   "group": "global_tech",
-   "via": "",
-   "title": "AI Software Applications Engineer",
-   "url": "https://careers.qualcomm.com/careers/job/446722062302",
-   "location": "Taipei, Taipei City, Taiwan",
-   "city": "台北",
-   "department": "Software Applications Engineering",
-   "posted_at": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "score": 73.9,
-   "rule_score": 91.5,
-   "category": "mlops_infra",
-   "matched": [
-    "Agentic",
-    "AI",
-    "AI infrastructure",
-    "AI Software",
-    "computer vision",
-    "generative AI",
-    "LLM",
-    "machine learning"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "PyTorch",
-    "Python",
-    "C++",
-    "vLLM",
-    "Docker",
-    "Qualcomm AI SDK"
-   ],
-   "summary": "協助企業客戶以高通AI SDK在雲端與地端部署優化生成式AI模型並建置POC",
-   "snippet": "…Data Center, and On-Prem AI solutions. You will help customers deploy and scale generative AI, computer vision, and audio AI workloads across cloud, data center, and on-premises environments, enabling secure, high-performance, and cost-effective AI infrastruct",
    "llm": true
   },
   {
@@ -6483,6 +6357,35 @@
    "llm": true
   },
   {
+   "uid": "yourator:homeplus-net-tw:50915",
+   "company_id": "yourator:homeplus-net-tw",
+   "company": "中嘉數位股份有限公司",
+   "company_zh": "",
+   "group": "tw_startup",
+   "via": "Yourator",
+   "title": "Python／LLM 應用開發工程師",
+   "url": "https://www.yourator.co/companies/homeplus-net-tw/jobs/50915",
+   "location": "台灣 臺北市",
+   "city": "台北",
+   "department": "",
+   "posted_at": "",
+   "first_seen": "2026-12-15",
+   "score": 71.2,
+   "rule_score": 45.0,
+   "category": "llm_genai",
+   "matched": [
+    "LLM"
+   ],
+   "seniority": "unknown",
+   "skills": [
+    "Python",
+    "LLM"
+   ],
+   "summary": "以Python開發LLM相關應用程式，職務細節未提供",
+   "snippet": "",
+   "llm": true
+  },
+  {
    "uid": "wistron:26010458",
    "company_id": "wistron",
    "company": "Wistron",
@@ -6739,6 +6642,41 @@
    "skills": [],
    "summary": "從事AI相關技術研發工程工作，職務內容未詳述",
    "snippet": "",
+   "llm": true
+  },
+  {
+   "uid": "wistron:26010864",
+   "company_id": "wistron",
+   "company": "Wistron",
+   "company_zh": "緯創",
+   "group": "tw_electronics",
+   "via": "",
+   "title": "AI應用工程師_竹北",
+   "url": "https://jobs.wistron.com/#/app/vacancy",
+   "location": "台灣 新竹",
+   "city": "新竹",
+   "department": "dataScience",
+   "posted_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 68.2,
+   "rule_score": 57.0,
+   "category": "data_sci",
+   "matched": [
+    "AI應用",
+    "模型訓練",
+    "機器學習"
+   ],
+   "seniority": "unknown",
+   "skills": [
+    "Python",
+    "機器學習",
+    "統計分析",
+    "模型訓練與部署",
+    "Vibe Coding",
+    "資料清理"
+   ],
+   "summary": "蒐集分析資料並開發優化機器學習模型，提供跨部門AI與統計解決方案",
+   "snippet": "1. 負責資料蒐集、整理與分析，提供關鍵決策支持。 2. 開發並優化機器學習模型，提升預測與分類準確性。 3. 善於利用Vibe Coding解決問題 4. 撰寫技術報告與文件，協助內部培訓與知識傳遞。 5. 參與跨部門專案，提供AI與統計分析技術解決方案。 1. 熟悉統計分析方法，能夠應用於資料清理、建模與結果解讀。 2. 具備機器學習相關經驗，能夠實現模型訓練、調參和部署。 3. 善於利用Vibe Coding解決問題 4. 精通Python等程式語言，並能使用相關統計與機器學習工具包。 5. 具備良好的團隊合",
    "llm": true
   },
   {
@@ -8142,43 +8080,6 @@
    "llm": true
   },
   {
-   "uid": "winbond:1213070666",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) CAD AI Program Manager",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-CAD-AI-Program-Manager/1213070666/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-12-05",
-   "first_seen": "2026-12-13",
-   "score": 60.4,
-   "rule_score": 55.5,
-   "category": "ai_adjacent",
-   "matched": [
-    "AI",
-    "AI 應用",
-    "LLM",
-    "Machine Learning",
-    "Prompt Engineer"
-   ],
-   "seniority": "manager",
-   "skills": [
-    "Python",
-    "統計分析",
-    "LLM / Prompt Engineering",
-    "AI / Machine Learning",
-    "log analysis",
-    "flow optimization"
-   ],
-   "summary": "分析DRAM/Flash設計CAD流程資料，以Python與AI/LLM開發自動化工具優化設計效率",
-   "snippet": "…蒐集、整理並分析設計相關資料（設計 log、參數選項、執行時間、結果數據等） 3. 以 Python、統計分析與 AI 技術開發自動化分析工具與 PoC 4. 將分析成果與 AI 應用實際導入設計與 CAD 流程，提升設計效率與穩定度 5. 研究並實作 LLM / Prompt Engineering 在設計自動化與工程輔助上的應用 6. 與電路設計、CAD或相關團隊合作，確保解決方案符合實務需求 工作地點：竹北辦公室(新竹縣竹北市文興路二段539號) 聘僱性質：全職 【條件要求】 學歷要求：碩士 科系要求：電機",
-   "llm": true
-  },
-  {
    "uid": "winbond:1064296966",
    "company_id": "winbond",
    "company": "Winbond",
@@ -8657,6 +8558,43 @@
    "skills": [],
    "summary": "於國泰金控數數發中心擔任資料科學家，運用數據分析與建模支援金融業務",
    "snippet": "",
+   "llm": true
+  },
+  {
+   "uid": "google:91623671138788038",
+   "company_id": "google",
+   "company": "Google",
+   "company_zh": "谷歌",
+   "group": "global_tech",
+   "via": "",
+   "title": "Software Engineer, Engineering Productivity, XR",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/91623671138788038",
+   "location": "New Taipei, Banqiao District, New Taipei City, Taiwan",
+   "city": "新北",
+   "department": "",
+   "posted_at": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 57.0,
+   "rule_score": 42.0,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI agents",
+    "generative AI",
+    "Large Language Model",
+    "natural language"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "C++",
+    "Java",
+    "Python",
+    "Gemini",
+    "Large Language Models (LLMs)",
+    "Root Cause Analysis"
+   ],
+   "summary": "為Google XR裝置打造測試自動化平台與Gemini生成式AI代理，自動化測試生成與錯誤分類",
+   "snippet": "…system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs",
    "llm": true
   },
   {
@@ -9637,12 +9575,12 @@
    "company_zh": "緯創",
    "group": "tw_electronics",
    "via": "",
-   "title": "【年後轉職】數據平台工程架構師",
+   "title": "【年後轉職】數據平台工程架構師/技術主管",
    "url": "https://jobs.wistron.com/#/app/vacancy",
    "location": "台灣 新竹",
    "city": "新竹",
    "department": "InformationEngineering",
-   "posted_at": "2026-11-26",
+   "posted_at": "2026-12-15",
    "first_seen": "2026-11-20",
    "score": 51.8,
    "rule_score": 42.0,
@@ -9658,12 +9596,12 @@
    "skills": [
     "Lakehouse",
     "Data Mesh",
-    "Data Fabric",
     "Knowledge Graph／Ontology",
+    "Metadata／Lineage",
     "RAG",
-    "資料治理"
+    "Event Driven Architecture"
    ],
-   "summary": "規劃企業數據平台與資料治理架構，支援RAG與AI Agent所需資料與語意層",
+   "summary": "規劃企業數據平台與治理架構，建立支援RAG與AI Agent的資料及語意知識架構",
    "snippet": "…建立 Metadata、Lineage、Data Quality 與 Data Security 管理機制。 2. AI 資料架構設計 規劃 Analytics、Machine Learning、GenAI 與 Agentic AI 所需之數據架構。 建立結構化、半結構化及非結構化資料整合機制。 設計支援 RAG、Agent Workflow 及 AI 應用之資料供應模式。 3. Semantic Layer 與知識架構規劃 建立企業 Semantic Layer 與 Context Architecture。",
    "llm": true
   },
@@ -9738,45 +9676,6 @@
    ],
    "summary": "負責幣安交易平台推薦系統與LLM/AI代理產品的規劃、評估與成長策略",
    "snippet": "…dation models. AI products : Contribute to the planning, design and delivery of AI agents and AI products; design prompts, RAG knowledge bases and data-source integration; define agent task flows, capability boundaries and fallbacks, and use user profiles to p",
-   "llm": true
-  },
-  {
-   "uid": "esun:371",
-   "company_id": "esun",
-   "company": "E.SUN Bank",
-   "company_zh": "玉山銀行",
-   "group": "tw_software",
-   "via": "",
-   "title": "智能金融處 - AI 專案經理 (AI PM)(經驗行員)",
-   "url": "https://recruit.esunbank.com.tw/Recruit/StaffAcquisition",
-   "location": "台灣 台北市松山區",
-   "city": "台北",
-   "department": "金融科技",
-   "posted_at": "2025-08-20",
-   "first_seen": "2025-08-20",
-   "score": 51.4,
-   "rule_score": 55.5,
-   "category": "ai_adjacent",
-   "matched": [
-    "Agentic",
-    "AI",
-    "AI 應用",
-    "LLM",
-    "ML",
-    "機器學習",
-    "資料科學"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "機器學習生命週期",
-    "LLM",
-    "RAG",
-    "Agentic Workflow",
-    "Python",
-    "AI 治理"
-   ],
-   "summary": "規劃銀行AI產品藍圖，協調跨部門推動AI專案從PoC到上線並負責治理與成效追蹤",
-   "snippet": "1. AI 產品戰略與方案藍圖規劃 • 依據業務目標與痛點，規劃 AI 應用方向與產品藍圖 • 定義應用場景、優先順序、導入路徑與成功指標 • 協助將業務需求轉化為可執行的產品規格與技術需求 2. 場景辨識、需求工程與落地設計 • 深入了解使用者流程與現場作業模式，挖掘可導入 AI 的高價值場景 • 進行需求拆解、流程梳理、資料盤點與可行性評估 • 針對實際導入情境，設計可操作的落地方案與驗證機制 3. 跨職能協作與 FDE 式現場導入 • 以 FDE 思維深度參與專案導入，協同業務、工程、資料科學、架構、法遵與資",
    "llm": true
   },
   {
@@ -10090,45 +9989,6 @@
    ],
    "summary": "分析BNPL與小額貸款數據，驗證假設並參與信用風險模型開發與策略評估",
    "snippet": "…對風險模型的邊際貢獻；量化信用政策調整對逾期率、壞帳率、營收等關鍵指標的影響 模型建置：參與信用風險模型的開發或驗證，確保產品保有風險區隔力\n資格條件: 統計、資料科學或其他量化相關科系學士學位 3–5 年相關領域經驗（依學歷背景可調整） 需具備貸款、BNPL、消費金融（含信用卡、現金卡、個人信貸）或其他金融科技產品等數據分析經驗 高度獨立、自我驅動，能在團隊環境中同時管理多項任務 具備從錯誤中學習的能力，持續追求新技能與技術知識的自我成長 具備良好的團隊合作精神，理解如何有效率且即時地創造價值 主動溝通者，能主動",
-   "llm": true
-  },
-  {
-   "uid": "google:103016038605431494",
-   "company_id": "google",
-   "company": "Google",
-   "company_zh": "谷歌",
-   "group": "global_tech",
-   "via": "",
-   "title": "Senior Software Engineering Manager, GKE APAC, Google Cloud (Mandarin, English)",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/103016038605431494",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "",
-   "posted_at": "2026-11-12",
-   "first_seen": "2026-11-12",
-   "score": 48.0,
-   "rule_score": 42.0,
-   "category": "mlops_infra",
-   "matched": [
-    "AI",
-    "AI model",
-    "AI/ML",
-    "JAX",
-    "MLOps",
-    "natural language",
-    "TPU"
-   ],
-   "seniority": "manager",
-   "skills": [
-    "Kubernetes",
-    "GKE",
-    "Go",
-    "distributed systems",
-    "TPU/GPU",
-    "Kueue"
-   ],
-   "summary": "x",
-   "snippet": "…Teams work all across the company, in areas such as information retrieval, artificial intelligence, natural language processing, distributed computing, large-scale system design, networking, security, data compression, user interface design; the list goes on",
    "llm": true
   },
   {
@@ -10664,6 +10524,39 @@
    "llm": true
   },
   {
+   "uid": "winbond:1367395866",
+   "company_id": "winbond",
+   "company": "Winbond",
+   "company_zh": "華邦電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "(高雄)系統整合與設備監控工程師 1",
+   "url": "https://careers.winbond.com/job/%E9%AB%98%E9%9B%84%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E9%AB%98%E9%9B%84%29%E7%B3%BB%E7%B5%B1%E6%95%B4%E5%90%88%E8%88%87%E8%A8%AD%E5%82%99%E7%9B%A3%E6%8E%A7%E5%B7%A5%E7%A8%8B%E5%B8%AB-1/1367395866/",
+   "location": "高雄，台灣, TW",
+   "city": "高雄",
+   "department": "",
+   "posted_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 45.0,
+   "rule_score": 15.0,
+   "category": "data_sci",
+   "matched": [
+    "機器學習"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "FDC",
+    "Python",
+    "SQL",
+    "機器學習",
+    "深度學習",
+    "統計"
+   ],
+   "summary": "半導體廠FDC設備資料分析與製程統計監控，導入AI建構智慧工廠",
+   "snippet": "…管理責任：No 輪班需求：No 出差需求：無 外派需求：No 其他條件： (1) 具半導體製程設備經驗 (2) 具備統計專業知識 & 基本數理能力 (3) 具備機器學習、深度學習相關知識及實作經驗 (4) 熟悉Python/ SQL 程式語言 (5) 目前有從事單位內資料分析工作 (6) 了解工廠 FDC 資料尤佳 (7) 具備良好的思考、溝通、及簡報能力",
+   "llm": true
+  },
+  {
    "uid": "asus:c1498acb-de48-44d2-9e37-6848e99ed978",
    "company_id": "asus",
    "company": "ASUS",
@@ -11149,6 +11042,42 @@
    "llm": true
   },
   {
+   "uid": "appier:8487139",
+   "company_id": "appier",
+   "company": "Appier",
+   "company_zh": "沛星互動",
+   "group": "tw_software",
+   "via": "",
+   "title": "Senior Software Engineer, Backend Development (BotBonnie)",
+   "url": "https://job-boards.greenhouse.io/appier/jobs/8487139",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Engineering",
+   "posted_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 40.9,
+   "rule_score": 37.5,
+   "category": "ai_adjacent",
+   "matched": [
+    "AI",
+    "AI Agent",
+    "Data Scien",
+    "LLM"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "Python",
+    "Golang",
+    "MongoDB",
+    "REST/GraphQL",
+    "GCP/AWS",
+    "MCP"
+   ],
+   "summary": "為BotBonnie聊天機器人平台開發Python/Go後端服務，並協作建構LLM回應系統",
+   "snippet": "…Continuously improve development processes and best practices to ensure efficient and reliable software delivery. Collaborate with Data Scientists and the AI Agent team to develop LLM-powered intelligent response systems. About you [Minimum qualifications] 5+",
+   "llm": true
+  },
+  {
    "uid": "binance:5002365101",
    "company_id": "binance",
    "company": "Binance",
@@ -11219,39 +11148,40 @@
    "llm": true
   },
   {
-   "uid": "winbond:1371183366",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
+   "uid": "asus:84eb24cc-8f61-4c72-88e2-7bd5cad6302c",
+   "company_id": "asus",
+   "company": "ASUS",
+   "company_zh": "華碩",
+   "group": "tw_electronics",
    "via": "",
-   "title": "(竹北) 數位解決方案工程師",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-%E6%95%B8%E4%BD%8D%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88%E5%B7%A5%E7%A8%8B%E5%B8%AB/1371183366/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-13",
-   "score": 40.9,
-   "rule_score": 37.5,
+   "title": "Software Product Manager",
+   "url": "https://recruit.asus.com/Jobs/Detail?sn=84eb24cc-8f61-4c72-88e2-7bd5cad6302c",
+   "location": "臺灣 / 臺北",
+   "city": "台北",
+   "department": "業務/行銷",
+   "posted_at": "",
+   "first_seen": "2026-12-15",
+   "score": 40.5,
+   "rule_score": 42.0,
    "category": "ai_adjacent",
    "matched": [
+    "agentic",
     "AI",
-    "AI Agent",
-    "AI 應用",
-    "Generative AI"
+    "AI platform",
+    "LLMs",
+    "NPU"
    ],
    "seniority": "mid",
    "skills": [
-    "Generative AI",
-    "AI Agent",
-    "Low-code",
-    "RPA",
-    "Python",
-    "REST API"
+    "Edge AI",
+    "Linux",
+    "CCNA/CCNP",
+    "Software Architecture",
+    "SDLC",
+    "Enterprise Network Security"
    ],
-   "summary": "為企業內部建置數位解決方案，導入生成式AI與流程自動化提升效率",
-   "snippet": "…工作內容包含： ，以下為工作內容、工作條件以及重要通知。 1. 與業務單位訪談並釐清流程痛點，將需求轉化為可落地的數位解決方案，參與方案設計、實作及企業數位轉型專案。 2. 評估並導入 Generative AI、AI Agent、智慧自動化等技術，將 AI 整合至企業流程，提升作業效率 3. 運用 Low-code、流程自動化工具或程式開發，實作解決方案並整合既有系統 4. 執行測試驗證與上線交付，依使用成效與回饋持續改善 5. 規劃教育訓練與使用指引，推動數位工具及 AI 應用，促進跨部門協作與知識交流 工作地",
+   "summary": "負責Edge AI軟體產品策略、生態夥伴合作與軟硬體整合規劃的產品經理",
+   "snippet": "…t in-depth analysis of global software markets, Edge AI trends (including local LLMs and agentic workflows), and the competitive landscape. Translate ambiguous market opportunities and customer pain points into compelling business cases, clear product position",
    "llm": true
   },
   {
@@ -12315,7 +12245,7 @@
    "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
    "city": "台灣",
    "department": "Infra Service",
-   "posted_at": "2026-12-10",
+   "posted_at": "2026-12-15",
    "first_seen": "2026-12-03",
    "score": 34.9,
    "rule_score": 19.5,

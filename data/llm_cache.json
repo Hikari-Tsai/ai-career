@@ -319,6 +319,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"06810aa320cdb8b2": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "staff_plus",
+"skills": [
+"BMC",
+"openBMC",
+"Linux driver development",
+"C/C++",
+"Redfish/PLDM/MCTP",
+"I2C/PCIe"
+],
+"summary_zh": "負責Google資料中心伺服器BMC韌體開發、驅動驗證與製造測試策略",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "06957f1d0b4b0e70": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -663,6 +679,38 @@
 "Natural Language Processing"
 ],
 "summary_zh": "於聯發科研究院協助研究員開發AI應用與網頁前後端系統的工程實習生",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"0da6649fa75933e2": {
+"relevance": 55,
+"category": "data_sci",
+"seniority": "junior",
+"skills": [
+"FDC",
+"Python",
+"SQL",
+"機器學習",
+"深度學習",
+"統計"
+],
+"summary_zh": "半導體廠FDC設備資料分析與製程統計監控，導入AI建構智慧工廠",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"0dbbfdebd1e2d16c": {
+"relevance": 55,
+"category": "mlops_infra",
+"seniority": "senior",
+"skills": [
+"Lakehouse",
+"Data Mesh",
+"Knowledge Graph／Ontology",
+"Metadata／Lineage",
+"RAG",
+"Event Driven Architecture"
+],
+"summary_zh": "規劃企業數據平台與治理架構，建立支援RAG與AI Agent的資料及語意知識架構",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -1799,6 +1847,22 @@
 "system level testing"
 ],
 "summary_zh": "管理Google CPU/TPU晶片在晶圓廠與封測廠的量產營運、良率與供應商",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"2306ee03a26e8fa6": {
+"relevance": 10,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Rust",
+"firmware",
+"embedded operating systems",
+"kernel drivers",
+"SPDM",
+"Redfish"
+],
+"summary_zh": "開發Google資料中心安全晶片、BIOS與核心韌體，確保伺服器平台安全",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3851,6 +3915,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"4d926b5bce6ed964": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"Edge AI",
+"Linux",
+"CCNA/CCNP",
+"Software Architecture",
+"SDLC",
+"Enterprise Network Security"
+],
+"summary_zh": "負責Edge AI軟體產品策略、生態夥伴合作與軟硬體整合規劃的產品經理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "4dbf3bc7e23e68c6": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -4486,6 +4566,22 @@
 "RAG"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"59c34ba5754e2557": {
+"relevance": 42,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Python",
+"Golang",
+"MongoDB",
+"REST/GraphQL",
+"GCP/AWS",
+"MCP"
+],
+"summary_zh": "為BotBonnie聊天機器人平台開發Python/Go後端服務，並協作建構LLM回應系統",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5363,6 +5459,18 @@
 "C/C++"
 ],
 "summary_zh": "研發基於深度學習的神經影像壓縮演算法，並參與JVET/MPEG等標準制定",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"6b8489e183c20c18": {
+"relevance": 80,
+"category": "llm_genai",
+"seniority": "unknown",
+"skills": [
+"Python",
+"LLM"
+],
+"summary_zh": "以Python開發LLM相關應用程式，職務細節未提供",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8519,6 +8627,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"aae99f2b8badeed1": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"Embedded software",
+"Device drivers",
+"Silicon bring up",
+"Little Kernel",
+"Linux",
+"ISP/camera"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "ab2f8746f2622e79": {
 "relevance": 3,
 "category": "not_ai",
@@ -11186,6 +11310,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"e3dc354690cec795": {
+"relevance": 62,
+"category": "llm_genai",
+"seniority": "mid",
+"skills": [
+"C++",
+"Java",
+"Python",
+"Gemini",
+"Large Language Models (LLMs)",
+"Root Cause Analysis"
+],
+"summary_zh": "為Google XR裝置打造測試自動化平台與Gemini生成式AI代理，自動化測試生成與錯誤分類",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "e426c83d271e540b": {
 "relevance": 12,
 "category": "not_ai",
@@ -11655,6 +11795,22 @@
 "model training and deployment"
 ],
 "summary_zh": "為華碩醫療AI部門設計、訓練並部署NLP與電腦視覺醫療模型",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"edbdd51624939ee0": {
+"relevance": 72,
+"category": "data_sci",
+"seniority": "unknown",
+"skills": [
+"Python",
+"機器學習",
+"統計分析",
+"模型訓練與部署",
+"Vibe Coding",
+"資料清理"
+],
+"summary_zh": "蒐集分析資料並開發優化機器學習模型，提供跨部門AI與統計解決方案",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
