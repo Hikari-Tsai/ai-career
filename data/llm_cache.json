@@ -3772,6 +3772,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"4afc8d4ed7ffe789": {
+"relevance": 42,
+"category": "ai_hw",
+"seniority": "manager",
+"skills": [
+"rack-scale architecture",
+"AI accelerator architecture",
+"high-speed interconnects",
+"system integration",
+"system validation",
+"power and cooling"
+],
+"summary_zh": "領導AI機櫃級系統客戶工程團隊，與CSP/OEM/ODM合作推動驗證與部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "4ba67cb1770bf581": {
 "relevance": 15,
 "category": "not_ai",
@@ -4825,6 +4841,22 @@
 "Jira/Confluence"
 ],
 "summary_zh": "負責華邦內部CRM與品管系統的產品規劃、需求分析及專案導入",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"5f5394655d467c0f": {
+"relevance": 50,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"prompt engineering",
+"AI agents / LLM workflows",
+"GTM / GA4 / mobile SDKs",
+"SQL",
+"Python",
+"RAG"
+],
+"summary_zh": "為日本企業客戶導入Appier AI行銷產品，部署AI代理與LLM工作流程並提供技術顧問服務",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8280,6 +8312,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a1e6cb998f81b7d3": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"SQL",
+"Excel",
+"BI tools",
+"user segmentation",
+"funnel analysis",
+"conversion optimisation"
+],
+"summary_zh": "分析用戶漏斗與生命週期，規劃並執行成長優化與行銷活動",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a2a21ebb37b9b53f": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -9569,6 +9617,22 @@
 "Python"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"be7490d96f97d05a": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"Technical Program Management",
+"GPU servers",
+"EVT/DVT/PVT",
+"ODM management",
+"BIOS/BMC/CPLD firmware",
+"Root cause analysis"
+],
+"summary_zh": "負責AWS生成式AI GPU伺服器硬體專案交付，協調ODM與軟硬體團隊並管理品質",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11482,6 +11546,22 @@
 "Linux"
 ],
 "summary_zh": "研究MCP、AI Agent等AI應用的安全威脅，開發並評估AI安全防護方案",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"e634edecafd62e37": {
+"relevance": 40,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"server architecture",
+"PCBA bring-up",
+"signal integrity",
+"PCIe",
+"power delivery",
+"EVT/DVT/PVT"
+],
+"summary_zh": "定義並驗證AWS GPU加速伺服器硬體架構，帶領ODM開發並負責機群品質",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },

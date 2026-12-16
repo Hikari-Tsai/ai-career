@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:53:12+00:00",
+ "generated_at": "2026-12-16T09:42:41+00:00",
  "llm_enabled": true,
  "llm_model": "claude-opus-5-5",
  "groups": {
@@ -31,7 +31,7 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 57,
+   "taiwan_jobs": 54,
    "error": null,
    "ai_jobs": 9
   },
@@ -46,7 +46,7 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 48,
+   "taiwan_jobs": 47,
    "error": null,
    "ai_jobs": 5
   },
@@ -85,9 +85,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 28,
+   "taiwan_jobs": 31,
    "error": null,
-   "ai_jobs": 7
+   "ai_jobs": 8
   },
   {
    "id": "kkcompany",
@@ -228,7 +228,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 32,
+   "taiwan_jobs": 31,
    "error": null,
    "ai_jobs": 0
   },
@@ -241,7 +241,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 7,
+   "taiwan_jobs": 8,
    "error": null,
    "ai_jobs": 0
   },
@@ -293,7 +293,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 78,
+   "taiwan_jobs": 79,
    "error": null,
    "ai_jobs": 17
   },
@@ -529,7 +529,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 63,
+   "taiwan_jobs": 64,
    "error": null,
    "ai_jobs": 0
   },
@@ -542,9 +542,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 189,
+   "taiwan_jobs": 187,
    "error": null,
-   "ai_jobs": 14
+   "ai_jobs": 10
   },
   {
    "id": "guc",
@@ -581,7 +581,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 882,
+   "taiwan_jobs": 881,
    "error": null,
    "ai_jobs": 33
   },
@@ -594,7 +594,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 630,
+   "taiwan_jobs": 631,
    "error": null,
    "ai_jobs": 43
   },
@@ -633,7 +633,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 517,
+   "taiwan_jobs": 515,
    "error": null,
    "ai_jobs": 13
   },
@@ -646,7 +646,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 20,
+   "taiwan_jobs": 21,
    "error": null,
    "ai_jobs": 0
   },
@@ -767,7 +767,7 @@
    "ok": true,
    "taiwan_jobs": 58,
    "error": null,
-   "ai_jobs": 6
+   "ai_jobs": 7
   },
   {
    "id": "qualcomm",
@@ -830,7 +830,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 17,
+   "taiwan_jobs": 16,
    "error": null,
    "ai_jobs": 0
   },
@@ -882,7 +882,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 210,
+   "taiwan_jobs": 209,
    "error": null,
    "ai_jobs": 1
   },
@@ -895,7 +895,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 266,
+   "taiwan_jobs": 267,
    "error": null,
    "ai_jobs": 0
   },
@@ -934,7 +934,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 110,
+   "taiwan_jobs": 112,
    "error": null,
    "ai_jobs": 2
   },
@@ -986,7 +986,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 205,
+   "taiwan_jobs": 207,
    "error": null,
    "ai_jobs": 0
   },
@@ -1064,7 +1064,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 45,
+   "taiwan_jobs": 46,
    "error": null,
    "ai_jobs": 1
   },
@@ -1077,7 +1077,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 836,
+   "taiwan_jobs": 838,
    "error": null,
    "ai_jobs": 49
   },
@@ -1512,6 +1512,16 @@
    "ai_jobs": 0
   },
   {
+   "id": "yourator:kklife",
+   "name": "碁富食品股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/kklife",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
    "id": "yourator:acbel",
    "name": "康舒科技股份有限公司 AcBel Polytech Inc.",
    "name_zh": "",
@@ -1562,16 +1572,6 @@
    "ai_jobs": 0
   },
   {
-   "id": "yourator:ONElab",
-   "name": "ONElab",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/ONElab",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 1
-  },
-  {
    "id": "yourator:CrescendoLab",
    "name": "漸強實驗室 Crescendo Lab Ltd.",
    "name_zh": "",
@@ -1580,6 +1580,16 @@
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
+  },
+  {
+   "id": "yourator:ONElab",
+   "name": "ONElab",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/ONElab",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
   },
   {
    "id": "yourator:kahowa",
@@ -2347,18 +2357,18 @@
   }
  ],
  "stats": {
-  "taiwan_jobs_scanned": 7001,
-  "ai_jobs": 357
+  "taiwan_jobs_scanned": 7005,
+  "ai_jobs": 355
  },
  "llm_usage": {
   "model": "claude-opus-5-5",
-  "calls": 10,
-  "classified": 10,
-  "input_tokens": 21041,
-  "output_tokens": 1103,
+  "calls": 5,
+  "classified": 5,
+  "input_tokens": 13437,
+  "output_tokens": 639,
   "cache_read_input_tokens": 0,
   "cache_creation_input_tokens": 0,
-  "cost_usd": 0.1062,
+  "cost_usd": 0.0665,
   "pending": 0
  },
  "jobs": [
@@ -2403,46 +2413,6 @@
    "llm": true
   },
   {
-   "uid": "qualcomm:3097327",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "company_zh": "高通",
-   "group": "global_tech",
-   "via": "",
-   "title": "Senior/Staff AI Model Optimization Architect (Hsinchu/Taipei)",
-   "url": "https://careers.qualcomm.com/careers/job/446721334587",
-   "location": "Hsinchu City, Taiwan / Taipei, Taipei City, Taiwan",
-   "city": "新竹",
-   "department": "Machine Learning Engineering",
-   "posted_at": "2026-09-30",
-   "first_seen": "2026-09-30",
-   "score": 96.2,
-   "rule_score": 100.0,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Model",
-    "foundation models",
-    "LLMs",
-    "Machine Learning",
-    "ML",
-    "multimodal",
-    "ONNX"
-   ],
-   "seniority": "staff_plus",
-   "skills": [
-    "PyTorch",
-    "torch.compile / TorchDynamo",
-    "Triton",
-    "ONNX",
-    "KVcache",
-    "distributed inference"
-   ],
-   "summary": "主導LLM/VLM/擴散模型在高通推論加速器上的模型轉換、核心融合與推論效能最佳化",
-   "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm is leveraging its strengths in compute, connectivity, and AI acceleration to play a central role in the evolution of Cloud AI",
-   "llm": true
-  },
-  {
    "uid": "qualcomm:3093854",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -2480,6 +2450,46 @@
    ],
    "summary": "研發影像與影片深度估計及密集場景理解模型，並優化部署於邊緣裝置",
    "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: We are seeking a highly motivated Senior AI Engineer to develop next-generation AI models for depth estimation and dense scene underst",
+   "llm": true
+  },
+  {
+   "uid": "qualcomm:3097327",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "company_zh": "高通",
+   "group": "global_tech",
+   "via": "",
+   "title": "Senior/Staff AI Model Optimization Architect (Hsinchu/Taipei)",
+   "url": "https://careers.qualcomm.com/careers/job/446721334587",
+   "location": "Hsinchu City, Taiwan / Taipei, Taipei City, Taiwan",
+   "city": "新竹",
+   "department": "Machine Learning Engineering",
+   "posted_at": "2026-09-30",
+   "first_seen": "2026-09-30",
+   "score": 96.2,
+   "rule_score": 100.0,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI Model",
+    "foundation models",
+    "LLMs",
+    "Machine Learning",
+    "ML",
+    "multimodal",
+    "ONNX"
+   ],
+   "seniority": "staff_plus",
+   "skills": [
+    "PyTorch",
+    "torch.compile / TorchDynamo",
+    "Triton",
+    "ONNX",
+    "KVcache",
+    "distributed inference"
+   ],
+   "summary": "主導LLM/VLM/擴散模型在高通推論加速器上的模型轉換、核心融合與推論效能最佳化",
+   "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm is leveraging its strengths in compute, connectivity, and AI acceleration to play a central role in the evolution of Cloud AI",
    "llm": true
   },
   {
@@ -2694,7 +2704,7 @@
    "location": "Hong Kong; Singapore; Taiwan",
    "city": "台灣",
    "department": "AI-Data Services",
-   "posted_at": "2026-12-10",
+   "posted_at": "2026-12-16",
    "first_seen": "2026-11-23",
    "score": 92.6,
    "rule_score": 82.5,
@@ -2734,7 +2744,7 @@
    "location": "Taipei, Taiwan",
    "city": "台北",
    "department": "AI R&D",
-   "posted_at": "2026-10-28",
+   "posted_at": "2026-12-15",
    "first_seen": "2026-10-28",
    "score": 92.5,
    "rule_score": 100.0,
@@ -2760,6 +2770,44 @@
    ],
    "summary": "於資安產品中開發機器學習模型，涵蓋資料標註、特徵工程、訓練驗證與產品化",
    "snippet": "…Within Netskope Engineering, the Netskope AI Labs is responsible for advancing state-of-the-art artificial intelligence (AI) and machine learning (ML) technology to power the Netskope Intelligent Security Service Edge (SSE) security platform. Leveraging our e",
+   "llm": true
+  },
+  {
+   "uid": "qualcomm:3078912",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "company_zh": "高通",
+   "group": "global_tech",
+   "via": "",
+   "title": "Artificial Intelligence for Video Compression - Research Scientist",
+   "url": "https://careers.qualcomm.com/careers/job/446707518930",
+   "location": "San Diego, California, United States of America / Hsinchu City, Taiwan / Munich, Germany",
+   "city": "新竹",
+   "department": "Machine Learning Engineering",
+   "posted_at": "2026-10-27",
+   "first_seen": "2026-10-27",
+   "score": 92.5,
+   "rule_score": 100.0,
+   "category": "cv_nlp",
+   "matched": [
+    "AI",
+    "computer vision",
+    "generative AI",
+    "Machine Learning",
+    "PyTorch",
+    "Research Scientist"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "neural video coding",
+    "entropy modeling",
+    "rate-distortion optimization",
+    "PyTorch",
+    "Python",
+    "C/C++"
+   ],
+   "summary": "研發基於深度學習的神經影像壓縮演算法，並參與JVET/MPEG等標準制定",
+   "snippet": "…y: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm's Multimedia R&D and Standards Group is seeking a candidate for the position of Video Compression Research Engineer with a fo",
    "llm": true
   },
   {
@@ -2800,44 +2848,6 @@
    ],
    "summary": "開發LiteRT與QNN推論執行環境，於高通NPU上部署並優化LLM模型",
    "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: About the Team and What You Will Build Our team maintains the software that runs AI and LLM models on Qualcomm's NPU, working hand in",
-   "llm": true
-  },
-  {
-   "uid": "qualcomm:3078912",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "company_zh": "高通",
-   "group": "global_tech",
-   "via": "",
-   "title": "Artificial Intelligence for Video Compression - Research Scientist",
-   "url": "https://careers.qualcomm.com/careers/job/446707518930",
-   "location": "San Diego, California, United States of America / Hsinchu City, Taiwan / Munich, Germany",
-   "city": "新竹",
-   "department": "Machine Learning Engineering",
-   "posted_at": "2026-10-27",
-   "first_seen": "2026-10-27",
-   "score": 92.5,
-   "rule_score": 100.0,
-   "category": "cv_nlp",
-   "matched": [
-    "AI",
-    "computer vision",
-    "generative AI",
-    "Machine Learning",
-    "PyTorch",
-    "Research Scientist"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "neural video coding",
-    "entropy modeling",
-    "rate-distortion optimization",
-    "PyTorch",
-    "Python",
-    "C/C++"
-   ],
-   "summary": "研發基於深度學習的神經影像壓縮演算法，並參與JVET/MPEG等標準制定",
-   "snippet": "…y: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm's Multimedia R&D and Standards Group is seeking a candidate for the position of Video Compression Research Engineer with a fo",
    "llm": true
   },
   {
@@ -4340,44 +4350,6 @@
    "llm": true
   },
   {
-   "uid": "winbond:1360220366",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) CAD AI Engineer",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-CAD-AI-Engineer/1360220366/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-12-09",
-   "first_seen": "2026-12-13",
-   "score": 82.9,
-   "rule_score": 76.5,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Engineer",
-    "LangChain",
-    "LLM",
-    "PyTorch",
-    "RAG"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Python",
-    "LLM / RAG",
-    "LangChain / LlamaIndex",
-    "FAISS / Milvus",
-    "vLLM / Ollama",
-    "API / backend"
-   ],
-   "summary": "為CAD/EDA工程流程建置RAG架構與LLM內部工具，如知識與除錯助理",
-   "snippet": "作為華邦的(竹北) CAD AI Engineer ， 【工作內容】 1. 建立 RAG 架構（文件 / Jira / log / engineering data） 2. 開發內部 AI 工具（knowledge assistant / debug assistant / automation） 3. 整合 LLM（如 Gemma、LLaMA）至工程 workflow 4. 設計資料處理流程（text / log / 文件） 5. 建立 API 並整合至內部系統（EDA / flow / 工具） 工作地點：竹北辦",
-   "llm": true
-  },
-  {
    "uid": "esun:268",
    "company_id": "esun",
    "company": "E.SUN Bank",
@@ -4650,44 +4622,6 @@
    "skills": [],
    "summary": "ONElab機器學習工程師，負責機器學習模型開發與應用（職缺描述未提供細節）",
    "snippet": "",
-   "llm": true
-  },
-  {
-   "uid": "winbond:1366561766",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(高雄/台中)AI應用開發工程師",
-   "url": "https://careers.winbond.com/job/%E9%AB%98%E9%9B%84%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E9%AB%98%E9%9B%84%E5%8F%B0%E4%B8%AD%29AI%E6%87%89%E7%94%A8%E9%96%8B%E7%99%BC%E5%B7%A5%E7%A8%8B%E5%B8%AB/1366561766/",
-   "location": "高雄，台灣, TW",
-   "city": "高雄",
-   "department": "",
-   "posted_at": "2026-11-23",
-   "first_seen": "2026-12-07",
-   "score": 79.5,
-   "rule_score": 78.0,
-   "category": "ml",
-   "matched": [
-    "AI",
-    "AI/ML",
-    "AI應用",
-    "MLOps",
-    "Scikit-learn",
-    "機器學習"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Python",
-    "Pytorch / Tensorflow",
-    "Scikit-learn",
-    "MLOps / ML Pipeline",
-    "SQL",
-    "Yolo / Opencv"
-   ],
-   "summary": "於半導體製程研發開發ML模型預測量測結果，並建置資料管線與模型部署監控",
-   "snippet": "【工作內容】 作為華邦的(高雄/台中)AI應用開發工程師，你將於產品製程研發階段，接觸公司最先進的製程技術，工作內容包含： 1.運用 AI/ML 技術進行資料分析、模型開發與效能管理，以解決研發及製造問題並且實現機器學習模型從開發、部署到監控的端到端自動化管理。 2.開發模型以實現製程關鍵量測結果之預測與模型監控。 3.Data Pipeline與資料工程，確保資料品質並提供穩定的資料運算環境。 4.Model Deployment & Monitoring模型部署與維運，建立模型服務、效能監控及自動化異常處理機制",
    "llm": true
   },
   {
@@ -5112,44 +5046,6 @@
    ],
    "summary": "為幣安內容生態設計並開發搜尋與推薦模型及服務，提升內容分發效率",
    "snippet": "…Responsibilities Design and manage search recommendation services and models to support the content team, empowering content ecosystem development. Utilize machine learning-based personalization methods, design patterns, and tools to enhance content matching",
-   "llm": true
-  },
-  {
-   "uid": "winbond:1366774466",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) AI Solutions Engineer-EDA & Infrastructure",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-AI-Solutions-Engineer-EDA-&amp;-Infrastructure/1366774466/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-11-28",
-   "first_seen": "2026-12-12",
-   "score": 77.6,
-   "rule_score": 55.5,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI 模型",
-    "Fine-tun",
-    "LLM",
-    "RAG",
-    "量化"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "Python",
-    "Linux Shell Scripting",
-    "RAG",
-    "Open Source LLM 部署",
-    "SFT / LoRA",
-    "vLLM / Ollama / TensorRT-LLM"
-   ],
-   "summary": "",
-   "snippet": "…具備實際專案經驗 ( GitHub / Side project / System tool ) 5. 能完成 end-to-end 系統 ( 從 Server Log/資料 → 地端 AI 模型/RAG → 自動化工具 ) [加分條件] 1. 離線/內網環境 LLM 訓練與微調經驗：具備在無外網環境下進行 Open Source LLM (如 LLaMA, Gemma, Qwen) 結合 RAG 之 Training / SFT / LoRA 實務經驗 2. 伺服器與維運工具經驗：熟悉 Linux 伺服器管理、",
    "llm": true
   },
   {
@@ -5984,42 +5880,6 @@
    "llm": true
   },
   {
-   "uid": "winbond:1367416566",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(中科)Data Scientist Engineer",
-   "url": "https://careers.winbond.com/job/%E5%8F%B0%E4%B8%AD%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E4%B8%AD%E7%A7%91%29Data-Scientist-Engineer/1367416566/",
-   "location": "台中，台灣, TW",
-   "city": "台中",
-   "department": "",
-   "posted_at": "2026-12-12",
-   "first_seen": "2026-12-07",
-   "score": 72.8,
-   "rule_score": 66.0,
-   "category": "data_sci",
-   "matched": [
-    "Data Scien",
-    "MLOps",
-    "機器學習",
-    "電腦視覺"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "Python",
-    "SQL",
-    "機器學習",
-    "MLOps/DevOps",
-    "Docker",
-    "K8S"
-   ],
-   "summary": "於華邦中科廠進行統計分析與機器學習專案開發，並建置維護MLOps系統",
-   "snippet": "…中科)Data Scientist Engineer，你將協助內部需求部門建置完善的資訊系統平台，促進企業內部運作並提升生產力。工作內容包含： 1. 統計分析與機器學習專案開發 2. 建立及維護 MLOps/DevOps 相關系統 3. 以建構提升效率與效度的專案及系統為主要目標，後續為維護與優化 【工作地點】 中科(台中市大雅區中部科學園區科雅一路8號) 【條件要求】 學歷要求：碩士 科系要求：數理統計相關 │ │ 相關經驗：不拘 語言能力：英文 中級 管理責任：No 輪班需求：No 出差需求：無 外派需求：No",
-   "llm": true
-  },
-  {
    "uid": "foxconn:7c222848f33647ec8be3167265ae8703",
    "company_id": "foxconn",
    "company": "Hon Hai / Foxconn",
@@ -6397,7 +6257,7 @@
    "location": "台灣 新北",
    "city": "新北",
    "department": "softwareFirmware",
-   "posted_at": "2026-11-24",
+   "posted_at": "2026-12-16",
    "first_seen": "2026-11-18",
    "score": 70.5,
    "rule_score": 27.0,
@@ -6656,7 +6516,7 @@
    "location": "台灣 新竹",
    "city": "新竹",
    "department": "dataScience",
-   "posted_at": "2026-12-15",
+   "posted_at": "2026-12-16",
    "first_seen": "2026-12-15",
    "score": 68.2,
    "rule_score": 57.0,
@@ -7340,7 +7200,7 @@
    "location": "台灣 台北",
    "city": "台北",
    "department": "softwareFirmware",
-   "posted_at": "2026-11-24",
+   "posted_at": "2026-12-16",
    "first_seen": "2026-11-12",
    "score": 64.9,
    "rule_score": 55.5,
@@ -8164,7 +8024,7 @@
    "location": "Taipei, Taiwan",
    "city": "台北",
    "department": "Data Engineering",
-   "posted_at": "2026-09-24",
+   "posted_at": "2026-12-15",
    "first_seen": "2026-09-24",
    "score": 59.2,
    "rule_score": 42.0,
@@ -9434,7 +9294,7 @@
    "location": "台灣 新北",
    "city": "新北",
    "department": "softwareFirmware",
-   "posted_at": "2026-11-24",
+   "posted_at": "2026-12-16",
    "first_seen": "2026-11-12",
    "score": 52.5,
    "rule_score": 15.0,
@@ -10148,7 +10008,7 @@
    "location": "Taipei, Taiwan",
    "city": "台北",
    "department": "Cloud Data Path",
-   "posted_at": "2026-11-03",
+   "posted_at": "2026-12-15",
    "first_seen": "2026-11-03",
    "score": 47.6,
    "rule_score": 55.5,
@@ -10172,6 +10032,43 @@
    ],
    "summary": "以Golang架構與擴展AI Gateway後端微服務，處理LLM串流代理與企業安全治理",
    "snippet": "…About the Role Netskope AI Gateway helps global enterprises securely adopt, scale, and govern Generative AI. We are seeking a Staff / Sr. Staff Software Engineer to architect, build, and scale the core systems powering our AI Gateway product and its supportin",
+   "llm": true
+  },
+  {
+   "uid": "amd:113024",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "Sr Director, Customer Engineering, Compute and Enterprise AI",
+   "url": "https://careers.amd.com/careers-home/jobs/113024",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Engineering",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "score": 47.2,
+   "rule_score": 63.0,
+   "category": "ai_hw",
+   "matched": [
+    "Agentic",
+    "AI",
+    "AI accelerator",
+    "AI Engineer",
+    "AI infrastructure"
+   ],
+   "seniority": "manager",
+   "skills": [
+    "rack-scale architecture",
+    "AI accelerator architecture",
+    "high-speed interconnects",
+    "system integration",
+    "system validation",
+    "power and cooling"
+   ],
+   "summary": "領導AI機櫃級系統客戶工程團隊，與CSP/OEM/ODM合作推動驗證與部署",
+   "snippet": "…Senior Director, Customer Engineering – AI Rack-Scale Systems & Ecosystem Enablement THE ROLE AMD is seeking a visionary and results-driven Senior Director of Customer Engineering to lead Agentic AI rack-scale systems and ecosystem enablement. This strategic",
    "llm": true
   },
   {
@@ -10592,6 +10489,41 @@
    "llm": true
   },
   {
+   "uid": "appier:8490828",
+   "company_id": "appier",
+   "company": "Appier",
+   "company_zh": "沛星互動",
+   "group": "tw_software",
+   "via": "",
+   "title": "Technical Consultant (Japan Market, Base in Taipei)",
+   "url": "https://job-boards.greenhouse.io/appier/jobs/8490828",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Technical Solutions",
+   "posted_at": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "score": 44.6,
+   "rule_score": 28.5,
+   "category": "ai_adjacent",
+   "matched": [
+    "Agentic",
+    "AI",
+    "LLM"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "prompt engineering",
+    "AI agents / LLM workflows",
+    "GTM / GA4 / mobile SDKs",
+    "SQL",
+    "Python",
+    "RAG"
+   ],
+   "summary": "為日本企業客戶導入Appier AI行銷產品，部署AI代理與LLM工作流程並提供技術顧問服務",
+   "snippet": "…Working primarily with Enterprise Solution Services, you will help leading Japanese brands connect their data, launch campaigns, and scale in the Agentic Transformation Era, growing into a solution architect across our product suite. What you will do Lead End",
+   "llm": true
+  },
+  {
    "uid": "binance:5024711101",
    "company_id": "binance",
    "company": "Binance",
@@ -10816,7 +10748,7 @@
    "location": "Taipei, Taiwan",
    "city": "台北",
    "department": "Data Engineering",
-   "posted_at": "2026-12-09",
+   "posted_at": "2026-12-15",
    "first_seen": "2026-10-23",
    "score": 43.9,
    "rule_score": 40.5,
@@ -11602,7 +11534,7 @@
    "location": "台灣 新北",
    "city": "新北",
    "department": "project",
-   "posted_at": "2026-11-24",
+   "posted_at": "2026-12-16",
    "first_seen": "2026-11-12",
    "score": 39.0,
    "rule_score": 36.0,
@@ -12329,9 +12261,9 @@
     "signal integrity",
     "PCIe",
     "power delivery",
-    "DFx"
+    "EVT/DVT/PVT"
    ],
-   "summary": "",
+   "summary": "定義並驗證AWS GPU加速伺服器硬體架構，帶領ODM開發並負責機群品質",
    "snippet": "AWS operates the world's largest fleet of GPU-accelerated servers powering AI/ML training and inference at cloud scale. Our team defines the server architectures, drives the hardware designs, and owns the fleet quality for these platforms — from component sele",
    "llm": true
   },
