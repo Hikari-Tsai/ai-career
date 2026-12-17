@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:29:41+00:00",
+ "generated_at": "2026-12-17T02:01:14+00:00",
  "llm_enabled": true,
  "llm_model": "claude-opus-5-5",
  "groups": {
@@ -31,9 +31,9 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 54,
+   "taiwan_jobs": 56,
    "error": null,
-   "ai_jobs": 9
+   "ai_jobs": 11
   },
   {
    "id": "amazon",
@@ -176,9 +176,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 7,
+   "taiwan_jobs": 6,
    "error": null,
-   "ai_jobs": 4
+   "ai_jobs": 3
   },
   {
    "id": "line",
@@ -254,7 +254,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 3,
+   "taiwan_jobs": 4,
    "error": null,
    "ai_jobs": 0
   },
@@ -542,9 +542,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 187,
+   "taiwan_jobs": 190,
    "error": null,
-   "ai_jobs": 10
+   "ai_jobs": 16
   },
   {
    "id": "guc",
@@ -555,7 +555,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 50,
+   "taiwan_jobs": 51,
    "error": null,
    "ai_jobs": 0
   },
@@ -568,7 +568,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 145,
+   "taiwan_jobs": 146,
    "error": null,
    "ai_jobs": 3
   },
@@ -594,7 +594,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 631,
+   "taiwan_jobs": 630,
    "error": null,
    "ai_jobs": 43
   },
@@ -633,7 +633,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 515,
+   "taiwan_jobs": 514,
    "error": null,
    "ai_jobs": 13
   },
@@ -765,7 +765,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 58,
+   "taiwan_jobs": 59,
    "error": null,
    "ai_jobs": 7
   },
@@ -778,7 +778,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 141,
+   "taiwan_jobs": 142,
    "error": null,
    "ai_jobs": 10
   },
@@ -882,7 +882,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 209,
+   "taiwan_jobs": 210,
    "error": null,
    "ai_jobs": 1
   },
@@ -895,7 +895,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 267,
+   "taiwan_jobs": 259,
    "error": null,
    "ai_jobs": 0
   },
@@ -934,7 +934,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 112,
+   "taiwan_jobs": 114,
    "error": null,
    "ai_jobs": 2
   },
@@ -986,7 +986,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 207,
+   "taiwan_jobs": 208,
    "error": null,
    "ai_jobs": 0
   },
@@ -1077,9 +1077,949 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 838,
+   "taiwan_jobs": 836,
    "error": null,
-   "ai_jobs": 49
+   "ai_jobs": 48
+  },
+  {
+   "id": "yourator:flexii",
+   "name": "Flexii | 飛來速科技股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/flexii",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:linkst",
+   "name": "智林國際股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/linkst",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:anrotec",
+   "name": "安容科技股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/anrotec",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 3
+  },
+  {
+   "id": "yourator:ACCUCRAZY",
+   "name": "Accucrazy 肖準行銷",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/ACCUCRAZY",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:skstaiwan",
+   "name": "SKS 新光保全",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/skstaiwan",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 2
+  },
+  {
+   "id": "yourator:profetai",
+   "name": "Profet AI 杰倫智能科技股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/profetai",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 5
+  },
+  {
+   "id": "yourator:aift",
+   "name": "AIFT",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/aift",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 2
+  },
+  {
+   "id": "yourator:oecgroup",
+   "name": "鑫享科技有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/oecgroup",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:sinopac",
+   "name": "永豐商業銀行股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/sinopac",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 6
+  },
+  {
+   "id": "yourator:shinfangglobal",
+   "name": "神農氏 SHENNONGSHI.AI",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/shinfangglobal",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 2
+  },
+  {
+   "id": "yourator:cyberon",
+   "name": "賽微科技 Cyberon",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/cyberon",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:may4s",
+   "name": "伊原力科技",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/may4s",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:anchorfilmtw",
+   "name": "錨點影音",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/anchorfilmtw",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:imcore",
+   "name": "想核股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/imcore",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:iKala",
+   "name": "iKala 愛卡拉",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/iKala",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:pic-net",
+   "name": "統一資訊股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/pic-net",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 3
+  },
+  {
+   "id": "yourator:GliaCloud",
+   "name": "GliaCloud",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/GliaCloud",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:hourloop",
+   "name": "Hour Loop 飛輪電商",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/hourloop",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:jkopay",
+   "name": "街口電子支付",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/jkopay",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 2
+  },
+  {
+   "id": "yourator:25sprout",
+   "name": "25sprout 新芽網路",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/25sprout",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:pegatroncorp",
+   "name": "PEGATRON",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/pegatroncorp",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 4
+  },
+  {
+   "id": "yourator:Cathay-Financial-Holding",
+   "name": "國泰金控 Cathay Financial Holdings",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Cathay-Financial-Holding",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 5
+  },
+  {
+   "id": "yourator:chailease",
+   "name": "中租控股",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/chailease",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:langlive",
+   "name": "浪LIVE",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/langlive",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:skm",
+   "name": "新光三越",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/skm",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:intelli-go",
+   "name": "意騰科技 intelliGo",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/intelli-go",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 2
+  },
+  {
+   "id": "yourator:PERFECTcorp",
+   "name": "玩美移動 AI/AR美妝科技",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/PERFECTcorp",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:homeplus-net-tw",
+   "name": "中嘉數位股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/homeplus-net-tw",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 2
+  },
+  {
+   "id": "yourator:UCCapital",
+   "name": "優式資本 UC Capital",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/UCCapital",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:pouchen",
+   "name": "寶成工業股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/pouchen",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:Kapito",
+   "name": "開必拓數據",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Kapito",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:8d8a33fc",
+   "name": "人工智能股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/8d8a33fc",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:Digit-Spark",
+   "name": "Digit Spark",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Digit-Spark",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:QISDA",
+   "name": "佳世達集團",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/QISDA",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 2
+  },
+  {
+   "id": "yourator:OakMega",
+   "name": "OakMega 大橡科技",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/OakMega",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:mich",
+   "name": "微智匯運算股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/mich",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:PicCollage",
+   "name": "PicCollage 拼貼趣",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/PicCollage",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:centific",
+   "name": "美商昇迪凡科技術有限公司台灣分公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/centific",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:DrRight",
+   "name": "Dr.Right 精準關懷",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/DrRight",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:shinybrands",
+   "name": "軒郁國際股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/shinybrands",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:mybest",
+   "name": "mybest 好物推薦",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/mybest",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:thingnario",
+   "name": "慧景科技thingnario ",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/thingnario",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:unitedorthopedic",
+   "name": "United Orthopedic Corporation",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/unitedorthopedic",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:kklife",
+   "name": "碁富食品股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/kklife",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:acbel",
+   "name": "康舒科技股份有限公司 AcBel Polytech Inc.",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/acbel",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:simpleinfo",
+   "name": "簡訊設計｜圖文不符",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/simpleinfo",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:witsper",
+   "name": "WitsPer 智選家",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/witsper",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:ucgroup",
+   "name": "格威博報堂集團_艾斯傳媒行銷股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/ucgroup",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:loreal",
+   "name": "L'Oréal Taiwan",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/loreal",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:ONElab",
+   "name": "ONElab",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/ONElab",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:CrescendoLab",
+   "name": "漸強實驗室 Crescendo Lab Ltd.",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/CrescendoLab",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:kahowa",
+   "name": "音速驍智科技股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/kahowa",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:WONDERLAND",
+   "name": "WONDERLAND",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/WONDERLAND",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:ViewSonicCorporation",
+   "name": "ViewSonic International Corporation",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/ViewSonicCorporation",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:8Interactive",
+   "name": "SUPER 8 Studio雲發互動科技有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/8Interactive",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:Alfred",
+   "name": "AlfredCamera 阿福管家",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Alfred",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:vitabox",
+   "name": "VITABOX 維他盒子",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/vitabox",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:zerone",
+   "name": "零壹科技股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/zerone",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:digitm",
+   "name": "數字廣告股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/digitm",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:taishinbank",
+   "name": "台新新光金控_台新國際商業銀行",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/taishinbank",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:PChome",
+   "name": "PChome Online 網路家庭",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/PChome",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:a6577eba",
+   "name": "鷺洲整合行銷有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/a6577eba",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:INSIDERONE",
+   "name": "INSIDER ONE",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/INSIDERONE",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:auragenesis",
+   "name": "復觀創新有限公司 Aura Genesis",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/auragenesis",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:AlleyPin",
+   "name": "AlleyPin 翔評互動",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/AlleyPin",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:WebComm",
+   "name": "WebComm 偉康科技",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/WebComm",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:grapeking",
+   "name": "葡萄王生技",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/grapeking",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:7ELEVEn",
+   "name": "統一超商 7-ELEVEN",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/7ELEVEn",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:spacevleo",
+   "name": "前進太空股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/spacevleo",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:aifian",
+   "name": "AIFIAN",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/aifian",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:HardCoreTechnology",
+   "name": "GoFreight",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/HardCoreTechnology",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:Tricuss",
+   "name": "十論科技股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Tricuss",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:sudoresearch",
+   "name": "SuDo Research Labs（蘇度科技有限公司）",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/sudoresearch",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
+  },
+  {
+   "id": "yourator:jubohealth",
+   "name": "Jubo 智齡科技",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/jubohealth",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:familypet",
+   "name": "familypet",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/familypet",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:JunyiAcademy",
+   "name": "JunyiAcademy 均一平台教育基金會",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/JunyiAcademy",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:MrLiving",
+   "name": "MR. LIVING 居家先生",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/MrLiving",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:healthleaguex",
+   "name": "健康盟 Health League",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/healthleaguex",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:seeds",
+   "name": "學籽 Seeducation",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/seeds",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:ph2",
+   "name": "百瀚智能教育",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/ph2",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:PressPlay",
+   "name": "PressPlay",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/PressPlay",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:teach4taiwan",
+   "name": "Teach For Taiwan 為台灣而教",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/teach4taiwan",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:kkco",
+   "name": "KlickKlack Communications",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/kkco",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:ridefair",
+   "name": "RideFair 睿德菲爾有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/ridefair",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:CreatorDB",
+   "name": "CreatorDB",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/CreatorDB",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:high-soon",
+   "name": "海森智能行銷顧問股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/high-soon",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:Omnichat",
+   "name": "Omnichat",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Omnichat",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:GA-XROSSING",
+   "name": "杰可榮新有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/GA-XROSSING",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:upyoung",
+   "name": "上洋產業股份有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/upyoung",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:KdanMobile",
+   "name": "KDAN",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/KdanMobile",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:topoo",
+   "name": "泰溥科技有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/topoo",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:otobro",
+   "name": "台灣歐特柏科技有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/otobro",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:apex",
+   "name": "寶碩財務科技",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/apex",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:meepShop",
+   "name": "meepShop 網路開店平台",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/meepShop",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
   }
  ],
  "external": [
@@ -1417,155 +2357,21 @@
   }
  ],
  "stats": {
-  "taiwan_jobs_scanned": 6443,
-  "ai_jobs": 355
+  "taiwan_jobs_scanned": 6444,
+  "ai_jobs": 361
  },
  "llm_usage": {
-  "model": null,
-  "calls": 0,
-  "classified": 0,
-  "input_tokens": 0,
-  "output_tokens": 0,
+  "model": "claude-opus-5-5",
+  "calls": 3,
+  "classified": 3,
+  "input_tokens": 7158,
+  "output_tokens": 338,
   "cache_read_input_tokens": 0,
   "cache_creation_input_tokens": 0,
-  "cost_usd": 0.0,
+  "cost_usd": 0.0354,
   "pending": 0
  },
  "jobs": [
-  {
-   "uid": "umc:550",
-   "company_id": "umc",
-   "company": "UMC",
-   "company_zh": "聯電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "深度學習開發工程師_南科",
-   "url": "https://careers.umc.com/jobin.php?mid=550",
-   "location": "台灣 南部科學園區",
-   "city": "台灣",
-   "department": "資訊工程",
-   "posted_at": "2026-09-30",
-   "first_seen": "2026-11-23",
-   "score": 83.2,
-   "rule_score": 69.0,
-   "category": "ml",
-   "matched": [
-    "model training",
-    "NLP",
-    "Transformer",
-    "深度學習"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "CNN",
-    "RNN",
-    "Transformer",
-    "NLP",
-    "K8s",
-    "CI/CD"
-   ],
-   "summary": "於聯電南科開發深度學習模型與平台，導入AI技術提升晶圓廠營運效率",
-   "snippet": "工作說明： 1.利用AI新技術導入、深度學習模型開發相關平台與解法，以提升營運效率。 2.深度學習系統開發 3.專案執行 4.產學合作 5.深度學習新技術開發與導入 上班地點： 台南市新市區南科二路18號(南部科學園區) 地區： 南部科學園區 管理責任： 無 上班時段： 日班 08:30-17:30 休假制度： 依公司規定 可上班日： 不限 工作條件 接受身分： 應屆畢業生、上班族 工作經驗： 不拘 學歷要求： 碩士(含)以上 科系要求： 數理統計相關, 應用數學相關, 資訊工程相關 語言條件-外語： 英文 --",
-   "llm": true
-  },
-  {
-   "uid": "umc:605",
-   "company_id": "umc",
-   "company": "UMC",
-   "company_zh": "聯電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "2027研發替代役_深度學習建模工程師_南科",
-   "url": "https://careers.umc.com/jobin.php?mid=605",
-   "location": "台灣 南部科學園區",
-   "city": "台灣",
-   "department": "資訊工程",
-   "posted_at": "2026-09-18",
-   "first_seen": "2026-11-23",
-   "score": 78.4,
-   "rule_score": 58.5,
-   "category": "ml",
-   "matched": [
-    "AI",
-    "深度學習",
-    "資料科學"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "深度學習模型",
-    "統計大數據分析",
-    "資料科學演算法",
-    "模型調適"
-   ],
-   "summary": "設計訓練深度學習模型，應用於晶圓廠提升良率、產能與縮短cycle time",
-   "snippet": "工作說明： 1.執行統計大數據分析與開發資料科學演算法及設計與訓練深度學習模型，並運用技巧調適模型，使其具備最佳的預測能力。 2.利用深度學習模型開發系統雛形，並驗證可以提升廠內人員生產力，機台產能，產品良率，與降低產品 cycle time。 3.開發AI新技術與研發 AI 關鍵零組件，專案執行，產學合作。 上班地點： 台南市新市區南科二路18號 地區： 南部科學園區 管理責任： 無 上班時段： 日班 08:30-17:30 休假制度： 依公司規定 可上班日： 不限 工作條件 接受身分： 應屆畢業生 工作經驗：",
-   "llm": true
-  },
-  {
-   "uid": "umc:546",
-   "company_id": "umc",
-   "company": "UMC",
-   "company_zh": "聯電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "GenAI 系統平台開發工程師_南科",
-   "url": "https://careers.umc.com/jobin.php?mid=546",
-   "location": "台灣 南部科學園區",
-   "city": "台灣",
-   "department": "資訊工程",
-   "posted_at": "2026-01-29",
-   "first_seen": "2026-11-23",
-   "score": 63.0,
-   "rule_score": 36.0,
-   "category": "llm_genai",
-   "matched": [
-    "GenAI"
-   ],
-   "seniority": "junior",
-   "skills": [
-    "GenAI 平台建置",
-    "GenAI 應用開發",
-    "編程技能",
-    "系統設計",
-    "系統維運"
-   ],
-   "summary": "於聯電南科建置GenAI系統平台並開發內部生成式AI應用專案與維運",
-   "snippet": "工作說明： 1.依部門訂立之計劃，落實執行，達成目標，當責 GenAI 平台及應用專案開發，協助各部門增進效率，解決部門痛點，提昇公司長期競爭力 2.GenAI 系統平台建置 3.GenAI 應用專案開發 4.日管維運、建立SOP、維持系統穩定 5.持續精進強化專業技能，提升競爭力 上班地點： 台南市新市區南科二路18號(南部科學園區) 地區： 南部科學園區 管理責任： 無 上班時段： 日班 08:30-17:30 休假制度： 依公司規定 可上班日： 不限 工作條件 接受身分： 應屆畢業生、上班族 工作經驗： 不拘",
-   "llm": true
-  },
-  {
-   "uid": "umc:590",
-   "company_id": "umc",
-   "company": "UMC",
-   "company_zh": "聯電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "數據整合工程師_竹科/南科",
-   "url": "https://careers.umc.com/jobin.php?mid=590",
-   "location": "台灣 新竹科學園區",
-   "city": "新竹",
-   "department": "技術研發",
-   "posted_at": "2026-08-06",
-   "first_seen": "2026-08-06",
-   "score": 50.2,
-   "rule_score": 15.0,
-   "category": "data_sci",
-   "matched": [
-    "machine learning"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "big data analysis",
-    "machine learning",
-    "FDC analysis",
-    "yield enhancement",
-    "Process integration",
-    "Coding"
-   ],
-   "summary": "開發半導體巨量數據良率提升系統，進行FDC分析與機器學習方法開發",
-   "snippet": "….Big data analysis for yield enhancement 4.Process/equipment FDC analysis 5.R&D machine learning methodology/system development 上班地點： 新竹市東區力行二路3號 地區： 新竹科學園區 管理責任： 不需負擔管理責任 出差外派： 無需出差外派 上班時段： 日班 休假制度： 週休二日 可上班日： 不限 工作條件 接受身分： 上班族 工作經驗： 2年以上 學歷要求： 碩士以上 科系要求： 資訊工",
-   "llm": true
-  },
   {
    "uid": "appier:8076142",
    "company_id": "appier",
@@ -1924,46 +2730,6 @@
    ],
    "summary": "研究LLM後訓練、推理擴展與多代理系統，應用於加密貨幣交易代理",
    "snippet": "…ronments. You will conduct original research that pushes the boundaries of what AI agents can do — reasoning under market uncertainty, coordinating with other agents in open adversarial settings, and making reliable decisions when real value is at stake. The g",
-   "llm": true
-  },
-  {
-   "uid": "netskope:8329534",
-   "company_id": "netskope",
-   "company": "Netskope",
-   "company_zh": "Netskope",
-   "group": "foreign_branch",
-   "via": "",
-   "title": "Staff Machine Learning Scientist",
-   "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8329534",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "AI R&D",
-   "posted_at": "2026-12-15",
-   "first_seen": "2026-10-28",
-   "score": 92.5,
-   "rule_score": 100.0,
-   "category": "ml",
-   "matched": [
-    "AI",
-    "AI/ML model",
-    "CUDA",
-    "large language model",
-    "Machine Learning",
-    "ML",
-    "Natural language",
-    "Tensorflow"
-   ],
-   "seniority": "staff_plus",
-   "skills": [
-    "Python",
-    "Tensorflow",
-    "CUDA",
-    "LLM",
-    "NLP",
-    "AWS/Azure/GCP"
-   ],
-   "summary": "於資安產品中開發機器學習模型，涵蓋資料標註、特徵工程、訓練驗證與產品化",
-   "snippet": "…Within Netskope Engineering, the Netskope AI Labs is responsible for advancing state-of-the-art artificial intelligence (AI) and machine learning (ML) technology to power the Netskope Intelligent Security Service Edge (SSE) security platform. Leveraging our e",
    "llm": true
   },
   {
@@ -3398,6 +4164,45 @@
    "llm": true
   },
   {
+   "uid": "winbond:1366341566",
+   "company_id": "winbond",
+   "company": "Winbond",
+   "company_zh": "華邦電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "(竹北) 數位設計自動化AI工程師(Infra & System AI Focus)",
+   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-%E6%95%B8%E4%BD%8D%E8%A8%AD%E8%A8%88%E8%87%AA%E5%8B%95%E5%8C%96AI%E5%B7%A5%E7%A8%8B%E5%B8%AB%28Infra-&amp;-System-AI-Focus%29/1366341566/",
+   "location": "新竹，台灣, TW",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-12-17",
+   "score": 84.4,
+   "rule_score": 82.5,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI 模型",
+    "AI工程師",
+    "Fine-tun",
+    "LLM",
+    "RAG",
+    "量化"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "Python",
+    "Linux Shell Scripting",
+    "Open Source LLM 部署",
+    "RAG",
+    "SFT / LoRA",
+    "vLLM"
+   ],
+   "summary": "於離線內網部署與微調開源LLM及RAG，打造EDA維運AI代理與日誌診斷工具",
+   "snippet": "作為華邦的(竹北) 數位設計自動化AI工程師(Infra & System AI Focus) ，你將開發並建構最佳化的設計流程，提供IC設計工程師最優良的電腦模擬環境。工作內容包含： 【工作內容】 1. 實體隔離/內部網路 (Air-gapped Network) Open LLM 快速部署與啟用：因應嚴格資料安全規範，於完全切斷外部網路之地端內部網路環境中，快速建立與啟用 Open LLM 及 RAG 基礎設施 (短期核心任務) 2. 伺服器與 EDA 工具管理自動化：建立 EDA Tool 安裝/授權 (Li",
+   "llm": true
+  },
+  {
    "uid": "asus:fc744382-124b-4564-85b7-33cba175f46f",
    "company_id": "asus",
    "company": "ASUS",
@@ -3471,6 +4276,46 @@
    "llm": true
   },
   {
+   "uid": "google:88663248965903046",
+   "company_id": "google",
+   "company": "Google",
+   "company_zh": "谷歌",
+   "group": "global_tech",
+   "via": "",
+   "title": "Senior Software Engineer, Cloud AI/ML Infrastructure",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/88663248965903046",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 82.9,
+   "rule_score": 91.5,
+   "category": "mlops_infra",
+   "matched": [
+    "AI",
+    "AI infrastructure",
+    "AI model",
+    "AI/ML",
+    "Generative AI",
+    "Large Language Model",
+    "Machine Learning",
+    "natural language"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "Machine Learning infrastructure",
+    "performance profiling",
+    "model deployment",
+    "distributed computing",
+    "GPUs",
+    "TPUs"
+   ],
+   "summary": "優化Google Cloud AI基礎設施上的訓練與推論效能，並支援雲端客戶部署AI/ML工作負載",
+   "snippet": "…system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs",
+   "llm": true
+  },
+  {
    "uid": "foxconn:08de777767e9b045a56f78c1b4882f4d",
    "company_id": "foxconn",
    "company": "Hon Hai / Foxconn",
@@ -3541,6 +4386,44 @@
    ],
    "summary": "於聯發科研究院從事機器學習理論研究，應用於AI設計晶片與對話式通用智慧",
    "snippet": "…Furthermore, you shall actively engage with worldwide colleagues and academics to nurture and build a collaborative and effective R&D environment. We welcome all ML/DL backgrounds, including computer vision, speech and NLP, and robotics. #LI-AMY",
+   "llm": true
+  },
+  {
+   "uid": "winbond:1360220366",
+   "company_id": "winbond",
+   "company": "Winbond",
+   "company_zh": "華邦電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "(竹北) CAD AI Engineer",
+   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-CAD-AI-Engineer/1360220366/",
+   "location": "新竹，台灣, TW",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-17",
+   "score": 82.9,
+   "rule_score": 76.5,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI Engineer",
+    "LangChain",
+    "LLM",
+    "PyTorch",
+    "RAG"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "Python",
+    "LLM / RAG",
+    "LangChain / LlamaIndex",
+    "FAISS / Milvus",
+    "vLLM / Ollama",
+    "API / backend"
+   ],
+   "summary": "為CAD/EDA工程流程建置RAG架構與LLM內部工具，如知識與除錯助理",
+   "snippet": "作為華邦的(竹北) CAD AI Engineer ， 【工作內容】 1. 建立 RAG 架構（文件 / Jira / log / engineering data） 2. 開發內部 AI 工具（knowledge assistant / debug assistant / automation） 3. 整合 LLM（如 Gemma、LLaMA）至工程 workflow 4. 設計資料處理流程（text / log / 文件） 5. 建立 API 並整合至內部系統（EDA / flow / 工具） 工作地點：竹北辦",
    "llm": true
   },
   {
@@ -4218,7 +5101,7 @@
    "location": "Hong Kong; Singapore; Taiwan",
    "city": "台灣",
    "department": "AI-Data Services",
-   "posted_at": "2026-12-10",
+   "posted_at": "2026-12-16",
    "first_seen": "2026-11-23",
    "score": 77.6,
    "rule_score": 46.5,
@@ -4240,6 +5123,44 @@
    ],
    "summary": "為幣安內容生態設計並開發搜尋與推薦模型及服務，提升內容分發效率",
    "snippet": "…Responsibilities Design and manage search recommendation services and models to support the content team, empowering content ecosystem development. Utilize machine learning-based personalization methods, design patterns, and tools to enhance content matching",
+   "llm": true
+  },
+  {
+   "uid": "winbond:1366774466",
+   "company_id": "winbond",
+   "company": "Winbond",
+   "company_zh": "華邦電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "(竹北) AI Solutions Engineer-EDA & Infrastructure",
+   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-AI-Solutions-Engineer-EDA-&amp;-Infrastructure/1366774466/",
+   "location": "新竹，台灣, TW",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2026-11-28",
+   "first_seen": "2026-12-17",
+   "score": 77.6,
+   "rule_score": 55.5,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI 模型",
+    "Fine-tun",
+    "LLM",
+    "RAG",
+    "量化"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "Python",
+    "Linux Shell Scripting",
+    "RAG",
+    "Open Source LLM 部署",
+    "SFT / LoRA",
+    "vLLM / Ollama / TensorRT-LLM"
+   ],
+   "summary": "",
+   "snippet": "…具備實際專案經驗 ( GitHub / Side project / System tool ) 5. 能完成 end-to-end 系統 ( 從 Server Log/資料 → 地端 AI 模型/RAG → 自動化工具 ) [加分條件] 1. 離線/內網環境 LLM 訓練與微調經驗：具備在無外網環境下進行 Open Source LLM (如 LLaMA, Gemma, Qwen) 結合 RAG 之 Training / SFT / LoRA 實務經驗 2. 伺服器與維運工具經驗：熟悉 Linux 伺服器管理、",
    "llm": true
   },
   {
@@ -4507,6 +5428,46 @@
    "llm": true
   },
   {
+   "uid": "amazon:10501919",
+   "company_id": "amazon",
+   "company": "Amazon / AWS",
+   "company_zh": "亞馬遜",
+   "group": "global_tech",
+   "via": "",
+   "title": "Software Development Engineer, Ring AI (Edge AI), RBKS AI",
+   "url": "https://www.amazon.jobs/en/jobs/10501919/software-development-engineer-ring-ai-edge-ai-rbks-ai",
+   "location": "TW, TPE, Taipei",
+   "city": "台北",
+   "department": "alexa-and-amazon-devices",
+   "posted_at": "2026-08-14",
+   "first_seen": "2026-08-14",
+   "score": 75.4,
+   "rule_score": 55.5,
+   "category": "cv_nlp",
+   "matched": [
+    "AI",
+    "AI agents",
+    "AI software",
+    "applied scientist",
+    "computer vision",
+    "Generative AI",
+    "machine learning",
+    "neural networks"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "C/C++",
+    "embedded Linux / RTOS",
+    "PyTorch, TensorFlow",
+    "object detection",
+    "multi-object tracking",
+    "MobileNet, YOLO"
+   ],
+   "summary": "x",
+   "snippet": "…f Ring cameras and doorbells. What will you help us create? You'll develop Edge AI software for embedded systems that protect millions of homes worldwide. Your work will bring computer vision and machine learning models onto resource-constrained devices — turn",
+   "llm": true
+  },
+  {
    "uid": "google:131418415741969094",
    "company_id": "google",
    "company": "Google",
@@ -4746,46 +5707,6 @@
    ],
    "summary": "開發筆電與掌機外觀瑕疵AI影像辨識自動檢測系統並協助工廠導入",
    "snippet": "工作說明 1. 負責筆記型電腦、電競筆電及掌機等產品外觀瑕疵自動化檢測工具的開發、優化與維護 2. 規劃、設計並實作影像辨識演算法 3. 整合AI/機器學習技術於檢測流程，提升檢測準確率及效率 4. 撰寫自動化檢測軟體，包括圖像擷取、前處理、特徵提取與結果判讀 5. 與硬體團隊協作，進行相機、光源及其他自動設備之系統整合開發 6. 進行檢測系統問題分析與解決，持續優化系統，並撰寫相關技術文件 7. 協助工廠導入瑕疵檢測工具，並提供技術支援 需求條件 擅長工具：C#,C++,Python 工作技能：軟體程式設計 1.",
-   "llm": true
-  },
-  {
-   "uid": "amazon:10501919",
-   "company_id": "amazon",
-   "company": "Amazon / AWS",
-   "company_zh": "亞馬遜",
-   "group": "global_tech",
-   "via": "",
-   "title": "Software Development Engineer, Ring AI (Edge AI), RBKS AI",
-   "url": "https://www.amazon.jobs/en/jobs/10501919/software-development-engineer-ring-ai-edge-ai-rbks-ai",
-   "location": "TW, TPE, Taipei",
-   "city": "台北",
-   "department": "alexa-and-amazon-devices",
-   "posted_at": "2026-08-14",
-   "first_seen": "2026-08-14",
-   "score": 73.9,
-   "rule_score": 55.5,
-   "category": "cv_nlp",
-   "matched": [
-    "AI",
-    "AI agents",
-    "AI software",
-    "applied scientist",
-    "computer vision",
-    "Generative AI",
-    "machine learning",
-    "neural networks"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "C/C++",
-    "embedded Linux/RTOS",
-    "PyTorch",
-    "TensorFlow",
-    "object detection",
-    "multi-object tracking"
-   ],
-   "summary": "為Ring攝影機與門鈴開發嵌入式邊緣AI軟體，將電腦視覺模型部署於資源受限裝置即時運行",
-   "snippet": "…f Ring cameras and doorbells. What will you help us create? You'll develop Edge AI software for embedded systems that protect millions of homes worldwide. Your work will bring computer vision and machine learning models onto resource-constrained devices — turn",
    "llm": true
   },
   {
@@ -5071,6 +5992,42 @@
    ],
    "summary": "開發電腦視覺、語音及NLP深度學習演算法，並優化框架硬體加速",
    "snippet": "1. 電腦視覺/語音辨識/自然語言演算法應用開發 2. 深度學習演算法開發 3. 深度學習框架硬體加速優化",
+   "llm": true
+  },
+  {
+   "uid": "winbond:1367416566",
+   "company_id": "winbond",
+   "company": "Winbond",
+   "company_zh": "華邦電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "(中科)Data Scientist Engineer",
+   "url": "https://careers.winbond.com/job/%E5%8F%B0%E4%B8%AD%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E4%B8%AD%E7%A7%91%29Data-Scientist-Engineer/1367416566/",
+   "location": "台中，台灣, TW",
+   "city": "台中",
+   "department": "",
+   "posted_at": "2026-12-12",
+   "first_seen": "2026-12-17",
+   "score": 72.8,
+   "rule_score": 66.0,
+   "category": "data_sci",
+   "matched": [
+    "Data Scien",
+    "MLOps",
+    "機器學習",
+    "電腦視覺"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "Python",
+    "SQL",
+    "機器學習",
+    "MLOps/DevOps",
+    "Docker",
+    "K8S"
+   ],
+   "summary": "於華邦中科廠進行統計分析與機器學習專案開發，並建置維護MLOps系統",
+   "snippet": "…中科)Data Scientist Engineer，你將協助內部需求部門建置完善的資訊系統平台，促進企業內部運作並提升生產力。工作內容包含： 1. 統計分析與機器學習專案開發 2. 建立及維護 MLOps/DevOps 相關系統 3. 以建構提升效率與效度的專案及系統為主要目標，後續為維護與優化 【工作地點】 中科(台中市大雅區中部科學園區科雅一路8號) 【條件要求】 學歷要求：碩士 科系要求：數理統計相關 │ │ 相關經驗：不拘 語言能力：英文 中級 管理責任：No 輪班需求：No 出差需求：無 外派需求：No",
    "llm": true
   },
   {
@@ -7134,6 +8091,43 @@
    "llm": true
   },
   {
+   "uid": "winbond:1213070666",
+   "company_id": "winbond",
+   "company": "Winbond",
+   "company_zh": "華邦電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "(竹北) CAD AI Program Manager",
+   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-CAD-AI-Program-Manager/1213070666/",
+   "location": "新竹，台灣, TW",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2026-12-05",
+   "first_seen": "2026-12-17",
+   "score": 60.4,
+   "rule_score": 55.5,
+   "category": "ai_adjacent",
+   "matched": [
+    "AI",
+    "AI 應用",
+    "LLM",
+    "Machine Learning",
+    "Prompt Engineer"
+   ],
+   "seniority": "manager",
+   "skills": [
+    "Python",
+    "統計分析",
+    "LLM / Prompt Engineering",
+    "AI / Machine Learning",
+    "log analysis",
+    "flow optimization"
+   ],
+   "summary": "分析DRAM/Flash設計CAD流程資料，以Python與AI/LLM開發自動化工具優化設計效率",
+   "snippet": "…蒐集、整理並分析設計相關資料（設計 log、參數選項、執行時間、結果數據等） 3. 以 Python、統計分析與 AI 技術開發自動化分析工具與 PoC 4. 將分析成果與 AI 應用實際導入設計與 CAD 流程，提升設計效率與穩定度 5. 研究並實作 LLM / Prompt Engineering 在設計自動化與工程輔助上的應用 6. 與電路設計、CAD或相關團隊合作，確保解決方案符合實務需求 工作地點：竹北辦公室(新竹縣竹北市文興路二段539號) 聘僱性質：全職 【條件要求】 學歷要求：碩士 科系要求：電機",
+   "llm": true
+  },
+  {
    "uid": "winbond:1064296966",
    "company_id": "winbond",
    "company": "Winbond",
@@ -9046,6 +10040,45 @@
    "llm": true
   },
   {
+   "uid": "google:128179696868172486",
+   "company_id": "google",
+   "company": "Google",
+   "company_zh": "谷歌",
+   "group": "global_tech",
+   "via": "",
+   "title": "Senior Software Engineering Manager, GKE APAC, Google Cloud (Mandarin, English)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/128179696868172486",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 48.0,
+   "rule_score": 42.0,
+   "category": "mlops_infra",
+   "matched": [
+    "AI",
+    "AI model",
+    "AI/ML",
+    "JAX",
+    "MLOps",
+    "natural language",
+    "TPU"
+   ],
+   "seniority": "manager",
+   "skills": [
+    "Kubernetes",
+    "GKE",
+    "Go",
+    "TPU/GPU",
+    "Kueue",
+    "distributed systems"
+   ],
+   "summary": "帶領GKE亞太工程團隊，處理客戶痛點並改進Kubernetes節點、儲存與TPU/GPU排程",
+   "snippet": "…Teams work all across the company, in areas such as information retrieval, artificial intelligence, natural language processing, distributed computing, large-scale system design, networking, security, data compression, user interface design; the list goes on",
+   "llm": true
+  },
+  {
    "uid": "qualcomm:3081550",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -10274,6 +11307,42 @@
    "llm": true
   },
   {
+   "uid": "winbond:1371183366",
+   "company_id": "winbond",
+   "company": "Winbond",
+   "company_zh": "華邦電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "(竹北) 數位解決方案工程師",
+   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-%E6%95%B8%E4%BD%8D%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88%E5%B7%A5%E7%A8%8B%E5%B8%AB/1371183366/",
+   "location": "新竹，台灣, TW",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2026-12-02",
+   "first_seen": "2026-12-17",
+   "score": 40.9,
+   "rule_score": 37.5,
+   "category": "ai_adjacent",
+   "matched": [
+    "AI",
+    "AI Agent",
+    "AI 應用",
+    "Generative AI"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "Generative AI",
+    "AI Agent",
+    "Low-code",
+    "RPA",
+    "Python",
+    "REST API"
+   ],
+   "summary": "為企業內部建置數位解決方案，導入生成式AI與流程自動化提升效率",
+   "snippet": "…工作內容包含： ，以下為工作內容、工作條件以及重要通知。 1. 與業務單位訪談並釐清流程痛點，將需求轉化為可落地的數位解決方案，參與方案設計、實作及企業數位轉型專案。 2. 評估並導入 Generative AI、AI Agent、智慧自動化等技術，將 AI 整合至企業流程，提升作業效率 3. 運用 Low-code、流程自動化工具或程式開發，實作解決方案並整合既有系統 4. 執行測試驗證與上線交付，依使用成效與回饋持續改善 5. 規劃教育訓練與使用指引，推動數位工具及 AI 應用，促進跨部門協作與知識交流 工作地",
+   "llm": true
+  },
+  {
    "uid": "asus:84eb24cc-8f61-4c72-88e2-7bd5cad6302c",
    "company_id": "asus",
    "company": "ASUS",
@@ -10346,32 +11415,6 @@
    ],
    "summary": "Google博士實習生，開發雲端基礎設施軟體，涵蓋運算儲存與TPU/GPU加速器平台",
    "snippet": "…Penultimate academic year or returning to a degree program after completion of the internship. Programming experience in one or more of the following: C/C++, Python, CUDA. Research experience in computer architecture, embedded systems, accelerators, artificia",
-   "llm": true
-  },
-  {
-   "uid": "yourator:UCCapital:46849",
-   "company_id": "yourator:UCCapital",
-   "company": "優式資本 UC Capital",
-   "company_zh": "",
-   "group": "tw_startup",
-   "via": "Yourator",
-   "title": "量化資料分析師",
-   "url": "https://www.yourator.co/companies/UCCapital/jobs/46849",
-   "location": "台灣 臺北市",
-   "city": "台北",
-   "department": "",
-   "posted_at": "",
-   "first_seen": "2000-01-01",
-   "score": 40.5,
-   "rule_score": 27.0,
-   "category": "data_sci",
-   "matched": [
-    "量化"
-   ],
-   "seniority": "unknown",
-   "skills": [],
-   "summary": "於投資公司進行量化資料分析，支援投資研究與策略決策",
-   "snippet": "",
    "llm": true
   },
   {
@@ -11459,6 +12502,140 @@
    ],
    "summary": "定義並驗證AWS GPU加速伺服器硬體架構，帶領ODM開發並負責機群品質",
    "snippet": "AWS operates the world's largest fleet of GPU-accelerated servers powering AI/ML training and inference at cloud scale. Our team defines the server architectures, drives the hardware designs, and owns the fleet quality for these platforms — from component sele",
+   "llm": true
+  },
+  {
+   "uid": "umc:550",
+   "company_id": "umc",
+   "company": "UMC",
+   "company_zh": "聯電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "深度學習開發工程師_南科",
+   "url": "https://careers.umc.com/jobin.php?mid=550",
+   "location": "台灣 南部科學園區",
+   "city": "台灣",
+   "department": "資訊工程",
+   "posted_at": "2026-09-30",
+   "first_seen": "2026-11-23",
+   "score": 83.2,
+   "rule_score": 69.0,
+   "category": "ml",
+   "matched": [
+    "model training",
+    "NLP",
+    "Transformer",
+    "深度學習"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "CNN",
+    "RNN",
+    "Transformer",
+    "NLP",
+    "K8s",
+    "CI/CD"
+   ],
+   "summary": "於聯電南科開發深度學習模型與平台，導入AI技術提升晶圓廠營運效率",
+   "snippet": "工作說明： 1.利用AI新技術導入、深度學習模型開發相關平台與解法，以提升營運效率。 2.深度學習系統開發 3.專案執行 4.產學合作 5.深度學習新技術開發與導入 上班地點： 台南市新市區南科二路18號(南部科學園區) 地區： 南部科學園區 管理責任： 無 上班時段： 日班 08:30-17:30 休假制度： 依公司規定 可上班日： 不限 工作條件 接受身分： 應屆畢業生、上班族 工作經驗： 不拘 學歷要求： 碩士(含)以上 科系要求： 數理統計相關, 應用數學相關, 資訊工程相關 語言條件-外語： 英文 --",
+   "llm": true
+  },
+  {
+   "uid": "umc:605",
+   "company_id": "umc",
+   "company": "UMC",
+   "company_zh": "聯電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "2027研發替代役_深度學習建模工程師_南科",
+   "url": "https://careers.umc.com/jobin.php?mid=605",
+   "location": "台灣 南部科學園區",
+   "city": "台灣",
+   "department": "資訊工程",
+   "posted_at": "2026-09-18",
+   "first_seen": "2026-11-23",
+   "score": 78.4,
+   "rule_score": 58.5,
+   "category": "ml",
+   "matched": [
+    "AI",
+    "深度學習",
+    "資料科學"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "深度學習模型",
+    "統計大數據分析",
+    "資料科學演算法",
+    "模型調適"
+   ],
+   "summary": "設計訓練深度學習模型，應用於晶圓廠提升良率、產能與縮短cycle time",
+   "snippet": "工作說明： 1.執行統計大數據分析與開發資料科學演算法及設計與訓練深度學習模型，並運用技巧調適模型，使其具備最佳的預測能力。 2.利用深度學習模型開發系統雛形，並驗證可以提升廠內人員生產力，機台產能，產品良率，與降低產品 cycle time。 3.開發AI新技術與研發 AI 關鍵零組件，專案執行，產學合作。 上班地點： 台南市新市區南科二路18號 地區： 南部科學園區 管理責任： 無 上班時段： 日班 08:30-17:30 休假制度： 依公司規定 可上班日： 不限 工作條件 接受身分： 應屆畢業生 工作經驗：",
+   "llm": true
+  },
+  {
+   "uid": "umc:546",
+   "company_id": "umc",
+   "company": "UMC",
+   "company_zh": "聯電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "GenAI 系統平台開發工程師_南科",
+   "url": "https://careers.umc.com/jobin.php?mid=546",
+   "location": "台灣 南部科學園區",
+   "city": "台灣",
+   "department": "資訊工程",
+   "posted_at": "2026-01-29",
+   "first_seen": "2026-11-23",
+   "score": 63.0,
+   "rule_score": 36.0,
+   "category": "llm_genai",
+   "matched": [
+    "GenAI"
+   ],
+   "seniority": "junior",
+   "skills": [
+    "GenAI 平台建置",
+    "GenAI 應用開發",
+    "編程技能",
+    "系統設計",
+    "系統維運"
+   ],
+   "summary": "於聯電南科建置GenAI系統平台並開發內部生成式AI應用專案與維運",
+   "snippet": "工作說明： 1.依部門訂立之計劃，落實執行，達成目標，當責 GenAI 平台及應用專案開發，協助各部門增進效率，解決部門痛點，提昇公司長期競爭力 2.GenAI 系統平台建置 3.GenAI 應用專案開發 4.日管維運、建立SOP、維持系統穩定 5.持續精進強化專業技能，提升競爭力 上班地點： 台南市新市區南科二路18號(南部科學園區) 地區： 南部科學園區 管理責任： 無 上班時段： 日班 08:30-17:30 休假制度： 依公司規定 可上班日： 不限 工作條件 接受身分： 應屆畢業生、上班族 工作經驗： 不拘",
+   "llm": true
+  },
+  {
+   "uid": "umc:590",
+   "company_id": "umc",
+   "company": "UMC",
+   "company_zh": "聯電",
+   "group": "tw_semi",
+   "via": "",
+   "title": "數據整合工程師_竹科/南科",
+   "url": "https://careers.umc.com/jobin.php?mid=590",
+   "location": "台灣 新竹科學園區",
+   "city": "新竹",
+   "department": "技術研發",
+   "posted_at": "2026-08-06",
+   "first_seen": "2026-08-06",
+   "score": 50.2,
+   "rule_score": 15.0,
+   "category": "data_sci",
+   "matched": [
+    "machine learning"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "big data analysis",
+    "machine learning",
+    "FDC analysis",
+    "yield enhancement",
+    "Process integration",
+    "Coding"
+   ],
+   "summary": "開發半導體巨量數據良率提升系統，進行FDC分析與機器學習方法開發",
+   "snippet": "….Big data analysis for yield enhancement 4.Process/equipment FDC analysis 5.R&D machine learning methodology/system development 上班地點： 新竹市東區力行二路3號 地區： 新竹科學園區 管理責任： 不需負擔管理責任 出差外派： 無需出差外派 上班時段： 日班 休假制度： 週休二日 可上班日： 不限 工作條件 接受身分： 上班族 工作經驗： 2年以上 學歷要求： 碩士以上 科系要求： 資訊工",
    "llm": true
   },
   {

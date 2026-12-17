@@ -967,6 +967,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"129388ec5a160185": {
+"relevance": 82,
+"category": "cv_nlp",
+"seniority": "senior",
+"skills": [
+"C/C++",
+"embedded Linux / RTOS",
+"PyTorch, TensorFlow",
+"object detection",
+"multi-object tracking",
+"MobileNet, YOLO"
+],
+"summary_zh": "x",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "13567ef0c58a5101": {
 "relevance": 55,
 "category": "ai_adjacent",
@@ -5158,6 +5174,22 @@
 "computational imaging"
 ],
 "summary_zh": "為半導體光學疊對量測設備研發訊號與影像處理演算法並支援客戶端部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"65651aac12cc9f85": {
+"relevance": 50,
+"category": "mlops_infra",
+"seniority": "manager",
+"skills": [
+"Kubernetes",
+"GKE",
+"Go",
+"TPU/GPU",
+"Kueue",
+"distributed systems"
+],
+"summary_zh": "帶領GKE亞太工程團隊，處理客戶痛點並改進Kubernetes節點、儲存與TPU/GPU排程",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -12142,6 +12174,22 @@
 "feature stores"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"f4dc10c0fba32c22": {
+"relevance": 32,
+"category": "ai_hw",
+"seniority": "mid",
+"skills": [
+"Advantest 93K",
+"Teradyne IGXL",
+"C/C++",
+"Python",
+"Git",
+"JMP"
+],
+"summary_zh": "負責Trainium AI晶片量產測試程式與硬體開發、良率分析及OSAT量產除錯",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
