@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:01:14+00:00",
+ "generated_at": "2026-12-18T01:09:07+00:00",
  "llm_enabled": true,
  "llm_model": "claude-opus-5-5",
  "groups": {
@@ -31,7 +31,7 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 56,
+   "taiwan_jobs": 55,
    "error": null,
    "ai_jobs": 11
   },
@@ -85,7 +85,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 31,
+   "taiwan_jobs": 30,
    "error": null,
    "ai_jobs": 8
   },
@@ -137,7 +137,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 10,
+   "taiwan_jobs": 11,
    "error": null,
    "ai_jobs": 4
   },
@@ -215,7 +215,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 14,
+   "taiwan_jobs": 15,
    "error": null,
    "ai_jobs": 1
   },
@@ -254,7 +254,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 4,
+   "taiwan_jobs": 5,
    "error": null,
    "ai_jobs": 0
   },
@@ -293,9 +293,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 79,
+   "taiwan_jobs": 85,
    "error": null,
-   "ai_jobs": 17
+   "ai_jobs": 18
   },
   {
    "id": "ubiquiti",
@@ -399,7 +399,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 56,
+   "taiwan_jobs": 58,
    "error": null,
    "ai_jobs": 1
   },
@@ -464,9 +464,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 447,
+   "taiwan_jobs": 438,
    "error": null,
-   "ai_jobs": 26
+   "ai_jobs": 23
   },
   {
    "id": "realtek",
@@ -542,9 +542,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 190,
+   "taiwan_jobs": 189,
    "error": null,
-   "ai_jobs": 16
+   "ai_jobs": 13
   },
   {
    "id": "guc",
@@ -581,7 +581,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 881,
+   "taiwan_jobs": 880,
    "error": null,
    "ai_jobs": 33
   },
@@ -594,9 +594,9 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 630,
+   "taiwan_jobs": 633,
    "error": null,
-   "ai_jobs": 43
+   "ai_jobs": 44
   },
   {
    "id": "asus-araic",
@@ -633,7 +633,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 514,
+   "taiwan_jobs": 513,
    "error": null,
    "ai_jobs": 13
   },
@@ -646,7 +646,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 21,
+   "taiwan_jobs": 22,
    "error": null,
    "ai_jobs": 0
   },
@@ -685,7 +685,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 4,
+   "taiwan_jobs": 6,
    "error": null,
    "ai_jobs": 0
   },
@@ -739,7 +739,7 @@
     "faang"
    ],
    "ok": true,
-   "taiwan_jobs": 14,
+   "taiwan_jobs": 13,
    "error": null,
    "ai_jobs": 0
   },
@@ -764,9 +764,9 @@
    "careers_url": "https://careers.amd.com/careers-home/jobs",
    "in_salary_survey": false,
    "tags": [],
-   "ok": true,
-   "taiwan_jobs": 59,
-   "error": null,
+   "ok": false,
+   "taiwan_jobs": 0,
+   "error": "FetchError: GET https://careers.amd.com/api/jobs: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Taiwan&limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fd928ce4f20>, 'Connection to careers.amd.com timed out. (connect timeout=30)'))",
    "ai_jobs": 7
   },
   {
@@ -778,7 +778,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 142,
+   "taiwan_jobs": 134,
    "error": null,
    "ai_jobs": 10
   },
@@ -882,7 +882,7 @@
    "in_salary_survey": true,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 210,
+   "taiwan_jobs": 206,
    "error": null,
    "ai_jobs": 1
   },
@@ -895,7 +895,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 259,
+   "taiwan_jobs": 260,
    "error": null,
    "ai_jobs": 0
   },
@@ -934,7 +934,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 114,
+   "taiwan_jobs": 116,
    "error": null,
    "ai_jobs": 2
   },
@@ -947,7 +947,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 38,
+   "taiwan_jobs": 37,
    "error": null,
    "ai_jobs": 0
   },
@@ -986,7 +986,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 208,
+   "taiwan_jobs": 207,
    "error": null,
    "ai_jobs": 0
   },
@@ -1025,7 +1025,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 23,
+   "taiwan_jobs": 24,
    "error": null,
    "ai_jobs": 0
   },
@@ -1050,9 +1050,9 @@
    "careers_url": "https://jobs.keysight.com/",
    "in_salary_survey": false,
    "tags": [],
-   "ok": true,
-   "taiwan_jobs": 7,
-   "error": null,
+   "ok": false,
+   "taiwan_jobs": 0,
+   "error": "FetchError: GET https://jobs.keysight.com/api/jobs: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?country=Taiwan&limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7fd928a98770>, 'Connection to jobs.keysight.com timed out. (connect timeout=30)'))",
    "ai_jobs": 0
   },
   {
@@ -1064,7 +1064,7 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 46,
+   "taiwan_jobs": 44,
    "error": null,
    "ai_jobs": 1
   },
@@ -1077,9 +1077,9 @@
    "in_salary_survey": false,
    "tags": [],
    "ok": true,
-   "taiwan_jobs": 836,
+   "taiwan_jobs": 914,
    "error": null,
-   "ai_jobs": 48
+   "ai_jobs": 46
   },
   {
    "id": "yourator:flexii",
@@ -1182,16 +1182,6 @@
    "ai_jobs": 2
   },
   {
-   "id": "yourator:cyberon",
-   "name": "賽微科技 Cyberon",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/cyberon",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 1
-  },
-  {
    "id": "yourator:may4s",
    "name": "伊原力科技",
    "name_zh": "",
@@ -1292,6 +1282,16 @@
    "ai_jobs": 4
   },
   {
+   "id": "yourator:Omnichat",
+   "name": "Omnichat",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Omnichat",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
    "id": "yourator:Cathay-Financial-Holding",
    "name": "國泰金控 Cathay Financial Holdings",
    "name_zh": "",
@@ -1330,16 +1330,6 @@
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
-  },
-  {
-   "id": "yourator:intelli-go",
-   "name": "意騰科技 intelliGo",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/intelli-go",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 2
   },
   {
    "id": "yourator:PERFECTcorp",
@@ -1390,6 +1380,16 @@
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
+  },
+  {
+   "id": "yourator:8Interactive",
+   "name": "SUPER 8 Studio雲發互動科技有限公司",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/8Interactive",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 1
   },
   {
    "id": "yourator:8d8a33fc",
@@ -1532,6 +1532,16 @@
    "ai_jobs": 0
   },
   {
+   "id": "yourator:clean-ad",
+   "name": "克林學苑",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/clean-ad",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
    "id": "yourator:simpleinfo",
    "name": "簡訊設計｜圖文不符",
    "name_zh": "",
@@ -1622,16 +1632,6 @@
    "ai_jobs": 0
   },
   {
-   "id": "yourator:8Interactive",
-   "name": "SUPER 8 Studio雲發互動科技有限公司",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/8Interactive",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
    "id": "yourator:Alfred",
    "name": "AlfredCamera 阿福管家",
    "name_zh": "",
@@ -1672,66 +1672,6 @@
    "ai_jobs": 0
   },
   {
-   "id": "yourator:taishinbank",
-   "name": "台新新光金控_台新國際商業銀行",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/taishinbank",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
-   "id": "yourator:PChome",
-   "name": "PChome Online 網路家庭",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/PChome",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
-   "id": "yourator:a6577eba",
-   "name": "鷺洲整合行銷有限公司",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/a6577eba",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
-   "id": "yourator:INSIDERONE",
-   "name": "INSIDER ONE",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/INSIDERONE",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
-   "id": "yourator:auragenesis",
-   "name": "復觀創新有限公司 Aura Genesis",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/auragenesis",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
-   "id": "yourator:AlleyPin",
-   "name": "AlleyPin 翔評互動",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/AlleyPin",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
    "id": "yourator:WebComm",
    "name": "WebComm 偉康科技",
    "name_zh": "",
@@ -1747,6 +1687,16 @@
    "name_zh": "",
    "group": "tw_startup",
    "careers_url": "https://www.yourator.co/companies/grapeking",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:PChome",
+   "name": "PChome Online 網路家庭",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/PChome",
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
@@ -1810,6 +1760,26 @@
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 1
+  },
+  {
+   "id": "yourator:INSIDERONE",
+   "name": "INSIDER ONE",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/INSIDERONE",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:Nuli-app",
+   "name": "Nuli app",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/Nuli-app",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
   },
   {
    "id": "yourator:jubohealth",
@@ -1942,21 +1912,21 @@
    "ai_jobs": 0
   },
   {
-   "id": "yourator:Omnichat",
-   "name": "Omnichat",
-   "name_zh": "",
-   "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/Omnichat",
-   "via": "Yourator",
-   "ok": true,
-   "ai_jobs": 0
-  },
-  {
    "id": "yourator:GA-XROSSING",
    "name": "杰可榮新有限公司",
    "name_zh": "",
    "group": "tw_startup",
    "careers_url": "https://www.yourator.co/companies/GA-XROSSING",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:AlleyPin",
+   "name": "AlleyPin 翔評互動",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/AlleyPin",
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
@@ -1982,11 +1952,11 @@
    "ai_jobs": 0
   },
   {
-   "id": "yourator:topoo",
-   "name": "泰溥科技有限公司",
+   "id": "yourator:auragenesis",
+   "name": "復觀創新有限公司 Aura Genesis",
    "name_zh": "",
    "group": "tw_startup",
-   "careers_url": "https://www.yourator.co/companies/topoo",
+   "careers_url": "https://www.yourator.co/companies/auragenesis",
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
@@ -2007,6 +1977,16 @@
    "name_zh": "",
    "group": "tw_startup",
    "careers_url": "https://www.yourator.co/companies/apex",
+   "via": "Yourator",
+   "ok": true,
+   "ai_jobs": 0
+  },
+  {
+   "id": "yourator:taishinbank",
+   "name": "台新新光金控_台新國際商業銀行",
+   "name_zh": "",
+   "group": "tw_startup",
+   "careers_url": "https://www.yourator.co/companies/taishinbank",
    "via": "Yourator",
    "ok": true,
    "ai_jobs": 0
@@ -2357,18 +2337,18 @@
   }
  ],
  "stats": {
-  "taiwan_jobs_scanned": 6444,
-  "ai_jobs": 361
+  "taiwan_jobs_scanned": 6446,
+  "ai_jobs": 355
  },
  "llm_usage": {
   "model": "claude-opus-5-5",
-  "calls": 3,
-  "classified": 3,
-  "input_tokens": 7158,
-  "output_tokens": 338,
+  "calls": 13,
+  "classified": 13,
+  "input_tokens": 26437,
+  "output_tokens": 1464,
   "cache_read_input_tokens": 0,
   "cache_creation_input_tokens": 0,
-  "cost_usd": 0.0354,
+  "cost_usd": 0.135,
   "pending": 0
  },
  "jobs": [
@@ -2424,7 +2404,7 @@
    "location": "Hsinchu City, Taiwan",
    "city": "新竹",
    "department": "Machine Learning Engineering",
-   "posted_at": "2026-11-09",
+   "posted_at": "2026-12-17",
    "first_seen": "2026-11-09",
    "score": 96.2,
    "rule_score": 100.0,
@@ -2464,7 +2444,7 @@
    "location": "Hsinchu City, Taiwan / Taipei, Taipei City, Taiwan",
    "city": "新竹",
    "department": "Machine Learning Engineering",
-   "posted_at": "2026-09-30",
+   "posted_at": "2026-12-17",
    "first_seen": "2026-09-30",
    "score": 96.2,
    "rule_score": 100.0,
@@ -2733,44 +2713,6 @@
    "llm": true
   },
   {
-   "uid": "qualcomm:3078912",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "company_zh": "高通",
-   "group": "global_tech",
-   "via": "",
-   "title": "Artificial Intelligence for Video Compression - Research Scientist",
-   "url": "https://careers.qualcomm.com/careers/job/446707518930",
-   "location": "San Diego, California, United States of America / Hsinchu City, Taiwan / Munich, Germany",
-   "city": "新竹",
-   "department": "Machine Learning Engineering",
-   "posted_at": "2026-10-27",
-   "first_seen": "2026-10-27",
-   "score": 92.5,
-   "rule_score": 100.0,
-   "category": "cv_nlp",
-   "matched": [
-    "AI",
-    "computer vision",
-    "generative AI",
-    "Machine Learning",
-    "PyTorch",
-    "Research Scientist"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "neural video coding",
-    "entropy modeling",
-    "rate-distortion optimization",
-    "PyTorch",
-    "Python",
-    "C/C++"
-   ],
-   "summary": "研發基於深度學習的神經影像壓縮演算法，並參與JVET/MPEG等標準制定",
-   "snippet": "…y: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm's Multimedia R&D and Standards Group is seeking a candidate for the position of Video Compression Research Engineer with a fo",
-   "llm": true
-  },
-  {
    "uid": "qualcomm:3096076",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -2808,6 +2750,44 @@
    ],
    "summary": "開發LiteRT與QNN推論執行環境，於高通NPU上部署並優化LLM模型",
    "snippet": "…Qualcomm Semiconductor Limited Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: About the Team and What You Will Build Our team maintains the software that runs AI and LLM models on Qualcomm's NPU, working hand in",
+   "llm": true
+  },
+  {
+   "uid": "qualcomm:3078912",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "company_zh": "高通",
+   "group": "global_tech",
+   "via": "",
+   "title": "Artificial Intelligence for Video Compression - Research Scientist",
+   "url": "https://careers.qualcomm.com/careers/job/446707518930",
+   "location": "San Diego, California, United States of America / Hsinchu City, Taiwan / Munich, Germany",
+   "city": "新竹",
+   "department": "Machine Learning Engineering",
+   "posted_at": "2026-10-27",
+   "first_seen": "2026-10-27",
+   "score": 92.5,
+   "rule_score": 100.0,
+   "category": "cv_nlp",
+   "matched": [
+    "AI",
+    "computer vision",
+    "generative AI",
+    "Machine Learning",
+    "PyTorch",
+    "Research Scientist"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "neural video coding",
+    "entropy modeling",
+    "rate-distortion optimization",
+    "PyTorch",
+    "Python",
+    "C/C++"
+   ],
+   "summary": "研發基於深度學習的神經影像壓縮演算法，並參與JVET/MPEG等標準制定",
+   "snippet": "…y: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Machine Learning Engineering General Summary: Qualcomm's Multimedia R&D and Standards Group is seeking a candidate for the position of Video Compression Research Engineer with a fo",
    "llm": true
   },
   {
@@ -3317,43 +3297,6 @@
    "llm": true
   },
   {
-   "uid": "mediatek:MTK120260825003",
-   "company_id": "mediatek",
-   "company": "MediaTek",
-   "company_zh": "聯發科",
-   "group": "tw_semi",
-   "via": "",
-   "title": "AI Algorithm Contract Engineer",
-   "url": "https://careers.mediatek.com/en/jobs/MTK120260825003",
-   "location": "HsinChu, Taiwan",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-08-29",
-   "first_seen": "2026-08-29",
-   "score": 88.9,
-   "rule_score": 79.5,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Algorithm",
-    "Generative AI",
-    "Neural network",
-    "Transformer"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "Transformer",
-    "MoE",
-    "Hybrid attention",
-    "Mamba/SSM",
-    "Speculative Decoding",
-    "Edge AI (APU)"
-   ],
-   "summary": "開發與部署生成式語言及多模態模型演算法，並優化邊緣AI推論",
-   "snippet": "1. Generative AI: Language/Multi-modal Model Algorithm Development and Deployment (1) Transformer-based architecture (Hybrid attention, MoE, etc.) (2) RNN and SSM-based architecture (Mamba etc.) 2. Edge AI (APU) Algorithm Development and Optimization: Neural n",
-   "llm": true
-  },
-  {
    "uid": "realtek:1966",
    "company_id": "realtek",
    "company": "Realtek",
@@ -3711,43 +3654,6 @@
    ],
    "summary": "整合開源與商用LLM，開發RAG與Agent應用，以FDE角色完成PoC並導入實際部署",
    "snippet": "…Engineer）、Solution Engineer、AI Consultant 或 Technical Consultant 經驗 5.具企業 AI / GenAI 導入、PoC 或產品落地經驗 6.熟悉 Docker、Linux、Git、Cloud 或 API / Web Service 開發 7.具跨部門或直接與使用者合作解決技術問題的經驗 ‌ 收藏職缺 收藏職缺 --> 我要應徵 使用條款 隱私權保護政策 ©ASUSTeK Computer Inc. All rights reserved. 支援瀏覽器",
-   "llm": true
-  },
-  {
-   "uid": "mediatek:MTK120260506015",
-   "company_id": "mediatek",
-   "company": "MediaTek",
-   "company_zh": "聯發科",
-   "group": "tw_semi",
-   "via": "",
-   "title": "Camera AI Algorithm Engineer",
-   "url": "https://careers.mediatek.com/en/jobs/MTK120260506015",
-   "location": "HsinChu, Taiwan",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-05-09",
-   "first_seen": "2026-05-09",
-   "score": 86.6,
-   "rule_score": 82.5,
-   "category": "cv_nlp",
-   "matched": [
-    "AI",
-    "AI Algorithm",
-    "computer vision",
-    "deep learning",
-    "image recognition"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "computer vision",
-    "image processing",
-    "deep learning",
-    "machine learning",
-    "image recognition",
-    "AI-ISP"
-   ],
-   "summary": "開發相機電腦視覺與深度學習演算法，應用於ISP、3A、HDR及AI-ISP",
-   "snippet": "Responsible for computer vision algorithm development, including image processing, deep learning, machine learning, and image recognition. These technologies will be applied to camera-related products across multiple product lines (ISP, Auto Exposure, Auto Foc",
    "llm": true
   },
   {
@@ -4389,44 +4295,6 @@
    "llm": true
   },
   {
-   "uid": "winbond:1360220366",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) CAD AI Engineer",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-CAD-AI-Engineer/1360220366/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-12-09",
-   "first_seen": "2026-12-17",
-   "score": 82.9,
-   "rule_score": 76.5,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Engineer",
-    "LangChain",
-    "LLM",
-    "PyTorch",
-    "RAG"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Python",
-    "LLM / RAG",
-    "LangChain / LlamaIndex",
-    "FAISS / Milvus",
-    "vLLM / Ollama",
-    "API / backend"
-   ],
-   "summary": "為CAD/EDA工程流程建置RAG架構與LLM內部工具，如知識與除錯助理",
-   "snippet": "作為華邦的(竹北) CAD AI Engineer ， 【工作內容】 1. 建立 RAG 架構（文件 / Jira / log / engineering data） 2. 開發內部 AI 工具（knowledge assistant / debug assistant / automation） 3. 整合 LLM（如 Gemma、LLaMA）至工程 workflow 4. 設計資料處理流程（text / log / 文件） 5. 建立 API 並整合至內部系統（EDA / flow / 工具） 工作地點：竹北辦",
-   "llm": true
-  },
-  {
    "uid": "esun:268",
    "company_id": "esun",
    "company": "E.SUN Bank",
@@ -4569,37 +4437,6 @@
    "llm": true
   },
   {
-   "uid": "yourator:cyberon:47637",
-   "company_id": "yourator:cyberon",
-   "company": "賽微科技 Cyberon",
-   "company_zh": "",
-   "group": "tw_startup",
-   "via": "Yourator",
-   "title": "AI 平台開發工程師（LLM／Agentic AI）",
-   "url": "https://www.yourator.co/companies/cyberon/jobs/47637",
-   "location": "台灣 新北市",
-   "city": "新北",
-   "department": "",
-   "posted_at": "",
-   "first_seen": "2000-01-01",
-   "score": 81.4,
-   "rule_score": 85.5,
-   "category": "llm_genai",
-   "matched": [
-    "Agentic",
-    "AI",
-    "LLM"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "LLM",
-    "Agentic AI"
-   ],
-   "summary": "開發以大型語言模型與代理式AI為核心的AI平台",
-   "snippet": "",
-   "llm": true
-  },
-  {
    "uid": "asus:4e2b8d8e-c3c8-409e-960c-6a6230a8fb4a",
    "company_id": "asus",
    "company": "ASUS",
@@ -4699,43 +4536,6 @@
    "skills": [],
    "summary": "ONElab機器學習工程師，負責機器學習模型開發與應用（職缺描述未提供細節）",
    "snippet": "",
-   "llm": true
-  },
-  {
-   "uid": "mediatek:MTK120260506006",
-   "company_id": "mediatek",
-   "company": "MediaTek",
-   "company_zh": "聯發科",
-   "group": "tw_semi",
-   "via": "",
-   "title": "Senior AI Runtime Engineer_Taipei",
-   "url": "https://careers.mediatek.com/en/jobs/MTK120260506006",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "",
-   "posted_at": "2026-05-07",
-   "first_seen": "2026-05-07",
-   "score": 79.1,
-   "rule_score": 52.5,
-   "category": "mlops_infra",
-   "matched": [
-    "AI",
-    "AI Engineer",
-    "GenAI",
-    "NPU",
-    "ONNX"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "ONNX Runtime",
-    "NPU acceleration",
-    "Execution Provider",
-    "model optimization",
-    "Debian/Ubuntu packaging",
-    "Linux"
-   ],
-   "summary": "主導聯發科ONNX Runtime NPU執行提供者開發與邊緣AI模型效能優化",
-   "snippet": "…r maintainable Yocto, Ubuntu, and Debian solutions. We are looking for a Senior AI Engineer to lead the development and optimization of MediaTek ONNX NeronEP, our ONNX Runtime Execution Provider. This role focuses on ONNX Runtime integration, NPU acceleration,",
    "llm": true
   },
   {
@@ -5201,34 +5001,6 @@
    "llm": true
   },
   {
-   "uid": "yourator:intelli-go:47688",
-   "company_id": "yourator:intelli-go",
-   "company": "意騰科技 intelliGo",
-   "company_zh": "",
-   "group": "tw_startup",
-   "via": "Yourator",
-   "title": "深度學習演算法工程師(新竹/IGEC0110)",
-   "url": "https://www.yourator.co/companies/intelli-go/jobs/47688",
-   "location": "台灣 新竹縣",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "",
-   "first_seen": "2000-01-01",
-   "score": 77.2,
-   "rule_score": 45.0,
-   "category": "ml",
-   "matched": [
-    "深度學習"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "深度學習"
-   ],
-   "summary": "於意騰科技新竹開發深度學習演算法，職務細節未提供",
-   "snippet": "",
-   "llm": true
-  },
-  {
    "uid": "yourator:shinfangglobal:34043",
    "company_id": "yourator:shinfangglobal",
    "company": "神農氏 SHENNONGSHI.AI",
@@ -5532,34 +5304,6 @@
    "llm": true
   },
   {
-   "uid": "yourator:intelli-go:47689",
-   "company_id": "yourator:intelli-go",
-   "company": "意騰科技 intelliGo",
-   "company_zh": "",
-   "group": "tw_startup",
-   "via": "Yourator",
-   "title": "深度學習演算法工程師(新竹/IGEC0140)",
-   "url": "https://www.yourator.co/companies/intelli-go/jobs/47689",
-   "location": "台灣 新竹縣",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "",
-   "first_seen": "2000-01-01",
-   "score": 75.0,
-   "rule_score": 45.0,
-   "category": "ml",
-   "matched": [
-    "深度學習"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "深度學習"
-   ],
-   "summary": "於新竹開發深度學習演算法，可能應用於語音或影像相關產品",
-   "snippet": "",
-   "llm": true
-  },
-  {
    "uid": "binance:5002281101",
    "company_id": "binance",
    "company": "Binance",
@@ -5633,44 +5377,6 @@
    ],
    "summary": "於資訊技術部門進行資料分析，開發LLM聊天機器人與RAG系統並微調模型",
    "snippet": "…Collaborate with teams to integrate AI models into daily work flow or business model. 6. Stay up to date with cutting-edge advancements in generative AI and actively contribute to solution innovation. Requirements： 1. Strong expertise in LLMs and RAG 2. Exper",
-   "llm": true
-  },
-  {
-   "uid": "winbond:1370851966",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) 資深AI 全端工程師-研發生產力",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-%E8%B3%87%E6%B7%B1AI-%E5%85%A8%E7%AB%AF%E5%B7%A5%E7%A8%8B%E5%B8%AB-%E7%A0%94%E7%99%BC%E7%94%9F%E7%94%A2%E5%8A%9B/1370851966/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-11-25",
-   "first_seen": "2026-12-14",
-   "score": 74.2,
-   "rule_score": 42.0,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Agent",
-    "AI Systems",
-    "LLM",
-    "Model Serving",
-    "vLLM"
-   ],
-   "seniority": "senior",
-   "skills": [
-    "Python",
-    "AI Agent",
-    "MCP",
-    "Kubernetes",
-    "CI/CD",
-    "vLLM"
-   ],
-   "summary": "設計並建置企業級AI Agent平台，整合至軟體開發與EDA研發流程以提升生產力",
-   "snippet": "…，你將協助內部需求部門建置完善的資訊系統平台，促進企業內部運作並提升生產力。工作內容包含： ，以下為工作內容、工作條件以及重要通知。 [工作內容] 1. 定義 AI Agent Platform 的端到端架構及技術 Roadmap，涵蓋 Agent Runtime／Harness、Engineering Repository、Context Layer、MCP Tool Integration、Evaluation、Observability、Secure SDLC、Kubernetes Runtime 及 Hyb",
    "llm": true
   },
   {
@@ -5789,10 +5495,10 @@
    "via": "",
    "title": "資料科學家",
    "url": "https://jobs.wistron.com/#/app/vacancy",
-   "location": "台灣 高雄",
-   "city": "高雄",
+   "location": "台灣 新北",
+   "city": "新北",
    "department": "InformationEngineering",
-   "posted_at": "2026-12-11",
+   "posted_at": "2026-12-17",
    "first_seen": "2026-11-23",
    "score": 73.5,
    "rule_score": 69.0,
@@ -6165,46 +5871,6 @@
    "llm": true
   },
   {
-   "uid": "amd:97280",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
-   "via": "",
-   "title": "AI Engineer",
-   "url": "https://careers.amd.com/careers-home/jobs/97280",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Engineering",
-   "posted_at": "2026-11-12",
-   "first_seen": "2026-11-12",
-   "score": 71.6,
-   "rule_score": 82.5,
-   "category": "llm_genai",
-   "matched": [
-    "AI",
-    "AI Engineer",
-    "AI platform",
-    "AI/ML",
-    "Generative AI",
-    "LangChain",
-    "LLMs",
-    "prompt engineer"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Verilog/SystemVerilog",
-    "UVM",
-    "LLMs",
-    "LangChain",
-    "RAG",
-    "Python"
-   ],
-   "summary": "結合RTL設計驗證與LLM代理，開發AI工具加速晶片設計驗證流程",
-   "snippet": "…ment. This role combines traditional RTL design and verification expertise with AI/ML technologies to improve engineering productivity, quality, and development efficiency across the silicon lifecycle. The ideal candidate has a solid foundation in ASIC/SoC des",
-   "llm": true
-  },
-  {
    "uid": "foxconn:08df3aec660917b4a2a8d91e303b39f4",
    "company_id": "foxconn",
    "company": "Hon Hai / Foxconn",
@@ -6408,7 +6074,7 @@
    "location": "台灣 新北",
    "city": "新北",
    "department": "softwareFirmware",
-   "posted_at": "2026-12-16",
+   "posted_at": "2026-12-17",
    "first_seen": "2026-11-18",
    "score": 70.5,
    "rule_score": 27.0,
@@ -6667,7 +6333,7 @@
    "location": "台灣 新竹",
    "city": "新竹",
    "department": "dataScience",
-   "posted_at": "2026-12-16",
+   "posted_at": "2026-12-17",
    "first_seen": "2026-12-15",
    "score": 68.2,
    "rule_score": 57.0,
@@ -6892,44 +6558,6 @@
    "llm": true
   },
   {
-   "uid": "amd:80713",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
-   "via": "",
-   "title": "Field Application Engineer - AI",
-   "url": "https://careers.amd.com/careers-home/jobs/80713",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Sales / Marketing",
-   "posted_at": "2026-03-25",
-   "first_seen": "2026-03-25",
-   "score": 66.4,
-   "rule_score": 55.5,
-   "category": "mlops_infra",
-   "matched": [
-    "AI",
-    "CUDA",
-    "Machine Learning",
-    "MLops",
-    "Neural Networks",
-    "Pytorch"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Pytorch",
-    "Tensorflow",
-    "JAX",
-    "MLperf",
-    "Hugging Face",
-    "Kubernetes"
-   ],
-   "summary": "協助客戶在AMD Instinct GPU上執行與調校AI訓練推論工作負載並撰寫效能文件",
-   "snippet": "…Liaise and advise customers and partners through Proof of Concepts ‘POCs’, presentations, and training. POCs can be application or system/MLops oriented Engineering: execute popular and customer-driven AI inference and training workloads, generate results and",
-   "llm": true
-  },
-  {
    "uid": "asus:e4751fc6-b30b-4196-94fb-9e7b1f6e92e9",
    "company_id": "asus",
    "company": "ASUS",
@@ -6966,6 +6594,35 @@
    ],
    "summary": "領導團隊建構醫療資料平台並導入多代理AI與RAG架構",
    "snippet": "…plications—designed for compliance, scale, and flexibility. • Drive adoption of agentic and multi-agent AI architectures, where autonomous and collaborative AI agents ingest, analyze, and orchestrate data and decision flows across the data ecosystem—enabling e",
+   "llm": true
+  },
+  {
+   "uid": "yourator:8Interactive:51322",
+   "company_id": "yourator:8Interactive",
+   "company": "SUPER 8 Studio雲發互動科技有限公司",
+   "company_zh": "",
+   "group": "tw_startup",
+   "via": "Yourator",
+   "title": "AI Agent 產品研發工程師(就業博覽會專用)",
+   "url": "https://www.yourator.co/companies/8Interactive/jobs/51322",
+   "location": "台灣 臺北市",
+   "city": "台北",
+   "department": "",
+   "posted_at": "",
+   "first_seen": "2026-12-18",
+   "score": 66.4,
+   "rule_score": 40.5,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI Agent"
+   ],
+   "seniority": "unknown",
+   "skills": [
+    "AI Agent"
+   ],
+   "summary": "研發AI Agent相關產品，職缺描述未提供細節（就業博覽會專用）",
+   "snippet": "",
    "llm": true
   },
   {
@@ -8360,6 +8017,37 @@
    "llm": true
   },
   {
+   "uid": "mediatek:MTK120250909004",
+   "company_id": "mediatek",
+   "company": "MediaTek",
+   "company_zh": "聯發科",
+   "group": "tw_semi",
+   "via": "",
+   "title": "AI Processor Model",
+   "url": "https://careers.mediatek.com/en/jobs/MTK120250909004",
+   "location": "HsinChu, Taiwan",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2025-09-14",
+   "first_seen": "2025-09-14",
+   "score": 58.9,
+   "rule_score": 25.5,
+   "category": "ai_hw",
+   "matched": [
+    "AI",
+    "AI Model"
+   ],
+   "seniority": "unknown",
+   "skills": [
+    "AI Model development",
+    "system level modeling",
+    "HW/SW bottleneck analysis"
+   ],
+   "summary": "為AI處理器進行系統級建模與軟硬體瓶頸分析",
+   "snippet": "AI Model development, system level modeling and HW/SW system level bottleneck analysis #LI-LL1",
+   "llm": true
+  },
+  {
    "uid": "vis:cb48cd98-1a2a-4565-a724-239ff5beec6d",
    "company_id": "vis",
    "company": "Vanguard (VIS)",
@@ -9073,37 +8761,6 @@
    "llm": true
   },
   {
-   "uid": "mediatek:MTK120250909004",
-   "company_id": "mediatek",
-   "company": "MediaTek",
-   "company_zh": "聯發科",
-   "group": "tw_semi",
-   "via": "",
-   "title": "AI Processor Model",
-   "url": "https://careers.mediatek.com/en/jobs/MTK120250909004",
-   "location": "HsinChu, Taiwan",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2025-09-14",
-   "first_seen": "2025-09-14",
-   "score": 55.1,
-   "rule_score": 25.5,
-   "category": "ai_hw",
-   "matched": [
-    "AI",
-    "AI Model"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "AI Model development",
-    "system level modeling",
-    "HW/SW bottleneck analysis"
-   ],
-   "summary": "為AI處理器建立系統級模型並分析軟硬體效能瓶頸",
-   "snippet": "AI Model development, system level modeling and HW/SW system level bottleneck analysis #LI-YT1",
-   "llm": true
-  },
-  {
    "uid": "realtek:1379",
    "company_id": "realtek",
    "company": "Realtek",
@@ -9134,42 +8791,6 @@
    ],
    "summary": "為定價策略建立預測模型與資料管線，支援商業決策分析",
    "snippet": "…• Experience with predictive modeling, forecasting, or statistical analysis. • Experience with machine learning or model deployment practices. • Experience with system integration, automated reporting, or data pipelines is a plus.",
-   "llm": true
-  },
-  {
-   "uid": "amd:93151",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
-   "via": "",
-   "title": "Silicon Design Engineer",
-   "url": "https://careers.amd.com/careers-home/jobs/93151",
-   "location": "Hsinchu, Taiwan",
-   "city": "新竹",
-   "department": "Engineering",
-   "posted_at": "2026-10-08",
-   "first_seen": "2026-10-08",
-   "score": 54.4,
-   "rule_score": 31.5,
-   "category": "ml",
-   "matched": [
-    "Agentic",
-    "AI",
-    "AI/ML",
-    "PyTorch"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Python",
-    "Tcl",
-    "SKILL",
-    "PyTorch",
-    "Cadence APD/SiP",
-    "2.5D/3D packaging"
-   ],
-   "summary": "開發AI驅動的先進封裝設計自動化流程，優化基板與中介層佈線、擺放及訊號完整性",
-   "snippet": "…KEY RESPONSIBILITIES: Develop, deploy, and maintain AI workflows for Substrate, Interposer, and Silicon Bridge design methodologies. Apply AI/ML methodologies to optimize critical design stages, including auto-routing, component placement, and signal integrit",
    "llm": true
   },
   {
@@ -9402,6 +9023,41 @@
    ],
    "summary": "於國泰數數發中心開發資料科學用的K8s平台產品，支援模型開發與部署",
    "snippet": "",
+   "llm": true
+  },
+  {
+   "uid": "asus:86fa1b46-fb08-4002-a7e5-d1a6d14e1f50",
+   "company_id": "asus",
+   "company": "ASUS",
+   "company_zh": "華碩",
+   "group": "tw_electronics",
+   "via": "",
+   "title": "數據平台開發工程師",
+   "url": "https://recruit.asus.com/Jobs/Detail?sn=86fa1b46-fb08-4002-a7e5-d1a6d14e1f50",
+   "location": "臺灣 / 臺北",
+   "city": "台北",
+   "department": "研究發展/ Data/ 資料工程",
+   "posted_at": "",
+   "first_seen": "2026-12-18",
+   "score": 52.9,
+   "rule_score": 25.5,
+   "category": "mlops_infra",
+   "matched": [
+    "AI",
+    "AI Agent",
+    "生成式AI"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Airflow",
+    "Kubernetes",
+    "Terraform",
+    "LLM/RAG"
+   ],
+   "summary": "建構AI與資料管線平台，整合資料治理、雲端部署並規劃生成式AI解決方案",
+   "snippet": "…規劃資料儲存與管理架構，涵蓋關聯式資料庫、Data Lake及Metadata Management，提升資料整合效率與跨系統資料治理能力 3. 分析業務需求與應用情境，建立技術藍圖，規劃生成式AI、AI Agent、知識管理及決策支援等AI解決方案 4. 推動AI與數位化專案落地，協作內外部團隊將業務需求轉化為技術方案，執行系統設計、PoC 驗證、導入及持續優化 5. 整合Terraform、GitOps、CI/CD、Helm、Kubernetes及雲端基礎架構，推動開發、測試、部署與維運流程自動化，打造具可擴",
    "llm": true
   },
   {
@@ -10262,43 +9918,6 @@
    "llm": true
   },
   {
-   "uid": "amd:113024",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
-   "via": "",
-   "title": "Sr Director, Customer Engineering, Compute and Enterprise AI",
-   "url": "https://careers.amd.com/careers-home/jobs/113024",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Engineering",
-   "posted_at": "2026-12-16",
-   "first_seen": "2026-12-16",
-   "score": 47.2,
-   "rule_score": 63.0,
-   "category": "ai_hw",
-   "matched": [
-    "Agentic",
-    "AI",
-    "AI accelerator",
-    "AI Engineer",
-    "AI infrastructure"
-   ],
-   "seniority": "manager",
-   "skills": [
-    "rack-scale architecture",
-    "AI accelerator architecture",
-    "high-speed interconnects",
-    "system integration",
-    "system validation",
-    "power and cooling"
-   ],
-   "summary": "領導AI機櫃級系統客戶工程團隊，與CSP/OEM/ODM合作推動驗證與部署",
-   "snippet": "…Senior Director, Customer Engineering – AI Rack-Scale Systems & Ecosystem Enablement THE ROLE AMD is seeking a visionary and results-driven Senior Director of Customer Engineering to lead Agentic AI rack-scale systems and ecosystem enablement. This strategic",
-   "llm": true
-  },
-  {
    "uid": "foxconn:25263f390e6445e2b9851686cf810615",
    "company_id": "foxconn",
    "company": "Hon Hai / Foxconn",
@@ -10329,75 +9948,6 @@
    ],
    "summary": "開發自駕車控制決策系統，整合深度學習與感知融合演算法並進行模擬及實車驗證",
    "snippet": "…開發自動駕駛車輛控制決策系統 2. 串接自動駕駛模擬器與系統驗證 3. 自動駕駛系統功能分析、驗證 4. 模擬平台測試、整車測試 5. 軟硬體系統和設備配置研究、評估、維護 6. 協助深度學習演算法數據蒐集、側錄 7. 整合深度學習演算法與車輛控制決策系統 8. 整合感知融合演算法與車輛控制決策系統",
-   "llm": true
-  },
-  {
-   "uid": "amd:93905",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
-   "via": "",
-   "title": "Product Development Engineer (Data Analytics & AI/ML)",
-   "url": "https://careers.amd.com/careers-home/jobs/93905",
-   "location": "Hsinchu, Taiwan",
-   "city": "新竹",
-   "department": "Engineering",
-   "posted_at": "2026-11-20",
-   "first_seen": "2026-11-20",
-   "score": 46.1,
-   "rule_score": 49.5,
-   "category": "data_sci",
-   "matched": [
-    "AI",
-    "AI/ML"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "data analytics",
-    "AI/ML techniques",
-    "design of experiments",
-    "yield analysis",
-    "product test program debug",
-    "semiconductor manufacturing"
-   ],
-   "summary": "分析晶片良率數據，運用資料分析與AI/ML找出良率損失原因並改善",
-   "snippet": "…THE PERSON: The ideal candidate will have the following skills: Exceptional data analytic skills and ability to leverage advanced AI/ML techniques Ability to design experiments and analyze results to solve problems Ability to collaborate and influence outside",
-   "llm": true
-  },
-  {
-   "uid": "amd:94434",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
-   "via": "",
-   "title": "ROCm Support SW Developer",
-   "url": "https://careers.amd.com/careers-home/jobs/94434",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Engineering",
-   "posted_at": "2026-10-27",
-   "first_seen": "2026-10-27",
-   "score": 46.1,
-   "rule_score": 19.5,
-   "category": "mlops_infra",
-   "matched": [
-    "AI",
-    "ONNX",
-    "PyTorch"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "C/C++",
-    "Python",
-    "Linux",
-    "ROCm",
-    "CUDA",
-    "PyTorch"
-   ],
-   "summary": "支援ROCm GitHub社群回報問題，分類除錯並修復GPU軟體堆疊",
-   "snippet": "…and debugging skills Strong experience in GPU programming using AMD ROCm/OpenCL/ONNX or CUDA Strong experience in using AI tools for daily engineering environment Knowledge of AI frameworks like PyTorch, TensorFlow, ONNXRuntime an asset Excellent verbal commun",
    "llm": true
   },
   {
@@ -11166,38 +10716,73 @@
    "llm": true
   },
   {
-   "uid": "amd:96088",
-   "company_id": "amd",
-   "company": "AMD",
-   "company_zh": "超微",
-   "group": "global_tech",
+   "uid": "binance:5040021101",
+   "company_id": "binance",
+   "company": "Binance",
+   "company_zh": "幣安",
+   "group": "foreign_branch",
    "via": "",
-   "title": "Lead HPC & AI Performance Engineer - Center of Excellence",
-   "url": "https://careers.amd.com/careers-home/jobs/96088",
-   "location": "Taipei, Taiwan",
-   "city": "台北",
-   "department": "Engineering",
-   "posted_at": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "score": 40.9,
-   "rule_score": 28.5,
+   "title": "Security Architect",
+   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5040021101",
+   "location": "Australia; Hong Kong; Malaysia; Singapore; Taiwan; United Arab Emirates",
+   "city": "台灣",
+   "department": "Exchange Service & Collaboration Suite",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-18",
+   "score": 42.0,
+   "rule_score": 33.0,
    "category": "ai_adjacent",
    "matched": [
     "AI",
-    "CUDA",
-    "PyTorch"
+    "AI system",
+    "LLM",
+    "RAG"
    ],
    "seniority": "senior",
    "skills": [
-    "HIP",
-    "CUDA",
-    "MPI",
-    "OpenMP",
-    "Fortran/C/C++",
-    "PyTorch"
+    "Threat modeling (STRIDE / MITRE ATLAS)",
+    "OWASP LLM Top 10",
+    "LLM apps / agents (RAG, MCP)",
+    "SBOM / SCA",
+    "Kubernetes security",
+    "OAuth2 / OIDC"
    ],
-   "summary": "協助客戶將科學計算HPC應用移植並最佳化至AMD GPU，兼及HPC/AI融合工作流程",
-   "snippet": "…They will apply advanced performance engineering techniques across CPU and GPU execution paths; implement MPI, HIP, CUDA, and OpenMP parallel programming models; leverage HPC profiling tools; and contribute to emerging converged HPC/AI workflows. The ideal ca",
+   "summary": "負責交易所系統與供應鏈安全架構設計，涵蓋LLM與AI代理調用的威脅建模與權限治理",
+   "snippet": "…[AI, must-have] AI call governance**: Able to design permission, audit, and rate or cost controls for AI calls, and to evaluate agent accuracy and safety. [AI, must-have] AI system threat modeling**: Able to threat-model and review AI systems, MCP servers, an",
+   "llm": true
+  },
+  {
+   "uid": "mediatek:MTK120160906002",
+   "company_id": "mediatek",
+   "company": "MediaTek",
+   "company_zh": "聯發科",
+   "group": "tw_semi",
+   "via": "",
+   "title": "NPU Design Verification Engineer",
+   "url": "https://careers.mediatek.com/en/jobs/MTK120160906002",
+   "location": "HsinChu, Taiwan",
+   "city": "新竹",
+   "department": "",
+   "posted_at": "2026-03-22",
+   "first_seen": "2026-03-22",
+   "score": 41.6,
+   "rule_score": 31.5,
+   "category": "ai_hw",
+   "matched": [
+    "AI",
+    "NPU"
+   ],
+   "seniority": "unknown",
+   "skills": [
+    "Design Verification",
+    "AI processor",
+    "DSP",
+    "Functional verification",
+    "Emulator",
+    "Post-silicon debug"
+   ],
+   "summary": "負責NPU/AI處理器與DSP IP的設計驗證、低功耗測試及矽後除錯",
+   "snippet": "1. Verification environment development for AI processor, DSP and peripheral IP design. 2. Functional verification from module to IP-level 3. Develop test pattern for low power and performance analysis 4. Post-silicon debug and power/performance correlation 5.",
    "llm": true
   },
   {
@@ -11304,42 +10889,6 @@
    ],
    "summary": "開發Android筆電/平板相機功能與人臉驗證，整合裝置端ML模型提升影像品質",
    "snippet": "…system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs",
-   "llm": true
-  },
-  {
-   "uid": "winbond:1371183366",
-   "company_id": "winbond",
-   "company": "Winbond",
-   "company_zh": "華邦電",
-   "group": "tw_semi",
-   "via": "",
-   "title": "(竹北) 數位解決方案工程師",
-   "url": "https://careers.winbond.com/job/%E6%96%B0%E7%AB%B9%EF%BC%8C%E5%8F%B0%E7%81%A3-%28%E7%AB%B9%E5%8C%97%29-%E6%95%B8%E4%BD%8D%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88%E5%B7%A5%E7%A8%8B%E5%B8%AB/1371183366/",
-   "location": "新竹，台灣, TW",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-17",
-   "score": 40.9,
-   "rule_score": 37.5,
-   "category": "ai_adjacent",
-   "matched": [
-    "AI",
-    "AI Agent",
-    "AI 應用",
-    "Generative AI"
-   ],
-   "seniority": "mid",
-   "skills": [
-    "Generative AI",
-    "AI Agent",
-    "Low-code",
-    "RPA",
-    "Python",
-    "REST API"
-   ],
-   "summary": "為企業內部建置數位解決方案，導入生成式AI與流程自動化提升效率",
-   "snippet": "…工作內容包含： ，以下為工作內容、工作條件以及重要通知。 1. 與業務單位訪談並釐清流程痛點，將需求轉化為可落地的數位解決方案，參與方案設計、實作及企業數位轉型專案。 2. 評估並導入 Generative AI、AI Agent、智慧自動化等技術，將 AI 整合至企業流程，提升作業效率 3. 運用 Low-code、流程自動化工具或程式開發，實作解決方案並整合既有系統 4. 執行測試驗證與上線交付，依使用成效與回饋持續改善 5. 規劃教育訓練與使用指引，推動數位工具及 AI 應用，促進跨部門協作與知識交流 工作地",
    "llm": true
   },
   {
@@ -11689,40 +11238,6 @@
    ],
    "summary": "x",
    "snippet": "…技術專案管理與產品推動 (Technical ProjectManagement & Orchestration) ●TPM 角色：扮演「技術架構整合 + 專案生命週期管理」的角色，將複雜需求收斂並轉化為可執行性的技術專案文件。 ●先進基礎設施產品化：協助雲端基礎建設及平台發展(如混合雲基礎建設、雲端分析平台、Agentic Framework、DataMesh 等)，以推動內部 AI 與資料民主化，支撐高價值 AI 場景落地。 ●平台生態系與效能優化： 制定平台推廣與使用者成長策略，並能規劃利用 AI Agen",
-   "llm": true
-  },
-  {
-   "uid": "mediatek:MTK120160906002",
-   "company_id": "mediatek",
-   "company": "MediaTek",
-   "company_zh": "聯發科",
-   "group": "tw_semi",
-   "via": "",
-   "title": "NPU Design Verification Engineer",
-   "url": "https://careers.mediatek.com/en/jobs/MTK120160906002",
-   "location": "HsinChu, Taiwan",
-   "city": "新竹",
-   "department": "",
-   "posted_at": "2026-03-22",
-   "first_seen": "2026-03-22",
-   "score": 39.4,
-   "rule_score": 31.5,
-   "category": "ai_hw",
-   "matched": [
-    "AI",
-    "NPU"
-   ],
-   "seniority": "unknown",
-   "skills": [
-    "Design Verification",
-    "AI processor",
-    "DSP",
-    "Functional verification",
-    "Low power analysis",
-    "Emulator"
-   ],
-   "summary": "",
-   "snippet": "1. Verification environment development for AI processor, DSP and peripheral IP design. 2. Functional verification from module to IP-level 3. Develop test pattern for low power and performance analysis 4. Post-silicon debug and power/performance correlation 5.",
    "llm": true
   },
   {
@@ -12502,6 +12017,261 @@
    ],
    "summary": "定義並驗證AWS GPU加速伺服器硬體架構，帶領ODM開發並負責機群品質",
    "snippet": "AWS operates the world's largest fleet of GPU-accelerated servers powering AI/ML training and inference at cloud scale. Our team defines the server architectures, drives the hardware designs, and owns the fleet quality for these platforms — from component sele",
+   "llm": true
+  },
+  {
+   "uid": "amd:97280",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "AI Engineer",
+   "url": "https://careers.amd.com/careers-home/jobs/97280",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Engineering",
+   "posted_at": "2026-11-12",
+   "first_seen": "2026-11-12",
+   "score": 71.6,
+   "rule_score": 82.5,
+   "category": "llm_genai",
+   "matched": [
+    "AI",
+    "AI Engineer",
+    "AI platform",
+    "AI/ML",
+    "Generative AI",
+    "LangChain",
+    "LLMs",
+    "prompt engineer"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "Verilog/SystemVerilog",
+    "UVM",
+    "LLMs",
+    "LangChain",
+    "RAG",
+    "Python"
+   ],
+   "summary": "結合RTL設計驗證與LLM代理，開發AI工具加速晶片設計驗證流程",
+   "snippet": "…ment. This role combines traditional RTL design and verification expertise with AI/ML technologies to improve engineering productivity, quality, and development efficiency across the silicon lifecycle. The ideal candidate has a solid foundation in ASIC/SoC des",
+   "llm": true
+  },
+  {
+   "uid": "amd:80713",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "Field Application Engineer - AI",
+   "url": "https://careers.amd.com/careers-home/jobs/80713",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Sales / Marketing",
+   "posted_at": "2026-03-25",
+   "first_seen": "2026-03-25",
+   "score": 66.4,
+   "rule_score": 55.5,
+   "category": "mlops_infra",
+   "matched": [
+    "AI",
+    "CUDA",
+    "Machine Learning",
+    "MLops",
+    "Neural Networks",
+    "Pytorch"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "Pytorch",
+    "Tensorflow",
+    "JAX",
+    "MLperf",
+    "Hugging Face",
+    "Kubernetes"
+   ],
+   "summary": "協助客戶在AMD Instinct GPU上執行與調校AI訓練推論工作負載並撰寫效能文件",
+   "snippet": "…Liaise and advise customers and partners through Proof of Concepts ‘POCs’, presentations, and training. POCs can be application or system/MLops oriented Engineering: execute popular and customer-driven AI inference and training workloads, generate results and",
+   "llm": true
+  },
+  {
+   "uid": "amd:93151",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "Silicon Design Engineer",
+   "url": "https://careers.amd.com/careers-home/jobs/93151",
+   "location": "Hsinchu, Taiwan",
+   "city": "新竹",
+   "department": "Engineering",
+   "posted_at": "2026-10-08",
+   "first_seen": "2026-10-08",
+   "score": 54.4,
+   "rule_score": 31.5,
+   "category": "ml",
+   "matched": [
+    "Agentic",
+    "AI",
+    "AI/ML",
+    "PyTorch"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "Python",
+    "Tcl",
+    "SKILL",
+    "PyTorch",
+    "Cadence APD/SiP",
+    "2.5D/3D packaging"
+   ],
+   "summary": "開發AI驅動的先進封裝設計自動化流程，優化基板與中介層佈線、擺放及訊號完整性",
+   "snippet": "…KEY RESPONSIBILITIES: Develop, deploy, and maintain AI workflows for Substrate, Interposer, and Silicon Bridge design methodologies. Apply AI/ML methodologies to optimize critical design stages, including auto-routing, component placement, and signal integrit",
+   "llm": true
+  },
+  {
+   "uid": "amd:113024",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "Sr Director, Customer Engineering, Compute and Enterprise AI",
+   "url": "https://careers.amd.com/careers-home/jobs/113024",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Engineering",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "score": 47.2,
+   "rule_score": 63.0,
+   "category": "ai_hw",
+   "matched": [
+    "Agentic",
+    "AI",
+    "AI accelerator",
+    "AI Engineer",
+    "AI infrastructure"
+   ],
+   "seniority": "manager",
+   "skills": [
+    "rack-scale architecture",
+    "AI accelerator architecture",
+    "high-speed interconnects",
+    "system integration",
+    "system validation",
+    "power and cooling"
+   ],
+   "summary": "領導AI機櫃級系統客戶工程團隊，與CSP/OEM/ODM合作推動驗證與部署",
+   "snippet": "…Senior Director, Customer Engineering – AI Rack-Scale Systems & Ecosystem Enablement THE ROLE AMD is seeking a visionary and results-driven Senior Director of Customer Engineering to lead Agentic AI rack-scale systems and ecosystem enablement. This strategic",
+   "llm": true
+  },
+  {
+   "uid": "amd:93905",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "Product Development Engineer (Data Analytics & AI/ML)",
+   "url": "https://careers.amd.com/careers-home/jobs/93905",
+   "location": "Hsinchu, Taiwan",
+   "city": "新竹",
+   "department": "Engineering",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-11-20",
+   "score": 46.1,
+   "rule_score": 49.5,
+   "category": "data_sci",
+   "matched": [
+    "AI",
+    "AI/ML"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "data analytics",
+    "AI/ML techniques",
+    "design of experiments",
+    "yield analysis",
+    "product test program debug",
+    "semiconductor manufacturing"
+   ],
+   "summary": "分析晶片良率數據，運用資料分析與AI/ML找出良率損失原因並改善",
+   "snippet": "…THE PERSON: The ideal candidate will have the following skills: Exceptional data analytic skills and ability to leverage advanced AI/ML techniques Ability to design experiments and analyze results to solve problems Ability to collaborate and influence outside",
+   "llm": true
+  },
+  {
+   "uid": "amd:94434",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "ROCm Support SW Developer",
+   "url": "https://careers.amd.com/careers-home/jobs/94434",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Engineering",
+   "posted_at": "2026-10-27",
+   "first_seen": "2026-10-27",
+   "score": 46.1,
+   "rule_score": 19.5,
+   "category": "mlops_infra",
+   "matched": [
+    "AI",
+    "ONNX",
+    "PyTorch"
+   ],
+   "seniority": "mid",
+   "skills": [
+    "C/C++",
+    "Python",
+    "Linux",
+    "ROCm",
+    "CUDA",
+    "PyTorch"
+   ],
+   "summary": "支援ROCm GitHub社群回報問題，分類除錯並修復GPU軟體堆疊",
+   "snippet": "…and debugging skills Strong experience in GPU programming using AMD ROCm/OpenCL/ONNX or CUDA Strong experience in using AI tools for daily engineering environment Knowledge of AI frameworks like PyTorch, TensorFlow, ONNXRuntime an asset Excellent verbal commun",
+   "llm": true
+  },
+  {
+   "uid": "amd:96088",
+   "company_id": "amd",
+   "company": "AMD",
+   "company_zh": "超微",
+   "group": "global_tech",
+   "via": "",
+   "title": "Lead HPC & AI Performance Engineer - Center of Excellence",
+   "url": "https://careers.amd.com/careers-home/jobs/96088",
+   "location": "Taipei, Taiwan",
+   "city": "台北",
+   "department": "Engineering",
+   "posted_at": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "score": 40.9,
+   "rule_score": 28.5,
+   "category": "ai_adjacent",
+   "matched": [
+    "AI",
+    "CUDA",
+    "PyTorch"
+   ],
+   "seniority": "senior",
+   "skills": [
+    "HIP",
+    "CUDA",
+    "MPI",
+    "OpenMP",
+    "Fortran/C/C++",
+    "PyTorch"
+   ],
+   "summary": "協助客戶將科學計算HPC應用移植並最佳化至AMD GPU，兼及HPC/AI融合工作流程",
+   "snippet": "…They will apply advanced performance engineering techniques across CPU and GPU execution paths; implement MPI, HIP, CUDA, and OpenMP parallel programming models; leverage HPC profiling tools; and contribute to emerging converged HPC/AI workflows. The ideal ca",
    "llm": true
   },
   {

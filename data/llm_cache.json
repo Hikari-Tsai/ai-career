@@ -524,6 +524,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0ab2aa51fc53020b": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"失效分析",
+"Root Cause Analysis",
+"NPI",
+"良率改善",
+"電子電路量測",
+"Corrective Action"
+],
+"summary_zh": "AI伺服器產線產品工程，負責失效分析、良率改善與新產品量產導入",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "0af74e35db3f3d93": {
 "relevance": 15,
 "category": "not_ai",
@@ -632,6 +648,22 @@
 "Python"
 ],
 "summary_zh": "為高通SoC開發ATE測試程式與結構性ATPG測試，支援新品導入與量產",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"0d37ec6cc3c35126": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "junior",
+"skills": [
+"Python",
+"SQL",
+"JMP",
+"SPC",
+"Machine Learning",
+"AI Agent"
+],
+"summary_zh": "管理外包封裝廠製程與品質異常，兼用數據分析與AI應用推動改善",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -1866,6 +1898,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"22d052b5b7e127f0": {
+"relevance": 45,
+"category": "ai_hw",
+"seniority": "unknown",
+"skills": [
+"Design Verification",
+"AI processor",
+"DSP",
+"Functional verification",
+"Emulator",
+"Post-silicon debug"
+],
+"summary_zh": "負責NPU/AI處理器與DSP IP的設計驗證、低功耗測試及矽後除錯",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "2306ee03a26e8fa6": {
 "relevance": 10,
 "category": "not_ai",
@@ -2584,6 +2632,38 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"33d321be9cc586bd": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "unknown",
+"skills": [
+"post silicon validation",
+"ATE test",
+"AVS",
+"low power",
+"yield improvement",
+"test pattern"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"34310a8659e9cdaa": {
+"relevance": 62,
+"category": "mlops_infra",
+"seniority": "mid",
+"skills": [
+"Python",
+"Kafka",
+"Airflow",
+"Kubernetes",
+"Terraform",
+"LLM/RAG"
+],
+"summary_zh": "建構AI與資料管線平台，整合資料治理、雲端部署並規劃生成式AI解決方案",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "3515a9d2a09449db": {
 "relevance": 75,
 "category": "llm_genai",
@@ -3206,6 +3286,22 @@
 "root cause analysis"
 ],
 "summary_zh": "支援客戶端晶圓檢測設備應用，進行工具效能評估、數據分析與問題排除",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"3f1bcf74bf8263dc": {
+"relevance": 35,
+"category": "data_sci",
+"seniority": "staff_plus",
+"skills": [
+"Python",
+"JMP",
+"SQL",
+"Yield Explorer",
+"Statistical Analysis",
+"Machine Learning"
+],
+"summary_zh": "分析3DIC與先進封裝良率數據，進行失效診斷與根因分析，輔以統計與ML提升良率",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -4876,6 +4972,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"601fc7ce7400252d": {
+"relevance": 25,
+"category": "ai_hw",
+"seniority": "unknown",
+"skills": [
+"RTL to GDS",
+"floor-planning",
+"place and route",
+"STA",
+"DRC/LVS",
+"timing and power optimization"
+],
+"summary_zh": "負責CPU/GPU/AI處理器的RTL到GDS實體設計與簽核",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "602ddb45c0df9d44": {
 "relevance": 82,
 "category": "ml",
@@ -5491,6 +5603,17 @@
 "RTL verification"
 ],
 "summary_zh": "負責NVIDIA GPU/SoC顯示子系統多媒體IP的設計驗證與驗證計畫執行",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"6b47c26a2c143ca0": {
+"relevance": 75,
+"category": "llm_genai",
+"seniority": "unknown",
+"skills": [
+"AI Agent"
+],
+"summary_zh": "研發AI Agent相關產品，職缺描述未提供細節（就業博覽會專用）",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -6324,6 +6447,22 @@
 "MLOps"
 ],
 "summary_zh": "於資訊技術部門進行資料分析，開發LLM聊天機器人與RAG系統並微調模型",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"7b89778ccd8708e3": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "staff_plus",
+"skills": [
+"Yield Diagnostics",
+"JMP",
+"Yield Explorer",
+"Python",
+"SQL",
+"scan diagnosis"
+],
+"summary_zh": "負責3nm/2nm先進製程良率診斷與根因分析，與晶圓廠合作提升良率，部分運用數據分析與ML。",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7399,6 +7538,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"8dfe33583b51e3e8": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"失效分析",
+"NPI",
+"Root Cause分析",
+"良率改善",
+"電子電路驗證",
+"製程工程"
+],
+"summary_zh": "負責AI伺服器生產失效分析、良率改善與新產品導入量產",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "8e5fe5b0035399ff": {
 "relevance": 92,
 "category": "llm_genai",
@@ -7645,6 +7800,19 @@
 "LangChain"
 ],
 "summary_zh": "帶領團隊建立LLM/RAG模型評測框架、紅隊演練與上線品質把關",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"93142c7b6ce4986b": {
+"relevance": 70,
+"category": "ai_hw",
+"seniority": "unknown",
+"skills": [
+"AI Model development",
+"system level modeling",
+"HW/SW bottleneck analysis"
+],
+"summary_zh": "為AI處理器進行系統級建模與軟硬體瓶頸分析",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8578,6 +8746,22 @@
 "GCP"
 ],
 "summary_zh": "玉山銀行AI工程師，負責MLOps全流程、LLM與Agent應用開發及部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a8043d9e4f08d81d": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Threat modeling (STRIDE / MITRE ATLAS)",
+"OWASP LLM Top 10",
+"LLM apps / agents (RAG, MCP)",
+"SBOM / SCA",
+"Kubernetes security",
+"OAuth2 / OIDC"
+],
+"summary_zh": "負責交易所系統與供應鏈安全架構設計，涵蓋LLM與AI代理調用的威脅建模與權限治理",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9938,6 +10122,22 @@
 "Linux DRM i915/Xe"
 ],
 "summary_zh": "於Intel GPU上為人形機器人整合優化AI推論與影像管線及驅動除錯",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"c3b47a51e1347db5": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "unknown",
+"skills": [
+"Physical Implementation",
+"floor-planning",
+"place and route",
+"STA",
+"DRC/LVS",
+"timing and power optimization"
+],
+"summary_zh": "負責CPU/GPU及AI處理器、神經網路DSP的RTL到GDS實體設計與簽核",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
