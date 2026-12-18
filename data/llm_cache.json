@@ -572,6 +572,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0b797048e1a57395": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"semiconductor manufacturing processes",
+"defect detection",
+"yield management",
+"image processing",
+"Linux",
+"OPC/EDA"
+],
+"summary_zh": "於台南晶圓廠客戶端配置與支援KLA檢測分析軟體並排除問題",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "0bac69a7f1f26080": {
 "relevance": 30,
 "category": "ai_adjacent",
@@ -1376,6 +1392,19 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"1a27a68eb891ad09": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"BIOS",
+"Firmware",
+"Technical Program Management"
+],
+"summary_zh": "負責HP Agentic AI裝置BIOS/韌體開發的技術專案管理與跨團隊協調",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "1a2a11a5203fd2fd": {
 "relevance": 5,
 "category": "not_ai",
@@ -2063,6 +2092,22 @@
 "流程優化"
 ],
 "summary_zh": "負責AI伺服器產線排程、品質、成本與人員管理及流程改善",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"25a6b7664843d05c": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"JMP",
+"Matlab",
+"Microsoft Excel",
+"root cause analysis",
+"optical-mechanical systems",
+"servo control systems"
+],
+"summary_zh": "負責半導體光學量測設備的系統改善、測試驗證與客戶端故障排除分析。",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3701,6 +3746,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"47eb3b9a26eed3ac": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"MATLAB",
+"Python",
+"statistical analysis",
+"optics",
+"system calibration",
+"root-cause analysis"
+],
+"summary_zh": "負責晶圓檢測設備光學子系統校準、診斷與客戶問題根因分析",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "4838fc490d4ce280": {
 "relevance": 75,
 "category": "ml",
@@ -4725,6 +4786,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"5ac361b7b4a76486": {
+"relevance": 92,
+"category": "llm_genai",
+"seniority": "mid",
+"skills": [
+"LoRA / QLoRA",
+"Hugging Face Transformers, PEFT, TRL",
+"DPO / RLHF",
+"MCP servers",
+"RAG and vector search",
+"vLLM, TensorRT-LLM"
+],
+"summary_zh": "微調開源LLM並建構工具呼叫代理，部署於研華企業AI平台",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "5ad2ae6f3b7d30fb": {
 "relevance": 5,
 "category": "not_ai",
@@ -4826,6 +4903,22 @@
 "API 整合"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"5c57171d864a34f6": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"BMC/MCU/HMC/BIOS Firmware",
+"OpenBMC",
+"UEFI",
+"I2C/SPI/PCIe/JTAG",
+"C/C++",
+"bash/python"
+],
+"summary_zh": "支援工廠產線的伺服器BMC/BIOS韌體問題排除與測試自動化",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5409,6 +5502,21 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"66a0859855393152": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"wafer inspection",
+"recipe development",
+"semiconductor process",
+"statistical methods",
+"customer support"
+],
+"summary_zh": "在客戶晶圓廠提供KLA晶圓檢測設備應用支援、驗收測試與配方開發",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "66c5f71654c6954d": {
 "relevance": 5,
 "category": "not_ai",
@@ -5571,6 +5679,22 @@
 "CI/CD"
 ],
 "summary_zh": "負責AI伺服器BMC韌體Linux開發、CI/CD驗證及跨部門協作",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"69b307f88b1d3afc": {
+"relevance": 2,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"semiconductor equipment installation",
+"PVD",
+"vacuum",
+"RF",
+"troubleshooting",
+"electrical and mechanical systems"
+],
+"summary_zh": "負責SPTS半導體設備安裝專案、故障排除並指導資淺工程師",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -6092,6 +6216,18 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"741f1dee72289071": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"BIOS",
+"Technical Program Management"
+],
+"summary_zh": "負責Agentic AI Box產品BIOS開發的技術專案管理與跨團隊協調",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "742e3846892e1704": {
 "relevance": 12,
 "category": "not_ai",
@@ -6217,6 +6353,15 @@
 "quantization"
 ],
 "summary_zh": "開發LiteRT與QNN推論執行環境，於高通NPU上部署並優化LLM模型",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"76ba8e2287e23e9e": {
+"relevance": 65,
+"category": "data_sci",
+"seniority": "staff_plus",
+"skills": [],
+"summary_zh": "於美光桃園廠擔任資深資料科學家，運用資料分析與建模支援半導體製造",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7840,6 +7985,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"93dba4f34d7d24fa": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "manager",
+"skills": [
+"Device Physics",
+"Design of Experiments (DOE)",
+"Statistical Process Control (SPC)",
+"JMP",
+"Python",
+"PDK"
+],
+"summary_zh": "x",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "93eea25c59680aae": {
 "relevance": 25,
 "category": "not_ai",
@@ -8501,6 +8662,15 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a10f7fef40f896cb": {
+"relevance": 65,
+"category": "data_sci",
+"seniority": "senior",
+"skills": [],
+"summary_zh": "美光桃園廠資深資料科學家，運用數據分析與建模支援半導體製造",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a1841bb3d7f4010b": {
 "relevance": 80,
 "category": "llm_genai",
@@ -8652,6 +8822,22 @@
 "CUDA"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a5c8a9218730f33d": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "staff_plus",
+"skills": [
+"Hardware Architecture",
+"Printed Circuit Board",
+"Schematic Capture",
+"FPGA",
+"Hardware Design",
+"Systems Design"
+],
+"summary_zh": "領導電子硬體團隊，負責HP代理式AI裝置的電路架構設計與開發",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8935,6 +9121,19 @@
 "Power BI"
 ],
 "summary_zh": "負責企業資料倉儲與資料管線規劃開發，支援BI分析與AI應用的資料需求",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"ab92eca495a50d66": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Agentic AI",
+"System Software",
+"Program Management"
+],
+"summary_zh": "負責HP代理式AI裝置系統軟體開發專案的規劃、協調與交付管理",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9695,6 +9894,17 @@
 "software development"
 ],
 "summary_zh": "帶領台灣團隊開發GPU/TPU伺服器硬體診斷軟體並優化維修測試流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"bb624b393f928e41": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Mechanical Architecture"
+],
+"summary_zh": "負責AI運算主機產品的機構架構設計，屬機構工程非AI開發",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11051,6 +11261,20 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"d8299ea14525c69e": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Technical Program Management",
+"System Integration",
+"Compatibility Testing",
+"Agentic AI"
+],
+"summary_zh": "負責HP代理式AI裝置的系統相容性與整合技術專案管理",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "d84a074c7c7aff1e": {
 "relevance": 30,
 "category": "ai_adjacent",
@@ -11507,6 +11731,15 @@
 "機器學習"
 ],
 "summary_zh": "醫療AI實習生，參與雲端軟體開發、數據分析與機器學習方法研究",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"e220e4d4d91553c0": {
+"relevance": 60,
+"category": "ml",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "美光台中廠自動化AI工程師，將AI應用於晶圓廠製造自動化",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
