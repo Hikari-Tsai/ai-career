@@ -5959,6 +5959,17 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"6f50452815ca8871": {
+"relevance": 85,
+"category": "llm_genai",
+"seniority": "unknown",
+"skills": [
+"LLM"
+],
+"summary_zh": "於鴻佰科技開發與應用大型語言模型相關系統（職缺描述未提供細節）",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "6f978ae954f90e3f": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -9319,6 +9330,17 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"aea5163da82eaaea": {
+"relevance": 80,
+"category": "cv_nlp",
+"seniority": "senior",
+"skills": [
+"影像辨識"
+],
+"summary_zh": "光電公司資深影像辨識軟體工程師，開發影像辨識相關軟體",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "af1f79bd64a099e6": {
 "relevance": 40,
 "category": "ai_hw",
@@ -10260,6 +10282,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"c2e36a53f846a794": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"instructional design",
+"LMS",
+"generative AI tools",
+"PowerPoint",
+"Active Presenter",
+"data analysis"
+],
+"summary_zh": "為幣安合規團隊設計與推動員工培訓課程，運用AI工具製作教材並追蹤成效。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "c304c7ba508237d5": {
 "relevance": 85,
 "category": "ml",
@@ -11140,6 +11178,17 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"d4d602e39eab82b6": {
+"relevance": 72,
+"category": "cv_nlp",
+"seniority": "manager",
+"skills": [
+"影像辨識"
+],
+"summary_zh": "光電公司影像辨識軟體課課長，帶領團隊開發影像辨識軟體",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "d5133501e1473c14": {
 "relevance": 80,
 "category": "cv_nlp",
@@ -11162,6 +11211,22 @@
 "LLM"
 ],
 "summary_zh": "於銀行資訊處開發生成式AI應用與相關系統",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"d5788ca8bdb03de3": {
+"relevance": 55,
+"category": "ai_adjacent",
+"seniority": "intern",
+"skills": [
+"Java",
+"C++",
+"GenAI",
+"LLM/VLM Agent",
+"distributed systems",
+"microservices"
+],
+"summary_zh": "Amazon裝置部門軟體實習，開發分散式雲端服務並運用GenAI與LLM代理工具",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -12845,6 +12910,18 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"f8b2458b4b15a37a": {
+"relevance": 75,
+"category": "cv_nlp",
+"seniority": "unknown",
+"skills": [
+"影像辨識",
+"Image Recognition"
+],
+"summary_zh": "光電公司影像辨識軟體工程師，開發影像辨識相關軟體（職缺描述未提供細節）",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "f924faa88f999103": {
 "relevance": 38,
 "category": "ai_adjacent",
@@ -12952,6 +13029,22 @@
 "machine learning"
 ],
 "summary_zh": "分析廣告競價與用戶數據，透過A/B測試找出提升廣告成效的機會",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"fc8bff3644ad495f": {
+"relevance": 10,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"ATE",
+"System-Level Testing",
+"silicon characterization",
+"Python",
+"C/C++",
+"yield data analysis"
+],
+"summary_zh": "新鮮人產品與測試工程師，負責SoC晶片驗證、ATE測試程式開發與良率數據分析",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
