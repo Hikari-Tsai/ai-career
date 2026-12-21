@@ -1879,6 +1879,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"21fa75f269477d53": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"GMSL SerDes circuit design",
+"Camera sensor module design",
+"Power-over-Coax (PoC)",
+"SI/PI debugging",
+"MIPI CSI-2",
+"LiDAR"
+],
+"summary_zh": "為Physical AI機器人設計GMSL相機與LiDAR感知模組硬體，負責電路設計與板級驗證",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "2259687a77e50fff": {
 "relevance": 88,
 "category": "ml",
@@ -3315,6 +3331,22 @@
 "SQL"
 ],
 "summary_zh": "於鴻海總部數據科學與AI團隊擔任AI專案管理或系統分析，負責需求、規格與跨部門協調",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"3ecb685d49c38078": {
+"relevance": 38,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"EtherCAT",
+"Real-Time Linux (PREEMPT_RT)",
+"Python",
+"GigE Vision/MIPI/GMSL",
+"OpenVINO",
+"ROS 2"
+],
+"summary_zh": "負責Intel實體AI與機器人參考平台的系統整合、bring-up與驗證測試",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5222,6 +5254,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"6303c1753aa2dc17": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Buck/Boost converters",
+"Multiphase VR design",
+"Power sequencing",
+"Power integrity",
+"Schematic design",
+"Board layout and bring-up"
+],
+"summary_zh": "為機器人平台設計與驗證電源架構、穩壓器及電源完整性",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "631f705657c50068": {
 "relevance": 85,
 "category": "ml",
@@ -5350,6 +5398,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"64d87aeef3d89f9a": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"reticle inspection",
+"photomask inspection",
+"recipe setup",
+"acceptance test",
+"customer training",
+"alpha/beta testing"
+],
+"summary_zh": "為客戶提供光罩檢測設備的應用技術支援、驗收測試與教育訓練",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "64df9b5d3ee1b035": {
 "relevance": 55,
 "category": "mlops_infra",
@@ -5451,6 +5515,22 @@
 "無塵衣管理"
 ],
 "summary_zh": "負責客戶廠區每日安全巡檢、缺失追蹤、協議組織會議及PPE管理之環安衛約聘職",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"65fc0bc5099de304": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"sensing subsystems",
+"system integration",
+"LTspice",
+"COMSOL",
+"Simulink",
+"PCB/FPC schematics"
+],
+"summary_zh": "負責機器人感測器硬體設計、原型開發與系統整合，支援實體AI平台",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -6736,6 +6816,22 @@
 "Python"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"7e79a18bd5bc0a4c": {
+"relevance": 28,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"Red Teaming",
+"Penetration Testing",
+"MITRE ATT&CK",
+"C2 frameworks",
+"Python",
+"LLM security testing"
+],
+"summary_zh": "執行紅隊演練與滲透測試，涵蓋雲端、網路及LLM應用的提示注入等安全評估",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9591,6 +9687,22 @@
 "C++"
 ],
 "summary_zh": "x",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"b2233942c7da7d3b": {
+"relevance": 35,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"Schematic design and PCB development",
+"EtherCAT",
+"CAN/CAN-FD",
+"Board bring-up and hardware debugging",
+"MCU, MPU, x86, or ARM-based systems",
+"EMC/EMI"
+],
+"summary_zh": "負責機器人控制器電路設計、感測器整合與板級驗證，打造實體AI平台硬體",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -12997,6 +13109,22 @@
 "Kubernetes"
 ],
 "summary_zh": "負責AI Gateway產品的測試策略與自動化測試，驗證API、閘道行為與CI/CD品質",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"fb981750e696afc8": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"ecosystem engagement",
+"business development",
+"robotics",
+"edge computing",
+"vision systems",
+"embedded systems"
+],
+"summary_zh": "負責Intel實體AI與機器人硬體生態系夥伴合作與商業拓展",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
