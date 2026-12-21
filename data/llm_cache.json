@@ -7894,6 +7894,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"8ee4262c0cc35592": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"BIOS/UEFI",
+"firmware integration",
+"platform bring-up",
+"x86",
+"program management",
+"AI PC platforms"
+],
+"summary_zh": "負責Agentic AI Box平台BIOS開發專案管理，協調韌體硬體團隊與ODM夥伴",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "8fdd8d7dc7cb3f99": {
 "relevance": 70,
 "category": "ml",
@@ -9719,6 +9735,22 @@
 "Go-To-Market Strategy"
 ],
 "summary_zh": "負責AI機器人產品願景、路線圖與商業化，主導跨部門產品規劃與人機互動體驗",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"b28e96b773808452": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "staff_plus",
+"skills": [
+"isolated DC-DC converter design",
+"LLC/CLLC/DAB/PSFB",
+"SiC/GaN",
+"400 V/800 V HVDC",
+"thermal design",
+"EMC"
+],
+"summary_zh": "開發AI伺服器與資料中心用高功率密度隔離式DC-DC電源方案並支援客戶導入",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
