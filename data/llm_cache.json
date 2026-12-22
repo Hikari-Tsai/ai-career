@@ -95,6 +95,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"01fbb85fac78862e": {
+"relevance": 62,
+"category": "llm_genai",
+"seniority": "senior",
+"skills": [
+"Threat Modeling",
+"MITRE ATLAS",
+"OWASP GenAI",
+"RAG",
+"AI Red Teaming",
+"Cloud Security"
+],
+"summary_zh": "為企業AI平台、RAG與Agent系統制定資安架構、威脅建模與紅隊測試標準",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "022153c50a5fd3dd": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -923,6 +939,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0fa1d9d20a2d0137": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"NIST AI RMF",
+"ISO/IEC 42001",
+"AI Risk Assessment",
+"MITRE ATLAS",
+"OWASP GenAI",
+"Policy Writing"
+],
+"summary_zh": "制定企業AI安全治理政策、AI盤點與風險評估，對應NIST與ISO 42001規範",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "101d63089b2a89c1": {
 "relevance": 72,
 "category": "llm_genai",
@@ -1450,6 +1482,15 @@
 "vLLM / Ollama / TensorRT-LLM"
 ],
 "summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"1b45901e19b06db2": {
+"relevance": 70,
+"category": "data_sci",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "於國泰金控數數發中心從事資料科學研發，運用數據建模支援金融業務",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3011,6 +3052,22 @@
 "MLOps"
 ],
 "summary_zh": "為AI互動廣告打造可擴展後端服務，並協助ML團隊建置模型部署與MLOps流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"38a2e820c0ca3852": {
+"relevance": 55,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"Java",
+"Spring Boot",
+"Angular",
+"LLM API",
+"RAG",
+"AI Agent"
+],
+"summary_zh": "開發企業應用系統，整合LLM、RAG與AI Agent推動流程智慧化",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9321,6 +9378,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"ac68fccc29fda302": {
+"relevance": 75,
+"category": "mlops_infra",
+"seniority": "mid",
+"skills": [
+"MLOps",
+"Azure ML",
+"LLM",
+"NLP",
+"Python",
+"C++"
+],
+"summary_zh": "於Azure文件智慧團隊將LLM與深度學習模型產品化並建構MLOps流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "aca2c51cd6343230": {
 "relevance": 8,
 "category": "not_ai",
@@ -9956,6 +10029,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"b7ce241272571c8d": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"instructional design",
+"LMS",
+"generative AI tools",
+"learning analytics",
+"PowerPoint",
+"Active Presenter"
+],
+"summary_zh": "為幣安合規團隊設計與推動員工培訓課程，運用生成式AI工具製作教材",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "b861fceed6a79959": {
 "relevance": 55,
 "category": "ai_adjacent",
@@ -10076,6 +10165,22 @@
 "software development"
 ],
 "summary_zh": "帶領台灣團隊開發GPU/TPU伺服器硬體診斷軟體並優化維修測試流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"baf80d94266b314a": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "manager",
+"skills": [
+"AI Security Governance",
+"Security Architecture",
+"NIST AI RMF",
+"ISO/IEC 42001",
+"OWASP GenAI",
+"Zero Trust"
+],
+"summary_zh": "領導AI安全治理與資安技術部門，制定AI平台與GenAI架構治理及資安藍圖",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -10784,6 +10889,22 @@
 "Cloud infrastructure"
 ],
 "summary_zh": "負責亞太區HPE與NVIDIA AI解決方案的聯盟業務拓展、通路夥伴經營與銷售賦能。",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"c9bb9064c7523ca8": {
+"relevance": 68,
+"category": "llm_genai",
+"seniority": "mid",
+"skills": [
+"LLM",
+"RAG",
+"AI Agent",
+"Python",
+"SIEM/SOAR",
+"LangChain/LangGraph"
+],
+"summary_zh": "運用LLM、RAG與AI Agent開發資安營運自動化分析工具並整合SIEM/SOAR",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },

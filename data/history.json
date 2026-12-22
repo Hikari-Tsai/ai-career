@@ -378,15 +378,15 @@
 },
 {
 "date": "2026-12-22",
-"taiwan_jobs": 6547,
-"ai_jobs": 359,
-"new_ai_jobs": 0,
+"taiwan_jobs": 6522,
+"ai_jobs": 364,
+"new_ai_jobs": 11,
 "llm": {
-"calls": 2,
-"classified": 2,
-"input_tokens": 3965,
-"output_tokens": 265,
-"cost_usd": 0.0212
+"calls": 10,
+"classified": 10,
+"input_tokens": 20530,
+"output_tokens": 1186,
+"cost_usd": 0.1059
 }
 }
 ]
