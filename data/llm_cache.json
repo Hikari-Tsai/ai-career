@@ -3062,6 +3062,21 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"372b2f553a5b32c7": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"system compatibility testing",
+"test plans",
+"technical program management",
+"ODM partner management",
+"hardware & software integration"
+],
+"summary_zh": "負責AI桌上型主機的軟硬體相容性測試規劃，並協調ODM夥伴管理專案",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "37428ef3a1e18f24": {
 "relevance": 15,
 "category": "not_ai",
@@ -4315,6 +4330,22 @@
 "流程自動化"
 ],
 "summary_zh": "深入內部單位分析流程，運用生成式AI與Agent打造企業內部解決方案並導入上線",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"4de86997fa546a68": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"PTC Creo",
+"FEA",
+"Ansys",
+"DFM/DFA",
+"Injection Molding",
+"Sheet Metal"
+],
+"summary_zh": "負責AI桌上型主機的機構架構設計，含機殼、內部佈局、散熱整合與ODM協作",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5799,6 +5830,22 @@
 "LLM"
 ],
 "summary_zh": "開發處理器上AI框架與Model Zoo，優化LLM模型並移植至晶片端運行",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"6772c94f7f968659": {
+"relevance": 22,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"BIOS/UEFI",
+"C/C++",
+"Firmware debugging",
+"Qualcomm platforms",
+"ARM",
+"Embedded Linux"
+],
+"summary_zh": "負責Agentic AI運算平台的BIOS/UEFI韌體開發專案管理與跨團隊整合協調",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9460,6 +9507,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"ab52d6a96cfc9eef": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"ONNX Runtime",
+"OpenVINO",
+"Windows ML",
+"NPU",
+"BIOS/firmware integration",
+"Python"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "ab6ff932b56e60d0": {
 "relevance": 25,
 "category": "not_ai",
@@ -10953,6 +11016,22 @@
 "MCP"
 ],
 "summary_zh": "開發官網、CMS與AI互動產品前端，並參與Agent與Skill實作",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"c62f7bacb3ec31ab": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"system integration",
+"optics",
+"electro-mechanical systems",
+"root-cause analysis",
+"wafer inspection",
+"NPI"
+],
+"summary_zh": "",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
