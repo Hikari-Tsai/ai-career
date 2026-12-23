@@ -1184,6 +1184,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"1634e0ad717f262e": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"A/B testing",
+"SQL",
+"recommendation architecture",
+"multi-objective ranking",
+"LLM copy generation",
+"metric dashboards"
+],
+"summary_zh": "負責幣安個人化推播推薦策略產品，與演算法團隊合作排序與LLM文案應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "16798dc8c787f623": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -2184,6 +2200,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"26971e549db2ea8a": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"systems automation",
+"systems design",
+"technical infrastructure",
+"cloud platforms",
+"on-premises/hybrid products",
+"observability"
+],
+"summary_zh": "為Google AI基礎設施開發自動化工具與服務，維運大規模運算系統",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "26c6bfa1f1922a00": {
 "relevance": 72,
 "category": "data_sci",
@@ -2245,6 +2277,22 @@
 "Docker"
 ],
 "summary_zh": "為電商行銷部門開發部署LLM/RAG/Agent系統並監控優化模型表現",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"2917d94993cd3144": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"recommendation strategy",
+"A/B testing",
+"SQL",
+"recall → ranking framework",
+"multi-objective ranking",
+"LLM application"
+],
+"summary_zh": "負責推薦策略產品設計，將新用戶入金入口個人化並與演算法團隊定義排序目標",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3832,6 +3880,19 @@
 "Azure OpenAI"
 ],
 "summary_zh": "開發整合LLM、RAG與AI Agent應用，負責AI工具PoC、API串接與部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"47bf27abd9cf95e0": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"AI tools",
+"AI agents",
+"automation"
+],
+"summary_zh": "運用AI工具與代理自動化，跨部門解決業務問題的通才型職位",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -12593,6 +12654,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"eb7411dc00843780": {
+"relevance": 22,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"Vue 3",
+"TypeScript",
+"Vite",
+"Tailwind CSS",
+"Git",
+"GitHub Copilot"
+],
+"summary_zh": "華碩MIS前端工程師，以Vue 3開發維運服務系統介面並運用AI開發工具",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "ebb6936db624bf62": {
 "relevance": 50,
 "category": "ai_adjacent",
@@ -13161,6 +13238,15 @@
 "ARM & x86"
 ],
 "summary_zh": "開發與除錯NVIDIA次世代資料中心系統模擬平台，涵蓋核心與驅動軟體堆疊",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"f85814442259a273": {
+"relevance": 65,
+"category": "data_sci",
+"seniority": "unknown",
+"skills": [],
+"summary_zh": "鴻海軟體研發處人工智慧部門資料科學家，從事資料分析與建模",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
