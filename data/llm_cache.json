@@ -868,6 +868,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0e1e8632ff0e5baa": {
+"relevance": 75,
+"category": "llm_genai",
+"seniority": "staff_plus",
+"skills": [
+"Python",
+"FastAPI",
+"Angular",
+"LLMs/RAG/agent frameworks",
+"SQL",
+"Snowflake/BigQuery"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "0eb76fe01b638e6d": {
 "relevance": 62,
 "category": "data_sci",
@@ -5928,6 +5944,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"6aa2c7b8f37a3c86": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"Electrical Failure Analysis (EFA)",
+"Physical Failure Analysis (PFA)",
+"Yield Monitoring",
+"Data Mining",
+"Root Cause Analysis",
+"AI-assisted analytics"
+],
+"summary_zh": "美光台中輪班工程師，負責記憶體電性失效分析與良率監控，輔以AI工具",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "6aca46ad906fb224": {
 "relevance": 15,
 "category": "not_ai",
@@ -6066,6 +6098,22 @@
 "speech LLMs"
 ],
 "summary_zh": "NVIDIA台北研究實習生，研發並發表深度學習、VLA、語音LLM等新方法",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"6c4a8846b8788651": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "intern",
+"skills": [
+"Mixed-Signal/Analog circuit design",
+"High Speed Memory I/O",
+"CMOS FinFET",
+"ESD/Latch-Up",
+"Hspice",
+"Cadence"
+],
+"summary_zh": "研發替代役實習，負責高速記憶體I/O介面的混合訊號類比電路設計",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -8101,6 +8149,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"91904a5fa3d8fce1": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"eBeam metrology",
+"measurement recipes",
+"metrology data analysis",
+"semiconductor process control",
+"root-cause investigation",
+"cleanroom work"
+],
+"summary_zh": "擔任電子束量測設備客戶技術窗口，開發量測配方、分析數據並排除問題",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "91d937887994a427": {
 "relevance": 66,
 "category": "mlops_infra",
@@ -9192,6 +9256,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"a8035cf14d59ba78": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"R2R control",
+"SPC",
+"Python",
+"SQL",
+"E3",
+"JMP"
+],
+"summary_zh": "協助半導體製程R2R控制策略部署維護、SPC數據分析與一線技術支援",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "a8043d9e4f08d81d": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -9284,6 +9364,21 @@
 "CI/CD"
 ],
 "summary_zh": "主導法務資訊系統需求分析、專案控管與維運，並協助推動法務AI應用POC",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a986de2b3539545e": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"wafer inspection",
+"recipe setup",
+"acceptance test",
+"customer training",
+"technical applications support"
+],
+"summary_zh": "於客戶晶圓廠提供KLA晶圓檢測設備的應用支援、驗收測試與配方設定",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -10378,6 +10473,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"bdf3fd24bfaf263b": {
+"relevance": 22,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"test automation",
+"server firmware",
+"BIOS/UEFI",
+"BMC",
+"GitHub Copilot",
+"MCP"
+],
+"summary_zh": "為資料中心伺服器韌體與軟體開發自動化測試框架並除錯",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "be23cff2139d864c": {
 "relevance": 15,
 "category": "not_ai",
@@ -10438,6 +10549,22 @@
 "模擬工具二次開發"
 ],
 "summary_zh": "負責AI伺服器結構強度模擬分析，並支援衝擊震動、熱傳與噪音測試驗證",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"c0151005d594ecf2": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "intern",
+"skills": [
+"SystemVerilog",
+"Verilog",
+"SerDes/PLL",
+"CTLE/DFE/CDR",
+"Perl",
+"Python"
+],
+"summary_zh": "研發替代役實習，負責高速SerDes混合訊號電路建模、驗證與矽晶片除錯",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -12912,6 +13039,22 @@
 "AI agents/LLM tools"
 ],
 "summary_zh": "負責FPGA/ASIC先進製程晶片導入、良率提升與晶圓廠量產協調",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"f0853d7e6ecbce50": {
+"relevance": 93,
+"category": "llm_genai",
+"seniority": "mid",
+"skills": [
+"LoRA / QLoRA",
+"DPO / RLHF",
+"Hugging Face Transformers, PEFT, TRL",
+"MCP",
+"RAG",
+"vLLM, TensorRT-LLM"
+],
+"summary_zh": "微調開源LLM並建置可呼叫企業系統工具的AI代理，部署於研華AI平台",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
