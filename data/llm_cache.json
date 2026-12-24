@@ -4987,6 +4987,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"5a8a62d08c0d2809": {
+"relevance": 68,
+"category": "llm_genai",
+"seniority": "junior",
+"skills": [
+"Python",
+"C++",
+"PyTorch",
+"vLLM",
+"Docker",
+"Qualcomm AI SDK"
+],
+"summary_zh": "協助企業客戶在雲端、資料中心與地端部署並優化生成式AI模型，製作POC展示",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "5a984d24d5b2b0d3": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -5043,6 +5059,22 @@
 "NeMo Agent Toolkit"
 ],
 "summary_zh": "推動製造業開發者採用NVIDIA AI軟體與SDK，聚焦代理式AI與實體AI",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"5b64482f7f2957f0": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"hardware test methodologies",
+"storage/server NPI",
+"Linux",
+"Python",
+"shell scripting",
+"root-cause analysis"
+],
+"summary_zh": "負責Google Cloud儲存硬體的驗證測試、除錯及與供應商協作的NPI專案管理",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7286,6 +7318,38 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"81e039c1dcbfe28d": {
+"relevance": 22,
+"category": "not_ai",
+"seniority": "intern",
+"skills": [
+"C++",
+"C",
+"Python",
+"design-for-test",
+"ATPG",
+"Linux"
+],
+"summary_zh": "開發測試TestMAX EDA軟體，使用AI輔助工具撰寫程式的實習生",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"8282dbbb7f254e5d": {
+"relevance": 25,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"OPC",
+"RET",
+"Python",
+"DRC/TCL",
+"Linux",
+"AI Agent"
+],
+"summary_zh": "負責先進製程光學鄰近修正、OPC模型與Recipe開發及光罩Tapeout",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "82dce6d212f22142": {
 "relevance": 30,
 "category": "ai_adjacent",
@@ -9284,6 +9348,22 @@
 "business strategy"
 ],
 "summary_zh": "負責AI伺服器業務報價、成本管理、客戶關係與工廠協調",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a74f017eb54d8886": {
+"relevance": 30,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"C/C++",
+"embedded Linux",
+"GStreamer",
+"WebRTC",
+"Matter SDK",
+"FFmpeg"
+],
+"summary_zh": "以高通SDK開發IP攝影機/IoT參考應用，整合多媒體與AI模型並支援客戶除錯",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11520,6 +11600,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"cf40a4093f8798ca": {
+"relevance": 68,
+"category": "llm_genai",
+"seniority": "senior",
+"skills": [
+"RAG",
+"Text-to-SQL",
+"semantic search",
+"LangGraph",
+"Google ADK",
+"MCP"
+],
+"summary_zh": "面向企業客戶設計並原型開發基於Gemini的生成式AI代理與RAG整合方案",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "cf507047b0498edb": {
 "relevance": 45,
 "category": "ai_adjacent",
@@ -12841,6 +12937,22 @@
 "Coding"
 ],
 "summary_zh": "開發半導體巨量數據良率提升系統，進行FDC分析與機器學習方法開發",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"e9c0a226cbd06a19": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"系統 / 平台 QA",
+"ARM 平台",
+"Windows on ARM",
+"Linux",
+"Local LLM",
+"測試 Plan"
+],
+"summary_zh": "負責NUC產品功能、相容性與使用者體驗測試及除錯，撰寫測試計畫",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
