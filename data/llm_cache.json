@@ -5062,6 +5062,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"5b5a81c3a8ad1cfc": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"PLM",
+"需求分析",
+"系統分析",
+"Agile/Scrum",
+"Jira/Confluence",
+"API"
+],
+"summary_zh": "負責記憶體產品生命週期PLM系統的需求分析與產品規劃導入",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "5b64482f7f2957f0": {
 "relevance": 15,
 "category": "not_ai",
@@ -5574,6 +5590,22 @@
 "analytics",
 "automation",
 "POCs"
+],
+"summary_zh": "",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"63eaa0ad85498316": {
+"relevance": 85,
+"category": "llm_genai",
+"seniority": "intern",
+"skills": [
+"Python",
+"LLMs",
+"AI Agents",
+"MCP",
+"RAG",
+"Linux"
 ],
 "summary_zh": "",
 "model": "claude-opus-5-5",
@@ -6960,6 +6992,22 @@
 "MLOps"
 ],
 "summary_zh": "於資訊技術部門進行資料分析，開發LLM聊天機器人與RAG系統並微調模型",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"7b3e0a36b1f14da2": {
+"relevance": 50,
+"category": "ai_adjacent",
+"seniority": "manager",
+"skills": [
+"Gemini Enterprise",
+"Vertex AI",
+"Generative AI",
+"Python",
+"system design",
+"cloud infrastructure"
+],
+"summary_zh": "帶領大中華區技術團隊，協助企業客戶導入Gemini Enterprise並推動AI落地",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -13129,6 +13177,22 @@
 "資料清理"
 ],
 "summary_zh": "蒐集分析資料並開發優化機器學習模型，提供跨部門AI與統計解決方案",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"ee6c1bdf62b375df": {
+"relevance": 72,
+"category": "llm_genai",
+"seniority": "manager",
+"skills": [
+"multi-agent workflows",
+"RAG systems",
+"Vertex AI",
+"Gemini",
+"tool-calling",
+"MCP"
+],
+"summary_zh": "帶領GenAI前線部署工程團隊，在客戶端開發部署代理式AI解決方案",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
