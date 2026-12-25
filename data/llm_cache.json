@@ -8967,6 +8967,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"9dfa72ba1129968a": {
+"relevance": 38,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"x86 CPU architecture",
+"platform power management",
+"Windows Performance Analyzer (WPA)",
+"Intel VTune",
+"Python",
+"LLM inference"
+],
+"summary_zh": "優化Intel商用筆電平台功耗效能與電池續航，支援OEM/ODM並分析AI PC工作負載熱效能",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "9e0c92f555d99b47": {
 "relevance": 85,
 "category": "ml",
