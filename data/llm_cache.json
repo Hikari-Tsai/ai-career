@@ -7477,6 +7477,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"834b8b3fde4866e9": {
+"relevance": 35,
+"category": "ai_adjacent",
+"seniority": "junior",
+"skills": [
+"Python",
+"SQL",
+"JMP",
+"Machine Learning",
+"AI Agent",
+"MCP"
+],
+"summary_zh": "負責外包封裝廠品質與製程管理，兼用數據分析與AI Agent推動應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "8391a34ef8b1eeb4": {
 "relevance": 42,
 "category": "ai_adjacent",
