@@ -683,6 +683,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"0cd237c7e7a7cd1d": {
+"relevance": 8,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"Python",
+"SQL",
+"SFTP",
+"Linux",
+"Docker",
+"STDF"
+],
+"summary_zh": "駐點封測廠建置與維運資料傳輸流程，將測試資料整合進Cisco資料庫",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "0d37ec6cc3c35126": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -5858,6 +5874,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"665296e7e377ea05": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Python",
+"SQL",
+"STDF",
+"MES",
+"Snowflake",
+"CI/CD"
+],
+"summary_zh": "主導設計OSAT夥伴半導體測試與製造資料傳入Cisco的資料整合管線與標準",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "665a8db7907c5014": {
 "relevance": 22,
 "category": "not_ai",
@@ -6959,6 +6991,22 @@
 "Temporal"
 ],
 "summary_zh": "開發資料中心上線服務與DCIM模型，支援AI加速器叢集基礎設施部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"79de3893d5fdf05f": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Agile Methodology",
+"Azure DevOps",
+"JIRA",
+"Scrum (Software Development)",
+"Project Management",
+"Product Management"
+],
+"summary_zh": "負責HP內部資料庫系統Pulsar的專案管理、需求蒐集與待辦清單管理，職稱雖掛AI但非AI工作",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -11904,6 +11952,22 @@
 "CI/CD"
 ],
 "summary_zh": "為資料中心伺服器韌體與軟體開發自動化測試框架與CI/CD流程",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"d0aa590f9a230ea7": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"C#",
+"C++",
+"Python",
+"SECS/GEM",
+"MES",
+"factory automation"
+],
+"summary_zh": "開發半導體檢測設備控制與工廠自動化整合軟體，並赴客戶晶圓廠現場整合除錯",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
