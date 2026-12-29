@@ -466,5 +466,18 @@
 "output_tokens": 113,
 "cost_usd": 0.017
 }
+},
+{
+"date": "2026-12-29",
+"taiwan_jobs": 6606,
+"ai_jobs": 361,
+"new_ai_jobs": 6,
+"llm": {
+"calls": 6,
+"classified": 6,
+"input_tokens": 18361,
+"output_tokens": 1020,
+"cost_usd": 0.0938
+}
 }
 ]

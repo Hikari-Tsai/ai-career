@@ -1143,6 +1143,21 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"14c4c88ac5dcf5a2": {
+"relevance": 3,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"Pro/E",
+"包材結構設計",
+"紙箱緩衝材",
+"BOM",
+"包裝SOP"
+],
+"summary_zh": "為AI伺服器與機櫃設計紙箱、緩衝材等包材並負責打樣測試驗證",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "14fbae325a3b3cd9": {
 "relevance": 45,
 "category": "data_sci",
@@ -2341,6 +2356,22 @@
 "FastAPI"
 ],
 "summary_zh": "擔任客戶與AI研發間橋樑，整合部署語音、影像或LLM模型並開發後端API與PoC",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"2968333b6ecb2df6": {
+"relevance": 30,
+"category": "ai_adjacent",
+"seniority": "manager",
+"skills": [
+"hardware diagnostics",
+"GPU/TPU accelerators",
+"data center automation",
+"Linux",
+"HPC manufacturing",
+"software-hardware interaction"
+],
+"summary_zh": "帶領台灣團隊開發GPU/TPU伺服器硬體診斷軟體並優化測試與維修流程",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -3732,6 +3763,22 @@
 "OkHttp/Retrofit"
 ],
 "summary_zh": "開發幣安MPC錢包Android客戶端，負責金鑰管理與簽章安全模組",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"42f86b2040a1a68d": {
+"relevance": 40,
+"category": "ai_adjacent",
+"seniority": "mid",
+"skills": [
+"React",
+"HTML/CSS/Sass",
+"Git Flow",
+"CI/CD",
+"CMS",
+"MCP"
+],
+"summary_zh": "開發官網、CMS與AI互動產品前端，並參與Agent與數據視覺化實作",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -5464,6 +5511,22 @@
 "Claude Code/Codex"
 ],
 "summary_zh": "以Golang開發企業防詐平台後端、爬蟲與API，並探索LLM代理應用於風險偵測",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"62254511e6d022d0": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Kotlin",
+"Claude Code",
+"MCP",
+"LLM APIs",
+"Kotlin Coroutines/Flow",
+"Android security"
+],
+"summary_zh": "",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -10823,6 +10886,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"bfd56ece8d4288cd": {
+"relevance": 22,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Security Architecture Review",
+"SBOM",
+"CI/CD",
+"OWASP Top 10 for LLM Applications",
+"MITRE ATLAS",
+"Go"
+],
+"summary_zh": "負責交易所核心系統資安架構審查、身分存取與供應鏈安全，兼顧AI呼叫權限稽核",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "c0151005d594ecf2": {
 "relevance": 12,
 "category": "not_ai",
@@ -13328,6 +13407,22 @@
 "模擬工具二次開發"
 ],
 "summary_zh": "負責AI伺服器熱流模擬分析、溫度噪音與環境測試驗證",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"efbd57193d655cdb": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "senior",
+"skills": [
+"Swift",
+"UIKit",
+"WKWebView",
+"JSBridge",
+"JavaScript/TypeScript",
+"Flutter/React Native"
+],
+"summary_zh": "為幣安各國合規交易所開發iOS原生與混合式App功能",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
