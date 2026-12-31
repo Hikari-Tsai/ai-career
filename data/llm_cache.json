@@ -5516,6 +5516,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"610903297219a50d": {
+"relevance": 30,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"Solution Architecture",
+"Microsoft Cloud",
+"Enterprise Architecture",
+"POC/Pilot Delivery",
+"Requirements Traceability",
+"Agile"
+],
+"summary_zh": "為微軟策略客戶設計並主導雲端與AI解決方案架構、成本評估及導入交付",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "611726550535e4dc": {
 "relevance": 8,
 "category": "not_ai",
@@ -5687,6 +5703,21 @@
 "HTTP/TLS"
 ],
 "summary_zh": "建置自有大規模網路爬蟲基礎設施，蒐集社群與網路資料轉為詐騙訊號",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"63968b574ab9a911": {
+"relevance": 8,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"JIRA",
+"RMA流程管理",
+"進出口物流",
+"清關合規",
+"專案管理"
+],
+"summary_zh": "負責AI伺服器客退維修流程、跨境物流清關與客戶溝通之專案管理",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7747,6 +7778,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"84c775028b27bf5f": {
+"relevance": 85,
+"category": "cv_nlp",
+"seniority": "intern",
+"skills": [
+"Python",
+"PyTorch",
+"sound event detection",
+"LLM agents",
+"DNSMOS/NISQA/ViSQOL",
+"librosa"
+],
+"summary_zh": "為Ring聲學團隊開發音訊ML模型與LLM代理工具，自動化調音與音質驗證",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "85305a5e6eeb10c0": {
 "relevance": 38,
 "category": "ai_adjacent",
@@ -8455,6 +8502,22 @@
 "AI PC platforms"
 ],
 "summary_zh": "負責Agentic AI Box平台BIOS開發專案管理，協調韌體硬體團隊與ODM夥伴",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"8f4f6f1aa917f13f": {
+"relevance": 12,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"PCBA 電路分析",
+"FA report",
+"Trouble Shooting",
+"Repair SOP",
+"Excel",
+"PowerPoint"
+],
+"summary_zh": "負責AI伺服器主機板與系統機台的硬體維修、故障分析及FA報告撰寫",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9446,6 +9509,21 @@
 "conversion optimisation"
 ],
 "summary_zh": "分析用戶漏斗與生命週期，規劃並執行成長優化與行銷活動",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a21399a95f1e2a50": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "unknown",
+"skills": [
+"物料管理",
+"庫存管理",
+"AVAP客供料",
+"帳務核對",
+"序號管理"
+],
+"summary_zh": "負責AI伺服器專案客供料的進料、庫存、投料與帳務管理協調",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -10565,6 +10643,22 @@
 "MLOps"
 ],
 "summary_zh": "台灣大哥大資料工程與ML建模，負責ETL、通路報表及機器學習模型開發部署",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"b5e0af1f702a27be": {
+"relevance": 80,
+"category": "ai_hw",
+"seniority": "staff_plus",
+"skills": [
+"NPU software architecture",
+"drivers",
+"firmware",
+"computing frameworks",
+"HW/SW co-design",
+"AI model inference optimization"
+],
+"summary_zh": "設計NPU軟體架構（驅動、韌體、運算框架），優化AI模型推論效能與軟硬體協同設計",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -12019,6 +12113,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"d03ee88eb59010c1": {
+"relevance": 42,
+"category": "ai_hw",
+"seniority": "senior",
+"skills": [
+"xPU (ASIC) platform integration",
+"server board/compute tray architecture",
+"power and thermal envelopes",
+"system bring-up and validation",
+"safety/EMC compliance",
+"ODM co-engineering"
+],
+"summary_zh": "負責AI伺服器xPU運算板與托盤架構設計、電源散熱規劃及系統驗證導入",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "d080e67542c34d35": {
 "relevance": 20,
 "category": "not_ai",
@@ -12577,6 +12687,22 @@
 "seniority": "unknown",
 "skills": [],
 "summary_zh": "仁寶AI軟體應用工程師，開發AI相關軟體應用，職務細節未詳述",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"dd37f47322550e3e": {
+"relevance": 20,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"Vue 3",
+"Composition API",
+"Pinia/Vuex",
+"TypeScript",
+"Vitest/Jest",
+"Cypress/Playwright"
+],
+"summary_zh": "為華碩醫療AI團隊以Vue 3開發與維護SaaS網頁前端應用",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -13926,6 +14052,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"f678aa0d842e3b31": {
+"relevance": 18,
+"category": "not_ai",
+"seniority": "staff_plus",
+"skills": [
+"Calibre DRC",
+"rule deck development",
+"physical verification",
+"Python",
+"Tcl/Tk",
+"Perl"
+],
+"summary_zh": "擔任Calibre DRC首席產品工程師，負責規則檔開發、驗證與台積電客戶技術支援",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "f6ce7d01db7575f7": {
 "relevance": 78,
 "category": "mlops_infra",
@@ -13939,6 +14081,22 @@
 "Grafana"
 ],
 "summary_zh": "建置與維運GPU加速的LLM推論服務平台，負責K8s叢集、自動擴展與效能監控",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"f6d6e1b6cdcb06eb": {
+"relevance": 5,
+"category": "not_ai",
+"seniority": "mid",
+"skills": [
+"Order Fulfillment Management",
+"ODM客戶管理",
+"Customer PO",
+"Forecast",
+"Shipment Plan",
+"Supply Chain"
+],
+"summary_zh": "負責AI伺服器ODM專案訂單接收、交期管理與跨部門出貨協調",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
