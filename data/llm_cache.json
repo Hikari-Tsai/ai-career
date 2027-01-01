@@ -1935,6 +1935,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"20c109e8b0da01ae": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"AI adoption",
+"smart manufacturing",
+"digital transformation",
+"ERP/PLM/MES",
+"Python",
+"SQL"
+],
+"summary_zh": "x",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "20f1cca766fb47fb": {
 "relevance": 35,
 "category": "ai_adjacent",
@@ -3578,6 +3594,22 @@
 "ROS 2"
 ],
 "summary_zh": "負責Intel實體AI與機器人參考平台的系統整合、bring-up與驗證測試",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"3ed68e1eb5cb49c5": {
+"relevance": 15,
+"category": "not_ai",
+"seniority": "junior",
+"skills": [
+"資安攻防",
+"SIEM/SOC",
+"治理框架",
+"雲端容器",
+"程式開發",
+"生成式 AI"
+],
+"summary_zh": "玉山銀行科技儲備幹部，負責資安策略、監控防禦與資安管理制度推動",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -7281,6 +7313,21 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"7bf21deda48446a9": {
+"relevance": 75,
+"category": "data_sci",
+"seniority": "junior",
+"skills": [
+"AI模型開發",
+"大數據分析",
+"統計",
+"資料處理",
+"建模"
+],
+"summary_zh": "玉山銀行科技儲備幹部，負責資料處理、AI建模與上線，推動金融場景AI應用",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "7c7760301f6cddc2": {
 "relevance": 75,
 "category": "data_sci",
@@ -8115,6 +8162,22 @@
 "CI/CD"
 ],
 "summary_zh": "台灣大哥大新鮮人資訊職缺，含全端、雲端、維運與.Net開發",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"88479c5c07040728": {
+"relevance": 25,
+"category": "ai_adjacent",
+"seniority": "intern",
+"skills": [
+"AI 工具 (Claude, Copilot, ChatGPT)",
+"prompt 設計",
+"LLMO",
+"A/B Testing",
+"Excel",
+"PowerPoint"
+],
+"summary_zh": "協助AI電商與行銷科技專案管理、競品研究與趨勢整理的實習生",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
@@ -9934,6 +9997,22 @@
 "Instinct GPU"
 ],
 "summary_zh": "管理AMD位於德美的HPC/AI叢集，確保運作並協助客戶優化EPYC與Instinct系統配置",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
+"a9bd534ac1998f29": {
+"relevance": 45,
+"category": "ai_adjacent",
+"seniority": "senior",
+"skills": [
+"AI adoption",
+"smart manufacturing",
+"MES",
+"ERP",
+"PLM",
+"Python"
+],
+"summary_zh": "協助半導體與製造業客戶導入企業AI平台，需求訪談、規劃用例並推動落地",
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
