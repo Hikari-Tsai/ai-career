@@ -5516,6 +5516,22 @@
 "model": "claude-opus-5-5",
 "prompt": "v1"
 },
+"603d651d7e8fda42": {
+"relevance": 38,
+"category": "data_sci",
+"seniority": "mid",
+"skills": [
+"SQL",
+"Python",
+"pandas",
+"numpy",
+"Feature Engineering",
+"Statistics"
+],
+"summary_zh": "分析KYC身分詐欺與人臉驗證繞過，開發風控特徵、標籤與監控系統",
+"model": "claude-opus-5-5",
+"prompt": "v1"
+},
 "60c8b9e9f1ab2bb8": {
 "relevance": 18,
 "category": "not_ai",
